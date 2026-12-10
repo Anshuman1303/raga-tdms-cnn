@@ -1,0 +1,35 @@
+python: 3.12.16
+essentia: 2.1-beta6-dev
+numpy: 2.5.5
+scipy: 1.18.1
+pandas: 3.1.2
+scikit-learn: 1.9.1
+ffmpeg: ffmpeg version n9.0.2-17-g2a571b6068-20260930 Copyright (c) 2000-2026 the FFmpeg developers
+cpu: Intel(R) Core(TM) Ultra 9 275HX
+os: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+
+# reference code used unchanged (SHA-256)
+reference_code/tdms/tdms_common.py: 7986a418bb5d3faf17759e0b003e7bf1daa06307e53aeb1b74f03882eb24c7e3
+reference_code/majumder/s02_images.py: 226ab8201477faa5644e587551424a3c87fa387e49b4c6cd8e470c08d5f7d966
+reference_code/majumder/splits.py: 3949218f985e69c5194ee28579609ac059396bd07c2bf78ee73078cbc27dcd56
+reference_code/majumder/s01_sample_download.py: de565c6351bdac186829e788f9d168f84ede1ea21207e374c5f1c618dbdede8e
+reference_results/majumder/song_list.csv: e766d79ae75517856b94d5e6e4e6de3e1ffd8b05cadf0e091af253a6c5bca100
+reference_results/majumder/predictions_clips.csv: 9f1ccd0b3696c12cf235d21003a3218ab90b3691820fecda3534ed8e82f64776
+reference_results/majumder/summary.csv: 575c53a1e1bd992b3c659ce03b24696488a41ceab8d3a8b077557350637b71f2
+
+# pip freeze
+cloudpickle==3.1.3
+essentia==2.1b6.dev1389
+imageio-ffmpeg==0.8.2
+joblib==1.6.0
+narwhals==2.30.0
+numpy==2.5.5
+pandas==3.1.2
+pydub==0.25.1
+python-dateutil==4.0.0
+pyyaml==6.0.4
+scikit-learn==1.9.1
+scipy==1.18.1
+six==1.17.0
+threadpoolctl==3.8.0
+tzdata==2026.6

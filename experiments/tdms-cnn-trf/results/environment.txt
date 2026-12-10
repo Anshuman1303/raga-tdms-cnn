@@ -1,0 +1,9 @@
+python 3.12.16
+platform Windows-11-10.0.26300-SP0
+cpu Intel64 Family 6 Model 198 Stepping 2, GenuineIntel
+torch 2.11.0+cu128 cuda build 12.8
+numpy 2.4.3
+scipy 1.18.1
+scikit-learn 1.9.1
+pandas 3.0.6
+torch threads used per training process: 4 (torch.set_num_threads, OMP_NUM_THREADS, MKL_NUM_THREADS); device: cpu

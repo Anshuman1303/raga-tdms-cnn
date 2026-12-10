@@ -1,0 +1,29 @@
+{
+  "frames_per_clip": 6750,
+  "hop_s": 0.0044444444444444444,
+  "delay_tap_s": 0.3,
+  "tau_frames_values": [
+    68
+  ],
+  "min_pitch_hz": 60,
+  "resolution_cents": 10,
+  "range_cents": [
+    0,
+    1200
+  ],
+  "oct_fold": 1,
+  "surface_shapes": [
+    "121x121"
+  ],
+  "compression_alpha": 0.75,
+  "gaussian_sigma_bins": 2,
+  "normalize": "L1 (divide by sum)",
+  "kld_eps": 1e-15,
+  "seed": 42,
+  "n_clips": 1488,
+  "n_tdms_ok": 1485,
+  "n_no_tdms": 3,
+  "numpy_version": "2.5.5",
+  "scipy_version": "1.18.1",
+  "runtime_s": 13.9
+}

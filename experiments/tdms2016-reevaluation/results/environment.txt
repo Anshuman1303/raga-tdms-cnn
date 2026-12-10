@@ -1,0 +1,20 @@
+date: 2026-12-02T23:39:09+05:30
+python: 3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]
+platform: Windows-10-10.0.26300-SP0 Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+venv: <TDMS venv>
+reference code (read, ported; not executed):
+  https://github.com/sankalpg/Library_PythonNew @ 076b521c020c7d0afe7239f457dc9d67074b256d (melodyProcessing/phaseSpaceEmbedding.py)
+  https://github.com/sankalpg/experiments @ b1e4ac8c82a32640cf61b4b6821cdc779c8206b6 (MotifDiscovery/RagaRecognition/ISMIR_2016)
+
+pip freeze:
+cloudpickle==3.1.3
+joblib==1.6.0
+narwhals==2.30.0
+numpy==2.4.6
+pandas==3.1.2
+pypdf==7.2.0
+python-dateutil==4.0.0
+scikit-learn==1.9.1
+scipy==1.17.1
+threadpoolctl==3.8.0
+tzdata==2026.6

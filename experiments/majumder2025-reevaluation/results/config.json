@@ -1,0 +1,89 @@
+{
+  "seed": 42,
+  "songs_per_raga": 5,
+  "sampling": "per raga: sorted(file names), random.Random(42).sample(k=5); song_index = draw order",
+  "clip_seconds": 30,
+  "clips_per_song": 5,
+  "discard_short_final_clip": true,
+  "wav_format": "ffmpeg -c:a pcm_s16le (channels and sample rate of source kept)",
+  "sr": 22050,
+  "figure_width_in": 20,
+  "figure_height_in": 10,
+  "figure_dpi": 100,
+  "matplotlib_backend": "Agg",
+  "colorbars": false,
+  "specshow": {
+    "stft": "x_axis=time, y_axis=log",
+    "mel": "x_axis=time, y_axis=mel",
+    "chroma": "x_axis=time, y_axis=chroma, key=Eb:maj"
+  },
+  "image_size": [
+    256,
+    256
+  ],
+  "resize_interpolation": "bilinear",
+  "pixel_scaling": "x/255",
+  "batch_size": 32,
+  "crnn": {
+    "filters": [
+      64,
+      128,
+      128,
+      128
+    ],
+    "kernel": [
+      3,
+      3
+    ],
+    "activation": "elu",
+    "pool": [
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "conv_dropout": 0.1,
+    "input_batchnorm_axis": 1,
+    "gru_units": [
+      32,
+      32
+    ],
+    "final_dropout": 0.3
+  },
+  "densenet": {
+    "backbone": "DenseNet201 imagenet include_top=False, frozen, called with training=False",
+    "head_dropout": 0.2,
+    "dense_units": 256,
+    "dense_activation": "relu",
+    "input": "0-1 scaled pixels, no densenet.preprocess_input"
+  },
+  "optimizer": "Adam (Keras default lr=0.001)",
+  "loss": "sparse_categorical_crossentropy",
+  "class_weight": "sklearn compute_class_weight('balanced') on training labels",
+  "max_epochs": 60,
+  "early_stopping": {
+    "monitor": "val_accuracy",
+    "mode": "max",
+    "min_delta": 0.001,
+    "patience": 5,
+    "start_from_epoch": 5,
+    "restore_best_weights": true
+  },
+  "split_O": "NB: one shuffled dataset (shuffle=True, no seed arg; global seed 42), train=take(int(0.8*n_batches)), val=take(int(0.1*n_batches)+1), test=take(int(0.1*n_batches)+1)",
+  "S4_val": "random 10% of training clips per rotation (np.random.RandomState(42 + k))",
+  "train_acc_definition": "accuracy of the restored model on its training set, inference mode (model.evaluate)",
+  "val_acc_definition": "val_accuracy at the restored (best) epoch from the Keras history",
+  "precision": "float32"
+}

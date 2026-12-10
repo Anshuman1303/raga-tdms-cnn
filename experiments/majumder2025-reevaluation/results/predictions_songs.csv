@@ -1,0 +1,1560 @@
+protocol,fold,model,song_id,true,pred,correct
+O,x,raga:Asavari (thaat),t00r00s0,Adana,Adana,1
+O,x,raga:Asavari (thaat),t00r00s1,Adana,Adana,1
+O,x,raga:Asavari (thaat),t00r00s2,Adana,Adana,1
+O,x,raga:Asavari (thaat),t00r00s3,Adana,Adana,1
+O,x,raga:Asavari (thaat),t00r00s4,Adana,Adana,1
+O,x,raga:Asavari (thaat),t00r01s0,Asavari,Asavari,1
+O,x,raga:Asavari (thaat),t00r01s1,Asavari,Asavari,1
+O,x,raga:Asavari (thaat),t00r01s3,Asavari,Asavari,1
+O,x,raga:Asavari (thaat),t00r01s4,Asavari,Asavari,1
+O,x,raga:Asavari (thaat),t00r02s2,Darbari,Darbari,1
+O,x,raga:Asavari (thaat),t00r02s4,Darbari,Darbari,1
+O,x,raga:Asavari (thaat),t00r03s0,Desi,Desi,1
+O,x,raga:Asavari (thaat),t00r03s1,Desi,Desi,1
+O,x,raga:Asavari (thaat),t00r03s3,Desi,Desi,1
+O,x,raga:Asavari (thaat),t00r03s4,Desi,Desi,1
+O,x,raga:Asavari (thaat),t00r04s0,Jaunpuri,Jaunpuri,1
+O,x,raga:Asavari (thaat),t00r04s1,Jaunpuri,Jaunpuri,1
+O,x,raga:Asavari (thaat),t00r04s2,Jaunpuri,Jaunpuri,1
+O,x,raga:Asavari (thaat),t00r04s3,Jaunpuri,Jaunpuri,1
+O,x,raga:Bhairav (thaat),t01r00s1,Ahir Bhairav,Ahir Bhairav,1
+O,x,raga:Bhairav (thaat),t01r00s4,Ahir Bhairav,Ahir Bhairav,1
+O,x,raga:Bhairav (thaat),t01r01s0,Basant Mukhari,Basant Mukhari,1
+O,x,raga:Bhairav (thaat),t01r01s1,Basant Mukhari,Basant Mukhari,1
+O,x,raga:Bhairav (thaat),t01r01s2,Basant Mukhari,Basant Mukhari,1
+O,x,raga:Bhairav (thaat),t01r01s4,Basant Mukhari,Basant Mukhari,1
+O,x,raga:Bhairav (thaat),t01r02s0,Bhairav,Bhairav,1
+O,x,raga:Bhairav (thaat),t01r02s1,Bhairav,Basant Mukhari,0
+O,x,raga:Bhairav (thaat),t01r02s2,Bhairav,Basant Mukhari,0
+O,x,raga:Bhairav (thaat),t01r02s3,Bhairav,Bhairav,1
+O,x,raga:Bhairav (thaat),t01r02s4,Bhairav,Bhairav,1
+O,x,raga:Bhairav (thaat),t01r03s1,Bhairav Bahar,Bhairav Bahar,1
+O,x,raga:Bhairav (thaat),t01r03s2,Bhairav Bahar,Bhairav Bahar,1
+O,x,raga:Bhairav (thaat),t01r03s4,Bhairav Bahar,Bhairav Bahar,1
+O,x,raga:Bhairav (thaat),t01r04s1,Bibhas,Bibhas,1
+O,x,raga:Bhairav (thaat),t01r04s3,Bibhas,Bibhas,1
+O,x,raga:Bhairav (thaat),t01r04s4,Bibhas,Bibhas,1
+O,x,raga:Bhairav (thaat),t01r06s1,Nat Bhairav,Nat Bhairav,1
+O,x,raga:Bhairav (thaat),t01r06s2,Nat Bhairav,Nat Bhairav,1
+O,x,raga:Bhairav (thaat),t01r06s3,Nat Bhairav,Ahir Bhairav,0
+O,x,raga:Bhairav (thaat),t01r06s4,Nat Bhairav,Nat Bhairav,1
+O,x,raga:Bhairav (thaat),t01r07s1,Ramkali,Ramkali,1
+O,x,raga:Bhairav (thaat),t01r07s2,Ramkali,Basant Mukhari,0
+O,x,raga:Bhairav (thaat),t01r07s3,Ramkali,Ahir Bhairav,0
+O,x,raga:Bhairav (thaat),t01r07s4,Ramkali,Ramkali,1
+O,x,raga:Bhairavi (thaat),t02r00s0,Bhairavi,Bhairavi,1
+O,x,raga:Bhairavi (thaat),t02r00s1,Bhairavi,Malkauns,0
+O,x,raga:Bhairavi (thaat),t02r00s2,Bhairavi,Bhairavi,1
+O,x,raga:Bhairavi (thaat),t02r00s3,Bhairavi,Bhairavi,1
+O,x,raga:Bhairavi (thaat),t02r00s4,Bhairavi,Bhairavi,1
+O,x,raga:Bhairavi (thaat),t02r01s0,Bhupal Todi,Bhupal Todi,1
+O,x,raga:Bhairavi (thaat),t02r01s1,Bhupal Todi,Bhupal Todi,1
+O,x,raga:Bhairavi (thaat),t02r01s2,Bhupal Todi,Bhupal Todi,1
+O,x,raga:Bhairavi (thaat),t02r01s3,Bhupal Todi,Bhupal Todi,1
+O,x,raga:Bhairavi (thaat),t02r01s4,Bhupal Todi,Bhupal Todi,1
+O,x,raga:Bhairavi (thaat),t02r02s0,Bilaskhani Todi,Bilaskhani Todi,1
+O,x,raga:Bhairavi (thaat),t02r02s2,Bilaskhani Todi,Bilaskhani Todi,1
+O,x,raga:Bhairavi (thaat),t02r02s3,Bilaskhani Todi,Bilaskhani Todi,1
+O,x,raga:Bhairavi (thaat),t02r02s4,Bilaskhani Todi,Bilaskhani Todi,1
+O,x,raga:Bhairavi (thaat),t02r03s0,Komal Rishabh Asavari,Komal Rishabh Asavari,1
+O,x,raga:Bhairavi (thaat),t02r03s1,Komal Rishabh Asavari,Komal Rishabh Asavari,1
+O,x,raga:Bhairavi (thaat),t02r03s3,Komal Rishabh Asavari,Komal Rishabh Asavari,1
+O,x,raga:Bhairavi (thaat),t02r03s4,Komal Rishabh Asavari,Komal Rishabh Asavari,1
+O,x,raga:Bhairavi (thaat),t02r04s0,Malkauns,Malkauns,1
+O,x,raga:Bhairavi (thaat),t02r04s1,Malkauns,Malkauns,1
+O,x,raga:Bhairavi (thaat),t02r04s2,Malkauns,Malkauns,1
+O,x,raga:Bhairavi (thaat),t02r04s3,Malkauns,Malkauns,1
+O,x,raga:Bhairavi (thaat),t02r04s4,Malkauns,Malkauns,1
+O,x,raga:Bilaval (thaat),t03r00s0,Alhaiya Bilaval,Alhaiya Bilaval,1
+O,x,raga:Bilaval (thaat),t03r00s3,Alhaiya Bilaval,Alhaiya Bilaval,1
+O,x,raga:Bilaval (thaat),t03r01s0,Bhinna Shadja,Bhinna Shadja,1
+O,x,raga:Bilaval (thaat),t03r01s2,Bhinna Shadja,Bhinna Shadja,1
+O,x,raga:Bilaval (thaat),t03r01s3,Bhinna Shadja,Bhinna Shadja,1
+O,x,raga:Bilaval (thaat),t03r01s4,Bhinna Shadja,Bhinna Shadja,1
+O,x,raga:Bilaval (thaat),t03r02s2,Bihag,Pahadi,0
+O,x,raga:Bilaval (thaat),t03r02s4,Bihag,Bihag,1
+O,x,raga:Bilaval (thaat),t03r03s0,Bilaval,Bilaval,1
+O,x,raga:Bilaval (thaat),t03r03s1,Bilaval,Bilaval,1
+O,x,raga:Bilaval (thaat),t03r03s2,Bilaval,Bilaval,1
+O,x,raga:Bilaval (thaat),t03r03s3,Bilaval,Bilaval,1
+O,x,raga:Bilaval (thaat),t03r03s4,Bilaval,Bilaval,1
+O,x,raga:Bilaval (thaat),t03r04s0,Durga,Durga,1
+O,x,raga:Bilaval (thaat),t03r04s2,Durga,Durga,1
+O,x,raga:Bilaval (thaat),t03r04s3,Durga,Durga,1
+O,x,raga:Bilaval (thaat),t03r04s4,Durga,Durga,1
+O,x,raga:Bilaval (thaat),t03r05s0,Hemant,Hemant,1
+O,x,raga:Bilaval (thaat),t03r05s1,Hemant,Hemant,1
+O,x,raga:Bilaval (thaat),t03r05s3,Hemant,Bhinna Shadja,0
+O,x,raga:Bilaval (thaat),t03r05s4,Hemant,Hemant,1
+O,x,raga:Bilaval (thaat),t03r06s0,Pahadi,Pahadi,1
+O,x,raga:Bilaval (thaat),t03r06s3,Pahadi,Bilaval,0
+O,x,raga:Kafi (thaat),t04r00s4,Abhogi,Abhogi,1
+O,x,raga:Kafi (thaat),t04r01s4,Bageshree,Bageshree,1
+O,x,raga:Kafi (thaat),t04r03s0,Barwa,Barwa,1
+O,x,raga:Kafi (thaat),t04r03s1,Barwa,Barwa,1
+O,x,raga:Kafi (thaat),t04r03s3,Barwa,Barwa,1
+O,x,raga:Kafi (thaat),t04r03s4,Barwa,Barwa,1
+O,x,raga:Kafi (thaat),t04r04s1,Bhimpalasi,Megh Malhar,0
+O,x,raga:Kafi (thaat),t04r04s3,Bhimpalasi,Abhogi,0
+O,x,raga:Kafi (thaat),t04r05s0,Kafi,Kafi,1
+O,x,raga:Kafi (thaat),t04r05s2,Kafi,Kafi,1
+O,x,raga:Kafi (thaat),t04r05s3,Kafi,Kafi,1
+O,x,raga:Kafi (thaat),t04r05s4,Kafi,Kafi,1
+O,x,raga:Kafi (thaat),t04r06s1,Malhar,Megh Malhar,0
+O,x,raga:Kafi (thaat),t04r06s4,Malhar,Malhar,1
+O,x,raga:Kafi (thaat),t04r07s0,Megh,Megh,1
+O,x,raga:Kafi (thaat),t04r07s2,Megh,Megh,1
+O,x,raga:Kafi (thaat),t04r07s3,Megh,Megh,1
+O,x,raga:Kafi (thaat),t04r08s0,Megh Malhar,Megh Malhar,1
+O,x,raga:Kafi (thaat),t04r08s1,Megh Malhar,Megh Malhar,1
+O,x,raga:Kafi (thaat),t04r08s2,Megh Malhar,Megh Malhar,1
+O,x,raga:Kafi (thaat),t04r08s4,Megh Malhar,Megh Malhar,1
+O,x,raga:Kafi (thaat),t04r09s0,sarang,sarang,1
+O,x,raga:Kafi (thaat),t04r09s1,sarang,Kafi,0
+O,x,raga:Kafi (thaat),t04r09s3,sarang,sarang,1
+O,x,raga:Kalyan (thaat),t05r00s0,Bhoopali,Bhoopali,1
+O,x,raga:Kalyan (thaat),t05r00s1,Bhoopali,Bhoopali,1
+O,x,raga:Kalyan (thaat),t05r00s2,Bhoopali,Bhoopali,1
+O,x,raga:Kalyan (thaat),t05r00s4,Bhoopali,Bhoopali,1
+O,x,raga:Kalyan (thaat),t05r01s1,Hindol,Hindol,1
+O,x,raga:Kalyan (thaat),t05r01s2,Hindol,Hindol,1
+O,x,raga:Kalyan (thaat),t05r01s3,Hindol,Hindol,1
+O,x,raga:Kalyan (thaat),t05r01s4,Hindol,Hindol,1
+O,x,raga:Kalyan (thaat),t05r02s0,Kedar,Kedar,1
+O,x,raga:Kalyan (thaat),t05r02s2,Kedar,Kedar,1
+O,x,raga:Kalyan (thaat),t05r02s3,Kedar,Kedar,1
+O,x,raga:Kalyan (thaat),t05r02s4,Kedar,Kedar,1
+O,x,raga:Kalyan (thaat),t05r03s0,Yaman Kalyan,Yaman Kalyan,1
+O,x,raga:Kalyan (thaat),t05r03s2,Yaman Kalyan,Yaman or Kalyan,0
+O,x,raga:Kalyan (thaat),t05r03s3,Yaman Kalyan,Yaman Kalyan,1
+O,x,raga:Kalyan (thaat),t05r03s4,Yaman Kalyan,Yaman Kalyan,1
+O,x,raga:Kalyan (thaat),t05r04s0,Yaman or Kalyan,Yaman or Kalyan,1
+O,x,raga:Kalyan (thaat),t05r04s1,Yaman or Kalyan,Yaman or Kalyan,1
+O,x,raga:Kalyan (thaat),t05r04s3,Yaman or Kalyan,Yaman or Kalyan,1
+O,x,raga:Kalyan (thaat),t05r04s4,Yaman or Kalyan,Yaman or Kalyan,1
+O,x,raga:Kalyan (thaat),t05r05s3,suddha kalyan,suddha kalyan,1
+O,x,raga:Kalyan (thaat),t05r05s4,suddha kalyan,suddha kalyan,1
+O,x,raga:Khamaj (thaat),t06r00s0,Desh,Desh,1
+O,x,raga:Khamaj (thaat),t06r00s1,Desh,Desh,1
+O,x,raga:Khamaj (thaat),t06r00s2,Desh,Desh,1
+O,x,raga:Khamaj (thaat),t06r00s3,Desh,Desh,1
+O,x,raga:Khamaj (thaat),t06r00s4,Desh,Desh,1
+O,x,raga:Khamaj (thaat),t06r01s0,Jhinjhoti,Jhinjhoti,1
+O,x,raga:Khamaj (thaat),t06r01s2,Jhinjhoti,Jhinjhoti,1
+O,x,raga:Khamaj (thaat),t06r01s3,Jhinjhoti,Jhinjhoti,1
+O,x,raga:Khamaj (thaat),t06r01s4,Jhinjhoti,Jhinjhoti,1
+O,x,raga:Khamaj (thaat),t06r02s0,Khamaj,Khamaj,1
+O,x,raga:Khamaj (thaat),t06r02s1,Khamaj,Khamaj,1
+O,x,raga:Khamaj (thaat),t06r02s2,Khamaj,Khamaj,1
+O,x,raga:Khamaj (thaat),t06r02s3,Khamaj,Khamaj,1
+O,x,raga:Khamaj (thaat),t06r03s0,Rageshree,Rageshree,1
+O,x,raga:Khamaj (thaat),t06r03s2,Rageshree,Rageshree,1
+O,x,raga:Khamaj (thaat),t06r03s3,Rageshree,Rageshree,1
+O,x,raga:Khamaj (thaat),t06r03s4,Rageshree,Rageshree,1
+O,x,raga:Khamaj (thaat),t06r04s0,Sorath,Sorath,1
+O,x,raga:Khamaj (thaat),t06r04s1,Sorath,Sorath,1
+O,x,raga:Khamaj (thaat),t06r04s2,Sorath,Sorath,1
+O,x,raga:Khamaj (thaat),t06r04s3,Sorath,Sorath,1
+O,x,raga:Khamaj (thaat),t06r04s4,Sorath,Sorath,1
+O,x,raga:Marva (thaat),t07r00s0,Bhatiyar,Bhatiyar,1
+O,x,raga:Marva (thaat),t07r00s1,Bhatiyar,Bhatiyar,1
+O,x,raga:Marva (thaat),t07r00s3,Bhatiyar,Bhatiyar,1
+O,x,raga:Marva (thaat),t07r01s0,Marva,Marva,1
+O,x,raga:Marva (thaat),t07r01s1,Marva,Marva,1
+O,x,raga:Marva (thaat),t07r01s2,Marva,Marva,1
+O,x,raga:Marva (thaat),t07r01s3,Marva,Marva,1
+O,x,raga:Marva (thaat),t07r01s4,Marva,Marva,1
+O,x,raga:Marva (thaat),t07r02s1,Purba,Purba,1
+O,x,raga:Marva (thaat),t07r02s3,Purba,Purba,1
+O,x,raga:Marva (thaat),t07r03s0,Puriya,Puriya,1
+O,x,raga:Marva (thaat),t07r03s2,Puriya,Puriya,1
+O,x,raga:Marva (thaat),t07r03s3,Puriya,Puriya,1
+O,x,raga:Marva (thaat),t07r04s0,Sohni,Sohni,1
+O,x,raga:Marva (thaat),t07r04s1,Sohni,Sohni,1
+O,x,raga:Marva (thaat),t07r04s2,Sohni,Sohni,1
+O,x,raga:Marva (thaat),t07r04s3,Sohni,Sohni,1
+O,x,raga:Poorvi (thaat),t08r00s0,Basant,Basant,1
+O,x,raga:Poorvi (thaat),t08r00s1,Basant,Basant,1
+O,x,raga:Poorvi (thaat),t08r00s2,Basant,Basant,1
+O,x,raga:Poorvi (thaat),t08r01s1,Deepak,Deepak,1
+O,x,raga:Poorvi (thaat),t08r01s2,Deepak,Deepak,1
+O,x,raga:Poorvi (thaat),t08r01s3,Deepak,Deepak,1
+O,x,raga:Poorvi (thaat),t08r01s4,Deepak,Deepak,1
+O,x,raga:Poorvi (thaat),t08r02s0,Gauri,Gauri,1
+O,x,raga:Poorvi (thaat),t08r02s2,Gauri,Gauri,1
+O,x,raga:Poorvi (thaat),t08r02s3,Gauri,Gauri,1
+O,x,raga:Poorvi (thaat),t08r03s0,Lalit,Basant,0
+O,x,raga:Poorvi (thaat),t08r03s1,Lalit,Lalit,1
+O,x,raga:Poorvi (thaat),t08r03s2,Lalit,Lalit,1
+O,x,raga:Poorvi (thaat),t08r03s4,Lalit,Lalit,1
+O,x,raga:Poorvi (thaat),t08r04s1,Poorvi,Poorvi,1
+O,x,raga:Poorvi (thaat),t08r04s2,Poorvi,Poorvi,1
+O,x,raga:Poorvi (thaat),t08r04s3,Poorvi,Poorvi,1
+O,x,raga:Poorvi (thaat),t08r04s4,Poorvi,Poorvi,1
+O,x,raga:Poorvi (thaat),t08r05s0,Shree,Basant,0
+O,x,raga:Poorvi (thaat),t08r05s1,Shree,Shree,1
+O,x,raga:Poorvi (thaat),t08r05s2,Shree,Shree,1
+O,x,raga:Poorvi (thaat),t08r05s4,Shree,Poorvi,0
+O,x,raga:Todi (thaat),t09r00s0,Gujari Todi,Gujari Todi,1
+O,x,raga:Todi (thaat),t09r00s1,Gujari Todi,Gujari Todi,1
+O,x,raga:Todi (thaat),t09r00s2,Gujari Todi,Gujari Todi,1
+O,x,raga:Todi (thaat),t09r00s3,Gujari Todi,Gujari Todi,1
+O,x,raga:Todi (thaat),t09r01s0,Madhuvanti,Madhuvanti,1
+O,x,raga:Todi (thaat),t09r01s1,Madhuvanti,Multani,0
+O,x,raga:Todi (thaat),t09r01s3,Madhuvanti,Madhuvanti,1
+O,x,raga:Todi (thaat),t09r01s4,Madhuvanti,Madhuvanti,1
+O,x,raga:Todi (thaat),t09r02s0,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+O,x,raga:Todi (thaat),t09r02s1,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+O,x,raga:Todi (thaat),t09r02s2,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+O,x,raga:Todi (thaat),t09r02s3,Miyan Ki Todi orTodi or Darbari Todi,Multani,0
+O,x,raga:Todi (thaat),t09r02s4,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+O,x,raga:Todi (thaat),t09r03s0,Multani,Multani,1
+O,x,raga:Todi (thaat),t09r03s1,Multani,Multani,1
+O,x,raga:Todi (thaat),t09r03s2,Multani,Multani,1
+O,x,raga:Todi (thaat),t09r03s3,Multani,Multani,1
+O,x,raga:Todi (thaat),t09r03s4,Multani,Multani,1
+O,x,thaat,t00r00s1,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r00s3,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r01s0,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r01s1,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r01s2,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r01s4,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r02s4,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r03s3,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r03s4,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r04s1,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t00r04s2,Asavari (thaat),Asavari (thaat),1
+O,x,thaat,t01r00s2,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r01s1,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r02s0,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r02s1,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r02s3,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r03s1,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r03s2,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r03s3,Bhairav (thaat),Todi (thaat),0
+O,x,thaat,t01r03s4,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r04s2,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r04s4,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r05s0,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r05s1,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r05s4,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r06s2,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r06s3,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r07s0,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r07s1,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r07s2,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t01r07s4,Bhairav (thaat),Bhairav (thaat),1
+O,x,thaat,t02r00s3,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r00s4,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r02s2,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r02s4,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r03s1,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r03s3,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r03s4,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r04s2,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t02r04s4,Bhairavi (thaat),Bhairavi (thaat),1
+O,x,thaat,t03r00s0,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r00s2,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r00s3,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r01s2,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r01s4,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r02s0,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r02s2,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r02s3,Bilaval (thaat),Poorvi (thaat),0
+O,x,thaat,t03r03s1,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r04s3,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r04s4,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r05s0,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r05s3,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r06s0,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t03r06s3,Bilaval (thaat),Bilaval (thaat),1
+O,x,thaat,t04r00s1,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r00s2,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r00s4,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r01s2,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r02s4,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r03s0,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r03s1,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r03s4,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r04s2,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r04s3,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r05s2,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r05s3,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r06s0,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r06s3,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r07s0,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r07s2,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r08s0,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r08s1,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r08s2,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r09s0,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r09s1,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r09s3,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t04r09s4,Kafi (thaat),Kafi (thaat),1
+O,x,thaat,t05r00s4,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r01s0,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r01s1,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r01s2,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r01s3,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r01s4,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r02s1,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r02s2,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r02s4,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r03s0,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r03s2,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r03s3,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r04s2,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r04s3,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r04s4,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r05s0,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r05s1,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r05s2,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t05r05s3,Kalyan (thaat),Kalyan (thaat),1
+O,x,thaat,t06r00s1,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r00s3,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r02s3,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r03s0,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r03s2,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r04s1,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r04s2,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t06r04s3,Khamaj (thaat),Khamaj (thaat),1
+O,x,thaat,t07r00s0,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r00s1,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r00s2,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r01s3,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r02s0,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r02s2,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r03s1,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r04s0,Marva (thaat),Marva (thaat),1
+O,x,thaat,t07r04s3,Marva (thaat),Marva (thaat),1
+O,x,thaat,t08r00s1,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r00s3,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r01s1,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r01s2,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r02s1,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r02s2,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r02s3,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r03s1,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r03s2,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r03s3,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t08r05s3,Poorvi (thaat),Poorvi (thaat),1
+O,x,thaat,t09r00s1,Todi (thaat),Todi (thaat),1
+O,x,thaat,t09r01s1,Todi (thaat),Todi (thaat),1
+O,x,thaat,t09r01s2,Todi (thaat),Todi (thaat),1
+O,x,thaat,t09r02s2,Todi (thaat),Todi (thaat),1
+O,x,thaat,t09r02s4,Todi (thaat),Todi (thaat),1
+O,x,thaat,t09r03s1,Todi (thaat),Todi (thaat),1
+O,x,thaat,t09r03s4,Todi (thaat),Todi (thaat),1
+S4,0,raga:Asavari (thaat),t00r00s0,Adana,Jaunpuri,0
+S4,0,raga:Asavari (thaat),t00r01s0,Asavari,Asavari,1
+S4,0,raga:Asavari (thaat),t00r03s0,Desi,Jaunpuri,0
+S4,0,raga:Asavari (thaat),t00r04s0,Jaunpuri,Desi,0
+S4,0,raga:Bhairav (thaat),t01r00s0,Ahir Bhairav,Bhairav Bahar,0
+S4,0,raga:Bhairav (thaat),t01r01s0,Basant Mukhari,Ramkali,0
+S4,0,raga:Bhairav (thaat),t01r02s0,Bhairav,Bhairav Bahar,0
+S4,0,raga:Bhairav (thaat),t01r03s0,Bhairav Bahar,Nat Bhairav,0
+S4,0,raga:Bhairav (thaat),t01r04s0,Bibhas,Bhairav,0
+S4,0,raga:Bhairav (thaat),t01r05s0,Komal Bhairav,Komal Bhairav,1
+S4,0,raga:Bhairav (thaat),t01r06s0,Nat Bhairav,Ahir Bhairav,0
+S4,0,raga:Bhairav (thaat),t01r07s0,Ramkali,Ahir Bhairav,0
+S4,0,raga:Bhairavi (thaat),t02r00s0,Bhairavi,Komal Rishabh Asavari,0
+S4,0,raga:Bhairavi (thaat),t02r01s0,Bhupal Todi,Bilaskhani Todi,0
+S4,0,raga:Bhairavi (thaat),t02r02s0,Bilaskhani Todi,Bhupal Todi,0
+S4,0,raga:Bhairavi (thaat),t02r03s0,Komal Rishabh Asavari,Komal Rishabh Asavari,1
+S4,0,raga:Bhairavi (thaat),t02r04s0,Malkauns,Komal Rishabh Asavari,0
+S4,0,raga:Bilaval (thaat),t03r00s0,Alhaiya Bilaval,Durga,0
+S4,0,raga:Bilaval (thaat),t03r01s0,Bhinna Shadja,Durga,0
+S4,0,raga:Bilaval (thaat),t03r02s0,Bihag,Pahadi,0
+S4,0,raga:Bilaval (thaat),t03r03s0,Bilaval,Hemant,0
+S4,0,raga:Bilaval (thaat),t03r04s0,Durga,Durga,1
+S4,0,raga:Bilaval (thaat),t03r05s0,Hemant,Bhinna Shadja,0
+S4,0,raga:Bilaval (thaat),t03r06s0,Pahadi,Pahadi,1
+S4,0,raga:Kafi (thaat),t04r00s0,Abhogi,Malhar,0
+S4,0,raga:Kafi (thaat),t04r01s0,Bageshree,Bhimpalasi,0
+S4,0,raga:Kafi (thaat),t04r02s0,Bahar,Megh Malhar,0
+S4,0,raga:Kafi (thaat),t04r03s0,Barwa,Bageshree,0
+S4,0,raga:Kafi (thaat),t04r04s0,Bhimpalasi,Bageshree,0
+S4,0,raga:Kafi (thaat),t04r05s0,Kafi,Bhimpalasi,0
+S4,0,raga:Kafi (thaat),t04r06s0,Malhar,Bhimpalasi,0
+S4,0,raga:Kafi (thaat),t04r07s0,Megh,Megh Malhar,0
+S4,0,raga:Kafi (thaat),t04r08s0,Megh Malhar,Abhogi,0
+S4,0,raga:Kafi (thaat),t04r09s0,sarang,Bageshree,0
+S4,0,raga:Kalyan (thaat),t05r00s0,Bhoopali,Yaman Kalyan,0
+S4,0,raga:Kalyan (thaat),t05r01s0,Hindol,Hindol,1
+S4,0,raga:Kalyan (thaat),t05r02s0,Kedar,Yaman Kalyan,0
+S4,0,raga:Kalyan (thaat),t05r03s0,Yaman Kalyan,Yaman Kalyan,1
+S4,0,raga:Kalyan (thaat),t05r04s0,Yaman or Kalyan,Yaman or Kalyan,1
+S4,0,raga:Kalyan (thaat),t05r05s0,suddha kalyan,Hindol,0
+S4,0,raga:Khamaj (thaat),t06r00s0,Desh,Rageshree,0
+S4,0,raga:Khamaj (thaat),t06r01s0,Jhinjhoti,Desh,0
+S4,0,raga:Khamaj (thaat),t06r02s0,Khamaj,Rageshree,0
+S4,0,raga:Khamaj (thaat),t06r03s0,Rageshree,Jhinjhoti,0
+S4,0,raga:Khamaj (thaat),t06r04s0,Sorath,Desh,0
+S4,0,raga:Marva (thaat),t07r00s0,Bhatiyar,Marva,0
+S4,0,raga:Marva (thaat),t07r01s0,Marva,Puriya,0
+S4,0,raga:Marva (thaat),t07r02s0,Purba,Bhatiyar,0
+S4,0,raga:Marva (thaat),t07r03s0,Puriya,Bhatiyar,0
+S4,0,raga:Marva (thaat),t07r04s0,Sohni,Bhatiyar,0
+S4,0,raga:Poorvi (thaat),t08r00s0,Basant,Basant,1
+S4,0,raga:Poorvi (thaat),t08r01s0,Deepak,Gauri,0
+S4,0,raga:Poorvi (thaat),t08r02s0,Gauri,Basant,0
+S4,0,raga:Poorvi (thaat),t08r03s0,Lalit,Gauri,0
+S4,0,raga:Poorvi (thaat),t08r04s0,Poorvi,Basant,0
+S4,0,raga:Poorvi (thaat),t08r05s0,Shree,Gauri,0
+S4,0,raga:Todi (thaat),t09r00s0,Gujari Todi,Miyan Ki Todi orTodi or Darbari Todi,0
+S4,0,raga:Todi (thaat),t09r01s0,Madhuvanti,Gujari Todi,0
+S4,0,raga:Todi (thaat),t09r02s0,Miyan Ki Todi orTodi or Darbari Todi,Multani,0
+S4,0,raga:Todi (thaat),t09r03s0,Multani,Miyan Ki Todi orTodi or Darbari Todi,0
+S4,0,thaat,t00r00s0,Asavari (thaat),Kalyan (thaat),0
+S4,0,thaat,t00r01s0,Asavari (thaat),Bhairav (thaat),0
+S4,0,thaat,t00r03s0,Asavari (thaat),Bilaval (thaat),0
+S4,0,thaat,t00r04s0,Asavari (thaat),Bhairav (thaat),0
+S4,0,thaat,t01r00s0,Bhairav (thaat),Bilaval (thaat),0
+S4,0,thaat,t01r01s0,Bhairav (thaat),Bilaval (thaat),0
+S4,0,thaat,t01r02s0,Bhairav (thaat),Bhairav (thaat),1
+S4,0,thaat,t01r03s0,Bhairav (thaat),Kalyan (thaat),0
+S4,0,thaat,t01r04s0,Bhairav (thaat),Marva (thaat),0
+S4,0,thaat,t01r05s0,Bhairav (thaat),Poorvi (thaat),0
+S4,0,thaat,t01r06s0,Bhairav (thaat),Poorvi (thaat),0
+S4,0,thaat,t01r07s0,Bhairav (thaat),Poorvi (thaat),0
+S4,0,thaat,t02r00s0,Bhairavi (thaat),Bhairav (thaat),0
+S4,0,thaat,t02r01s0,Bhairavi (thaat),Bhairav (thaat),0
+S4,0,thaat,t02r02s0,Bhairavi (thaat),Bhairav (thaat),0
+S4,0,thaat,t02r03s0,Bhairavi (thaat),Bhairav (thaat),0
+S4,0,thaat,t02r04s0,Bhairavi (thaat),Poorvi (thaat),0
+S4,0,thaat,t03r00s0,Bilaval (thaat),Bhairav (thaat),0
+S4,0,thaat,t03r01s0,Bilaval (thaat),Marva (thaat),0
+S4,0,thaat,t03r02s0,Bilaval (thaat),Bhairav (thaat),0
+S4,0,thaat,t03r03s0,Bilaval (thaat),Poorvi (thaat),0
+S4,0,thaat,t03r04s0,Bilaval (thaat),Kafi (thaat),0
+S4,0,thaat,t03r05s0,Bilaval (thaat),Bilaval (thaat),1
+S4,0,thaat,t03r06s0,Bilaval (thaat),Bilaval (thaat),1
+S4,0,thaat,t04r00s0,Kafi (thaat),Bilaval (thaat),0
+S4,0,thaat,t04r01s0,Kafi (thaat),Khamaj (thaat),0
+S4,0,thaat,t04r02s0,Kafi (thaat),Asavari (thaat),0
+S4,0,thaat,t04r03s0,Kafi (thaat),Poorvi (thaat),0
+S4,0,thaat,t04r04s0,Kafi (thaat),Bilaval (thaat),0
+S4,0,thaat,t04r05s0,Kafi (thaat),Khamaj (thaat),0
+S4,0,thaat,t04r06s0,Kafi (thaat),Kalyan (thaat),0
+S4,0,thaat,t04r07s0,Kafi (thaat),Bilaval (thaat),0
+S4,0,thaat,t04r08s0,Kafi (thaat),Bilaval (thaat),0
+S4,0,thaat,t04r09s0,Kafi (thaat),Poorvi (thaat),0
+S4,0,thaat,t05r00s0,Kalyan (thaat),Kafi (thaat),0
+S4,0,thaat,t05r01s0,Kalyan (thaat),Bilaval (thaat),0
+S4,0,thaat,t05r02s0,Kalyan (thaat),Poorvi (thaat),0
+S4,0,thaat,t05r03s0,Kalyan (thaat),Kalyan (thaat),1
+S4,0,thaat,t05r04s0,Kalyan (thaat),Bhairav (thaat),0
+S4,0,thaat,t05r05s0,Kalyan (thaat),Bhairav (thaat),0
+S4,0,thaat,t06r00s0,Khamaj (thaat),Kafi (thaat),0
+S4,0,thaat,t06r01s0,Khamaj (thaat),Kalyan (thaat),0
+S4,0,thaat,t06r02s0,Khamaj (thaat),Poorvi (thaat),0
+S4,0,thaat,t06r03s0,Khamaj (thaat),Bhairavi (thaat),0
+S4,0,thaat,t06r04s0,Khamaj (thaat),Poorvi (thaat),0
+S4,0,thaat,t07r00s0,Marva (thaat),Bhairav (thaat),0
+S4,0,thaat,t07r01s0,Marva (thaat),Bhairav (thaat),0
+S4,0,thaat,t07r02s0,Marva (thaat),Bhairav (thaat),0
+S4,0,thaat,t07r03s0,Marva (thaat),Bilaval (thaat),0
+S4,0,thaat,t07r04s0,Marva (thaat),Bilaval (thaat),0
+S4,0,thaat,t08r00s0,Poorvi (thaat),Bhairavi (thaat),0
+S4,0,thaat,t08r01s0,Poorvi (thaat),Bhairav (thaat),0
+S4,0,thaat,t08r02s0,Poorvi (thaat),Bhairav (thaat),0
+S4,0,thaat,t08r03s0,Poorvi (thaat),Bilaval (thaat),0
+S4,0,thaat,t08r04s0,Poorvi (thaat),Bhairav (thaat),0
+S4,0,thaat,t08r05s0,Poorvi (thaat),Kalyan (thaat),0
+S4,0,thaat,t09r00s0,Todi (thaat),Bilaval (thaat),0
+S4,0,thaat,t09r01s0,Todi (thaat),Bilaval (thaat),0
+S4,0,thaat,t09r02s0,Todi (thaat),Bhairav (thaat),0
+S4,0,thaat,t09r03s0,Todi (thaat),Bhairav (thaat),0
+S4,1,raga:Asavari (thaat),t00r00s1,Adana,Asavari,0
+S4,1,raga:Asavari (thaat),t00r01s1,Asavari,Asavari,1
+S4,1,raga:Asavari (thaat),t00r02s1,Darbari,Darbari,1
+S4,1,raga:Asavari (thaat),t00r03s1,Desi,Adana,0
+S4,1,raga:Asavari (thaat),t00r04s1,Jaunpuri,Adana,0
+S4,1,raga:Bhairav (thaat),t01r00s1,Ahir Bhairav,Ahir Bhairav,1
+S4,1,raga:Bhairav (thaat),t01r01s1,Basant Mukhari,Ahir Bhairav,0
+S4,1,raga:Bhairav (thaat),t01r02s1,Bhairav,Basant Mukhari,0
+S4,1,raga:Bhairav (thaat),t01r03s1,Bhairav Bahar,Ahir Bhairav,0
+S4,1,raga:Bhairav (thaat),t01r04s1,Bibhas,Ahir Bhairav,0
+S4,1,raga:Bhairav (thaat),t01r05s1,Komal Bhairav,Ahir Bhairav,0
+S4,1,raga:Bhairav (thaat),t01r06s1,Nat Bhairav,Ramkali,0
+S4,1,raga:Bhairav (thaat),t01r07s1,Ramkali,Ahir Bhairav,0
+S4,1,raga:Bhairavi (thaat),t02r00s1,Bhairavi,Bilaskhani Todi,0
+S4,1,raga:Bhairavi (thaat),t02r01s1,Bhupal Todi,Bhupal Todi,1
+S4,1,raga:Bhairavi (thaat),t02r02s1,Bilaskhani Todi,Bhupal Todi,0
+S4,1,raga:Bhairavi (thaat),t02r03s1,Komal Rishabh Asavari,Bhupal Todi,0
+S4,1,raga:Bhairavi (thaat),t02r04s1,Malkauns,Bilaskhani Todi,0
+S4,1,raga:Bilaval (thaat),t03r00s1,Alhaiya Bilaval,Durga,0
+S4,1,raga:Bilaval (thaat),t03r01s1,Bhinna Shadja,Bilaval,0
+S4,1,raga:Bilaval (thaat),t03r02s1,Bihag,Durga,0
+S4,1,raga:Bilaval (thaat),t03r03s1,Bilaval,Bihag,0
+S4,1,raga:Bilaval (thaat),t03r04s1,Durga,Bilaval,0
+S4,1,raga:Bilaval (thaat),t03r05s1,Hemant,Bilaval,0
+S4,1,raga:Bilaval (thaat),t03r06s1,Pahadi,Bilaval,0
+S4,1,raga:Kafi (thaat),t04r00s1,Abhogi,Bageshree,0
+S4,1,raga:Kafi (thaat),t04r01s1,Bageshree,Bageshree,1
+S4,1,raga:Kafi (thaat),t04r02s1,Bahar,sarang,0
+S4,1,raga:Kafi (thaat),t04r03s1,Barwa,Bhimpalasi,0
+S4,1,raga:Kafi (thaat),t04r04s1,Bhimpalasi,Bageshree,0
+S4,1,raga:Kafi (thaat),t04r05s1,Kafi,Megh,0
+S4,1,raga:Kafi (thaat),t04r06s1,Malhar,Megh,0
+S4,1,raga:Kafi (thaat),t04r07s1,Megh,Megh,1
+S4,1,raga:Kafi (thaat),t04r08s1,Megh Malhar,Megh,0
+S4,1,raga:Kafi (thaat),t04r09s1,sarang,Megh Malhar,0
+S4,1,raga:Kalyan (thaat),t05r00s1,Bhoopali,Yaman Kalyan,0
+S4,1,raga:Kalyan (thaat),t05r01s1,Hindol,Bhoopali,0
+S4,1,raga:Kalyan (thaat),t05r02s1,Kedar,Kedar,1
+S4,1,raga:Kalyan (thaat),t05r03s1,Yaman Kalyan,suddha kalyan,0
+S4,1,raga:Kalyan (thaat),t05r04s1,Yaman or Kalyan,suddha kalyan,0
+S4,1,raga:Kalyan (thaat),t05r05s1,suddha kalyan,Kedar,0
+S4,1,raga:Khamaj (thaat),t06r00s1,Desh,Khamaj,0
+S4,1,raga:Khamaj (thaat),t06r01s1,Jhinjhoti,Rageshree,0
+S4,1,raga:Khamaj (thaat),t06r02s1,Khamaj,Rageshree,0
+S4,1,raga:Khamaj (thaat),t06r03s1,Rageshree,Sorath,0
+S4,1,raga:Khamaj (thaat),t06r04s1,Sorath,Rageshree,0
+S4,1,raga:Marva (thaat),t07r00s1,Bhatiyar,Sohni,0
+S4,1,raga:Marva (thaat),t07r01s1,Marva,Sohni,0
+S4,1,raga:Marva (thaat),t07r02s1,Purba,Purba,1
+S4,1,raga:Marva (thaat),t07r03s1,Puriya,Purba,0
+S4,1,raga:Marva (thaat),t07r04s1,Sohni,Sohni,1
+S4,1,raga:Poorvi (thaat),t08r00s1,Basant,Basant,1
+S4,1,raga:Poorvi (thaat),t08r01s1,Deepak,Basant,0
+S4,1,raga:Poorvi (thaat),t08r02s1,Gauri,Lalit,0
+S4,1,raga:Poorvi (thaat),t08r03s1,Lalit,Lalit,1
+S4,1,raga:Poorvi (thaat),t08r04s1,Poorvi,Shree,0
+S4,1,raga:Poorvi (thaat),t08r05s1,Shree,Deepak,0
+S4,1,raga:Todi (thaat),t09r00s1,Gujari Todi,Gujari Todi,1
+S4,1,raga:Todi (thaat),t09r01s1,Madhuvanti,Gujari Todi,0
+S4,1,raga:Todi (thaat),t09r02s1,Miyan Ki Todi orTodi or Darbari Todi,Gujari Todi,0
+S4,1,raga:Todi (thaat),t09r03s1,Multani,Gujari Todi,0
+S4,1,thaat,t00r00s1,Asavari (thaat),Kalyan (thaat),0
+S4,1,thaat,t00r01s1,Asavari (thaat),Kalyan (thaat),0
+S4,1,thaat,t00r02s1,Asavari (thaat),Bhairavi (thaat),0
+S4,1,thaat,t00r03s1,Asavari (thaat),Bilaval (thaat),0
+S4,1,thaat,t00r04s1,Asavari (thaat),Bhairav (thaat),0
+S4,1,thaat,t01r00s1,Bhairav (thaat),Bhairavi (thaat),0
+S4,1,thaat,t01r01s1,Bhairav (thaat),Bilaval (thaat),0
+S4,1,thaat,t01r02s1,Bhairav (thaat),Kalyan (thaat),0
+S4,1,thaat,t01r03s1,Bhairav (thaat),Bilaval (thaat),0
+S4,1,thaat,t01r04s1,Bhairav (thaat),Marva (thaat),0
+S4,1,thaat,t01r05s1,Bhairav (thaat),Bilaval (thaat),0
+S4,1,thaat,t01r06s1,Bhairav (thaat),Bilaval (thaat),0
+S4,1,thaat,t01r07s1,Bhairav (thaat),Bhairav (thaat),1
+S4,1,thaat,t02r00s1,Bhairavi (thaat),Todi (thaat),0
+S4,1,thaat,t02r01s1,Bhairavi (thaat),Bhairav (thaat),0
+S4,1,thaat,t02r02s1,Bhairavi (thaat),Kafi (thaat),0
+S4,1,thaat,t02r03s1,Bhairavi (thaat),Bhairavi (thaat),1
+S4,1,thaat,t02r04s1,Bhairavi (thaat),Marva (thaat),0
+S4,1,thaat,t03r00s1,Bilaval (thaat),Bhairav (thaat),0
+S4,1,thaat,t03r01s1,Bilaval (thaat),Bhairavi (thaat),0
+S4,1,thaat,t03r02s1,Bilaval (thaat),Bilaval (thaat),1
+S4,1,thaat,t03r03s1,Bilaval (thaat),Bhairavi (thaat),0
+S4,1,thaat,t03r04s1,Bilaval (thaat),Bilaval (thaat),1
+S4,1,thaat,t03r05s1,Bilaval (thaat),Kafi (thaat),0
+S4,1,thaat,t03r06s1,Bilaval (thaat),Kalyan (thaat),0
+S4,1,thaat,t04r00s1,Kafi (thaat),Bhairav (thaat),0
+S4,1,thaat,t04r01s1,Kafi (thaat),Kafi (thaat),1
+S4,1,thaat,t04r02s1,Kafi (thaat),Kafi (thaat),1
+S4,1,thaat,t04r03s1,Kafi (thaat),Bilaval (thaat),0
+S4,1,thaat,t04r04s1,Kafi (thaat),Poorvi (thaat),0
+S4,1,thaat,t04r05s1,Kafi (thaat),Poorvi (thaat),0
+S4,1,thaat,t04r06s1,Kafi (thaat),Khamaj (thaat),0
+S4,1,thaat,t04r07s1,Kafi (thaat),Bilaval (thaat),0
+S4,1,thaat,t04r08s1,Kafi (thaat),Khamaj (thaat),0
+S4,1,thaat,t04r09s1,Kafi (thaat),Bhairavi (thaat),0
+S4,1,thaat,t05r00s1,Kalyan (thaat),Kalyan (thaat),1
+S4,1,thaat,t05r01s1,Kalyan (thaat),Poorvi (thaat),0
+S4,1,thaat,t05r02s1,Kalyan (thaat),Kafi (thaat),0
+S4,1,thaat,t05r03s1,Kalyan (thaat),Poorvi (thaat),0
+S4,1,thaat,t05r04s1,Kalyan (thaat),Bilaval (thaat),0
+S4,1,thaat,t05r05s1,Kalyan (thaat),Khamaj (thaat),0
+S4,1,thaat,t06r00s1,Khamaj (thaat),Marva (thaat),0
+S4,1,thaat,t06r01s1,Khamaj (thaat),Kalyan (thaat),0
+S4,1,thaat,t06r02s1,Khamaj (thaat),Bhairav (thaat),0
+S4,1,thaat,t06r03s1,Khamaj (thaat),Kafi (thaat),0
+S4,1,thaat,t06r04s1,Khamaj (thaat),Bilaval (thaat),0
+S4,1,thaat,t07r00s1,Marva (thaat),Kalyan (thaat),0
+S4,1,thaat,t07r01s1,Marva (thaat),Bilaval (thaat),0
+S4,1,thaat,t07r02s1,Marva (thaat),Bhairavi (thaat),0
+S4,1,thaat,t07r03s1,Marva (thaat),Bilaval (thaat),0
+S4,1,thaat,t07r04s1,Marva (thaat),Marva (thaat),1
+S4,1,thaat,t08r00s1,Poorvi (thaat),Bhairavi (thaat),0
+S4,1,thaat,t08r01s1,Poorvi (thaat),Kalyan (thaat),0
+S4,1,thaat,t08r02s1,Poorvi (thaat),Poorvi (thaat),1
+S4,1,thaat,t08r03s1,Poorvi (thaat),Kafi (thaat),0
+S4,1,thaat,t08r04s1,Poorvi (thaat),Bhairav (thaat),0
+S4,1,thaat,t08r05s1,Poorvi (thaat),Poorvi (thaat),1
+S4,1,thaat,t09r00s1,Todi (thaat),Bilaval (thaat),0
+S4,1,thaat,t09r01s1,Todi (thaat),Asavari (thaat),0
+S4,1,thaat,t09r02s1,Todi (thaat),Bilaval (thaat),0
+S4,1,thaat,t09r03s1,Todi (thaat),Asavari (thaat),0
+S4,2,raga:Asavari (thaat),t00r00s2,Adana,Adana,1
+S4,2,raga:Asavari (thaat),t00r01s2,Asavari,Adana,0
+S4,2,raga:Asavari (thaat),t00r02s2,Darbari,Adana,0
+S4,2,raga:Asavari (thaat),t00r03s2,Desi,Asavari,0
+S4,2,raga:Asavari (thaat),t00r04s2,Jaunpuri,Adana,0
+S4,2,raga:Bhairav (thaat),t01r00s2,Ahir Bhairav,Basant Mukhari,0
+S4,2,raga:Bhairav (thaat),t01r01s2,Basant Mukhari,Komal Bhairav,0
+S4,2,raga:Bhairav (thaat),t01r02s2,Bhairav,Ramkali,0
+S4,2,raga:Bhairav (thaat),t01r03s2,Bhairav Bahar,Nat Bhairav,0
+S4,2,raga:Bhairav (thaat),t01r04s2,Bibhas,Bhairav,0
+S4,2,raga:Bhairav (thaat),t01r05s2,Komal Bhairav,Komal Bhairav,1
+S4,2,raga:Bhairav (thaat),t01r06s2,Nat Bhairav,Nat Bhairav,1
+S4,2,raga:Bhairav (thaat),t01r07s2,Ramkali,Basant Mukhari,0
+S4,2,raga:Bhairavi (thaat),t02r00s2,Bhairavi,Bilaskhani Todi,0
+S4,2,raga:Bhairavi (thaat),t02r01s2,Bhupal Todi,Bhairavi,0
+S4,2,raga:Bhairavi (thaat),t02r02s2,Bilaskhani Todi,Malkauns,0
+S4,2,raga:Bhairavi (thaat),t02r03s2,Komal Rishabh Asavari,Malkauns,0
+S4,2,raga:Bhairavi (thaat),t02r04s2,Malkauns,Bhairavi,0
+S4,2,raga:Bilaval (thaat),t03r00s2,Alhaiya Bilaval,Durga,0
+S4,2,raga:Bilaval (thaat),t03r01s2,Bhinna Shadja,Pahadi,0
+S4,2,raga:Bilaval (thaat),t03r02s2,Bihag,Pahadi,0
+S4,2,raga:Bilaval (thaat),t03r03s2,Bilaval,Durga,0
+S4,2,raga:Bilaval (thaat),t03r04s2,Durga,Pahadi,0
+S4,2,raga:Bilaval (thaat),t03r05s2,Hemant,Durga,0
+S4,2,raga:Bilaval (thaat),t03r06s2,Pahadi,Pahadi,1
+S4,2,raga:Kafi (thaat),t04r00s2,Abhogi,Malhar,0
+S4,2,raga:Kafi (thaat),t04r01s2,Bageshree,sarang,0
+S4,2,raga:Kafi (thaat),t04r02s2,Bahar,Bahar,1
+S4,2,raga:Kafi (thaat),t04r03s2,Barwa,Kafi,0
+S4,2,raga:Kafi (thaat),t04r04s2,Bhimpalasi,Bhimpalasi,1
+S4,2,raga:Kafi (thaat),t04r05s2,Kafi,Kafi,1
+S4,2,raga:Kafi (thaat),t04r06s2,Malhar,Bhimpalasi,0
+S4,2,raga:Kafi (thaat),t04r07s2,Megh,Malhar,0
+S4,2,raga:Kafi (thaat),t04r08s2,Megh Malhar,Kafi,0
+S4,2,raga:Kafi (thaat),t04r09s2,sarang,sarang,1
+S4,2,raga:Kalyan (thaat),t05r00s2,Bhoopali,Yaman or Kalyan,0
+S4,2,raga:Kalyan (thaat),t05r01s2,Hindol,Hindol,1
+S4,2,raga:Kalyan (thaat),t05r02s2,Kedar,Yaman or Kalyan,0
+S4,2,raga:Kalyan (thaat),t05r03s2,Yaman Kalyan,Yaman or Kalyan,0
+S4,2,raga:Kalyan (thaat),t05r04s2,Yaman or Kalyan,Kedar,0
+S4,2,raga:Kalyan (thaat),t05r05s2,suddha kalyan,Yaman or Kalyan,0
+S4,2,raga:Khamaj (thaat),t06r00s2,Desh,Sorath,0
+S4,2,raga:Khamaj (thaat),t06r01s2,Jhinjhoti,Sorath,0
+S4,2,raga:Khamaj (thaat),t06r02s2,Khamaj,Jhinjhoti,0
+S4,2,raga:Khamaj (thaat),t06r03s2,Rageshree,Khamaj,0
+S4,2,raga:Khamaj (thaat),t06r04s2,Sorath,Desh,0
+S4,2,raga:Marva (thaat),t07r00s2,Bhatiyar,Bhatiyar,1
+S4,2,raga:Marva (thaat),t07r01s2,Marva,Bhatiyar,0
+S4,2,raga:Marva (thaat),t07r02s2,Purba,Bhatiyar,0
+S4,2,raga:Marva (thaat),t07r03s2,Puriya,Bhatiyar,0
+S4,2,raga:Marva (thaat),t07r04s2,Sohni,Purba,0
+S4,2,raga:Poorvi (thaat),t08r00s2,Basant,Gauri,0
+S4,2,raga:Poorvi (thaat),t08r01s2,Deepak,Shree,0
+S4,2,raga:Poorvi (thaat),t08r02s2,Gauri,Lalit,0
+S4,2,raga:Poorvi (thaat),t08r03s2,Lalit,Shree,0
+S4,2,raga:Poorvi (thaat),t08r04s2,Poorvi,Shree,0
+S4,2,raga:Poorvi (thaat),t08r05s2,Shree,Gauri,0
+S4,2,raga:Todi (thaat),t09r00s2,Gujari Todi,Gujari Todi,1
+S4,2,raga:Todi (thaat),t09r01s2,Madhuvanti,Gujari Todi,0
+S4,2,raga:Todi (thaat),t09r02s2,Miyan Ki Todi orTodi or Darbari Todi,Gujari Todi,0
+S4,2,raga:Todi (thaat),t09r03s2,Multani,Gujari Todi,0
+S4,2,thaat,t00r00s2,Asavari (thaat),Bilaval (thaat),0
+S4,2,thaat,t00r01s2,Asavari (thaat),Bilaval (thaat),0
+S4,2,thaat,t00r02s2,Asavari (thaat),Bhairav (thaat),0
+S4,2,thaat,t00r03s2,Asavari (thaat),Khamaj (thaat),0
+S4,2,thaat,t00r04s2,Asavari (thaat),Poorvi (thaat),0
+S4,2,thaat,t01r00s2,Bhairav (thaat),Bhairav (thaat),1
+S4,2,thaat,t01r01s2,Bhairav (thaat),Bhairav (thaat),1
+S4,2,thaat,t01r02s2,Bhairav (thaat),Kafi (thaat),0
+S4,2,thaat,t01r03s2,Bhairav (thaat),Asavari (thaat),0
+S4,2,thaat,t01r04s2,Bhairav (thaat),Poorvi (thaat),0
+S4,2,thaat,t01r05s2,Bhairav (thaat),Marva (thaat),0
+S4,2,thaat,t01r06s2,Bhairav (thaat),Bilaval (thaat),0
+S4,2,thaat,t01r07s2,Bhairav (thaat),Kafi (thaat),0
+S4,2,thaat,t02r00s2,Bhairavi (thaat),Kafi (thaat),0
+S4,2,thaat,t02r01s2,Bhairavi (thaat),Marva (thaat),0
+S4,2,thaat,t02r02s2,Bhairavi (thaat),Bilaval (thaat),0
+S4,2,thaat,t02r03s2,Bhairavi (thaat),Kafi (thaat),0
+S4,2,thaat,t02r04s2,Bhairavi (thaat),Asavari (thaat),0
+S4,2,thaat,t03r00s2,Bilaval (thaat),Bilaval (thaat),1
+S4,2,thaat,t03r01s2,Bilaval (thaat),Poorvi (thaat),0
+S4,2,thaat,t03r02s2,Bilaval (thaat),Bilaval (thaat),1
+S4,2,thaat,t03r03s2,Bilaval (thaat),Poorvi (thaat),0
+S4,2,thaat,t03r04s2,Bilaval (thaat),Asavari (thaat),0
+S4,2,thaat,t03r05s2,Bilaval (thaat),Khamaj (thaat),0
+S4,2,thaat,t03r06s2,Bilaval (thaat),Marva (thaat),0
+S4,2,thaat,t04r00s2,Kafi (thaat),Kalyan (thaat),0
+S4,2,thaat,t04r01s2,Kafi (thaat),Kalyan (thaat),0
+S4,2,thaat,t04r02s2,Kafi (thaat),Kafi (thaat),1
+S4,2,thaat,t04r03s2,Kafi (thaat),Kalyan (thaat),0
+S4,2,thaat,t04r04s2,Kafi (thaat),Kafi (thaat),1
+S4,2,thaat,t04r05s2,Kafi (thaat),Kafi (thaat),1
+S4,2,thaat,t04r06s2,Kafi (thaat),Asavari (thaat),0
+S4,2,thaat,t04r07s2,Kafi (thaat),Kafi (thaat),1
+S4,2,thaat,t04r08s2,Kafi (thaat),Kafi (thaat),1
+S4,2,thaat,t04r09s2,Kafi (thaat),Kafi (thaat),1
+S4,2,thaat,t05r00s2,Kalyan (thaat),Kafi (thaat),0
+S4,2,thaat,t05r01s2,Kalyan (thaat),Bilaval (thaat),0
+S4,2,thaat,t05r02s2,Kalyan (thaat),Marva (thaat),0
+S4,2,thaat,t05r03s2,Kalyan (thaat),Bilaval (thaat),0
+S4,2,thaat,t05r04s2,Kalyan (thaat),Asavari (thaat),0
+S4,2,thaat,t05r05s2,Kalyan (thaat),Kafi (thaat),0
+S4,2,thaat,t06r00s2,Khamaj (thaat),Kafi (thaat),0
+S4,2,thaat,t06r01s2,Khamaj (thaat),Kafi (thaat),0
+S4,2,thaat,t06r02s2,Khamaj (thaat),Kafi (thaat),0
+S4,2,thaat,t06r03s2,Khamaj (thaat),Bhairav (thaat),0
+S4,2,thaat,t06r04s2,Khamaj (thaat),Poorvi (thaat),0
+S4,2,thaat,t07r00s2,Marva (thaat),Marva (thaat),1
+S4,2,thaat,t07r01s2,Marva (thaat),Kafi (thaat),0
+S4,2,thaat,t07r02s2,Marva (thaat),Poorvi (thaat),0
+S4,2,thaat,t07r03s2,Marva (thaat),Asavari (thaat),0
+S4,2,thaat,t07r04s2,Marva (thaat),Khamaj (thaat),0
+S4,2,thaat,t08r00s2,Poorvi (thaat),Poorvi (thaat),1
+S4,2,thaat,t08r01s2,Poorvi (thaat),Khamaj (thaat),0
+S4,2,thaat,t08r02s2,Poorvi (thaat),Kafi (thaat),0
+S4,2,thaat,t08r03s2,Poorvi (thaat),Bilaval (thaat),0
+S4,2,thaat,t08r04s2,Poorvi (thaat),Bilaval (thaat),0
+S4,2,thaat,t08r05s2,Poorvi (thaat),Bhairav (thaat),0
+S4,2,thaat,t09r00s2,Todi (thaat),Bilaval (thaat),0
+S4,2,thaat,t09r01s2,Todi (thaat),Kafi (thaat),0
+S4,2,thaat,t09r02s2,Todi (thaat),Bilaval (thaat),0
+S4,2,thaat,t09r03s2,Todi (thaat),Bhairavi (thaat),0
+S4,3,raga:Asavari (thaat),t00r00s3,Adana,Adana,1
+S4,3,raga:Asavari (thaat),t00r01s3,Asavari,Adana,0
+S4,3,raga:Asavari (thaat),t00r03s3,Desi,Jaunpuri,0
+S4,3,raga:Asavari (thaat),t00r04s3,Jaunpuri,Desi,0
+S4,3,raga:Bhairav (thaat),t01r00s3,Ahir Bhairav,Bibhas,0
+S4,3,raga:Bhairav (thaat),t01r01s3,Basant Mukhari,Ramkali,0
+S4,3,raga:Bhairav (thaat),t01r02s3,Bhairav,Bhairav,1
+S4,3,raga:Bhairav (thaat),t01r03s3,Bhairav Bahar,Basant Mukhari,0
+S4,3,raga:Bhairav (thaat),t01r04s3,Bibhas,Bibhas,1
+S4,3,raga:Bhairav (thaat),t01r05s3,Komal Bhairav,Bhairav,0
+S4,3,raga:Bhairav (thaat),t01r06s3,Nat Bhairav,Bibhas,0
+S4,3,raga:Bhairav (thaat),t01r07s3,Ramkali,Bibhas,0
+S4,3,raga:Bhairavi (thaat),t02r00s3,Bhairavi,Komal Rishabh Asavari,0
+S4,3,raga:Bhairavi (thaat),t02r01s3,Bhupal Todi,Bilaskhani Todi,0
+S4,3,raga:Bhairavi (thaat),t02r02s3,Bilaskhani Todi,Malkauns,0
+S4,3,raga:Bhairavi (thaat),t02r03s3,Komal Rishabh Asavari,Bilaskhani Todi,0
+S4,3,raga:Bhairavi (thaat),t02r04s3,Malkauns,Bhairavi,0
+S4,3,raga:Bilaval (thaat),t03r00s3,Alhaiya Bilaval,Bilaval,0
+S4,3,raga:Bilaval (thaat),t03r01s3,Bhinna Shadja,Alhaiya Bilaval,0
+S4,3,raga:Bilaval (thaat),t03r02s3,Bihag,Alhaiya Bilaval,0
+S4,3,raga:Bilaval (thaat),t03r03s3,Bilaval,Bilaval,1
+S4,3,raga:Bilaval (thaat),t03r04s3,Durga,Alhaiya Bilaval,0
+S4,3,raga:Bilaval (thaat),t03r05s3,Hemant,Alhaiya Bilaval,0
+S4,3,raga:Bilaval (thaat),t03r06s3,Pahadi,Bilaval,0
+S4,3,raga:Kafi (thaat),t04r00s3,Abhogi,Malhar,0
+S4,3,raga:Kafi (thaat),t04r01s3,Bageshree,Kafi,0
+S4,3,raga:Kafi (thaat),t04r02s3,Bahar,Barwa,0
+S4,3,raga:Kafi (thaat),t04r03s3,Barwa,Malhar,0
+S4,3,raga:Kafi (thaat),t04r04s3,Bhimpalasi,Abhogi,0
+S4,3,raga:Kafi (thaat),t04r05s3,Kafi,Bhimpalasi,0
+S4,3,raga:Kafi (thaat),t04r06s3,Malhar,Malhar,1
+S4,3,raga:Kafi (thaat),t04r07s3,Megh,Abhogi,0
+S4,3,raga:Kafi (thaat),t04r08s3,Megh Malhar,Megh,0
+S4,3,raga:Kafi (thaat),t04r09s3,sarang,sarang,1
+S4,3,raga:Kalyan (thaat),t05r00s3,Bhoopali,Yaman or Kalyan,0
+S4,3,raga:Kalyan (thaat),t05r01s3,Hindol,Hindol,1
+S4,3,raga:Kalyan (thaat),t05r02s3,Kedar,Yaman Kalyan,0
+S4,3,raga:Kalyan (thaat),t05r03s3,Yaman Kalyan,Yaman Kalyan,1
+S4,3,raga:Kalyan (thaat),t05r04s3,Yaman or Kalyan,Yaman Kalyan,0
+S4,3,raga:Kalyan (thaat),t05r05s3,suddha kalyan,Yaman Kalyan,0
+S4,3,raga:Khamaj (thaat),t06r00s3,Desh,Sorath,0
+S4,3,raga:Khamaj (thaat),t06r01s3,Jhinjhoti,Khamaj,0
+S4,3,raga:Khamaj (thaat),t06r02s3,Khamaj,Desh,0
+S4,3,raga:Khamaj (thaat),t06r03s3,Rageshree,Rageshree,1
+S4,3,raga:Khamaj (thaat),t06r04s3,Sorath,Desh,0
+S4,3,raga:Marva (thaat),t07r00s3,Bhatiyar,Bhatiyar,1
+S4,3,raga:Marva (thaat),t07r01s3,Marva,Sohni,0
+S4,3,raga:Marva (thaat),t07r02s3,Purba,Puriya,0
+S4,3,raga:Marva (thaat),t07r03s3,Puriya,Purba,0
+S4,3,raga:Marva (thaat),t07r04s3,Sohni,Marva,0
+S4,3,raga:Poorvi (thaat),t08r00s3,Basant,Shree,0
+S4,3,raga:Poorvi (thaat),t08r01s3,Deepak,Shree,0
+S4,3,raga:Poorvi (thaat),t08r02s3,Gauri,Shree,0
+S4,3,raga:Poorvi (thaat),t08r03s3,Lalit,Basant,0
+S4,3,raga:Poorvi (thaat),t08r04s3,Poorvi,Shree,0
+S4,3,raga:Poorvi (thaat),t08r05s3,Shree,Lalit,0
+S4,3,raga:Todi (thaat),t09r00s3,Gujari Todi,Gujari Todi,1
+S4,3,raga:Todi (thaat),t09r01s3,Madhuvanti,Madhuvanti,1
+S4,3,raga:Todi (thaat),t09r02s3,Miyan Ki Todi orTodi or Darbari Todi,Gujari Todi,0
+S4,3,raga:Todi (thaat),t09r03s3,Multani,Gujari Todi,0
+S4,3,thaat,t00r00s3,Asavari (thaat),Kafi (thaat),0
+S4,3,thaat,t00r01s3,Asavari (thaat),Bhairavi (thaat),0
+S4,3,thaat,t00r03s3,Asavari (thaat),Kafi (thaat),0
+S4,3,thaat,t00r04s3,Asavari (thaat),Bhairav (thaat),0
+S4,3,thaat,t01r00s3,Bhairav (thaat),Marva (thaat),0
+S4,3,thaat,t01r01s3,Bhairav (thaat),Kalyan (thaat),0
+S4,3,thaat,t01r02s3,Bhairav (thaat),Todi (thaat),0
+S4,3,thaat,t01r03s3,Bhairav (thaat),Kafi (thaat),0
+S4,3,thaat,t01r04s3,Bhairav (thaat),Kafi (thaat),0
+S4,3,thaat,t01r05s3,Bhairav (thaat),Kafi (thaat),0
+S4,3,thaat,t01r06s3,Bhairav (thaat),Asavari (thaat),0
+S4,3,thaat,t01r07s3,Bhairav (thaat),Kalyan (thaat),0
+S4,3,thaat,t02r00s3,Bhairavi (thaat),Kalyan (thaat),0
+S4,3,thaat,t02r01s3,Bhairavi (thaat),Asavari (thaat),0
+S4,3,thaat,t02r02s3,Bhairavi (thaat),Poorvi (thaat),0
+S4,3,thaat,t02r03s3,Bhairavi (thaat),Bhairav (thaat),0
+S4,3,thaat,t02r04s3,Bhairavi (thaat),Kalyan (thaat),0
+S4,3,thaat,t03r00s3,Bilaval (thaat),Khamaj (thaat),0
+S4,3,thaat,t03r01s3,Bilaval (thaat),Bhairav (thaat),0
+S4,3,thaat,t03r02s3,Bilaval (thaat),Marva (thaat),0
+S4,3,thaat,t03r03s3,Bilaval (thaat),Kafi (thaat),0
+S4,3,thaat,t03r04s3,Bilaval (thaat),Kafi (thaat),0
+S4,3,thaat,t03r05s3,Bilaval (thaat),Kalyan (thaat),0
+S4,3,thaat,t03r06s3,Bilaval (thaat),Bilaval (thaat),1
+S4,3,thaat,t04r00s3,Kafi (thaat),Bhairav (thaat),0
+S4,3,thaat,t04r01s3,Kafi (thaat),Khamaj (thaat),0
+S4,3,thaat,t04r02s3,Kafi (thaat),Asavari (thaat),0
+S4,3,thaat,t04r03s3,Kafi (thaat),Bhairav (thaat),0
+S4,3,thaat,t04r04s3,Kafi (thaat),Kafi (thaat),1
+S4,3,thaat,t04r05s3,Kafi (thaat),Bilaval (thaat),0
+S4,3,thaat,t04r06s3,Kafi (thaat),Kalyan (thaat),0
+S4,3,thaat,t04r07s3,Kafi (thaat),Kalyan (thaat),0
+S4,3,thaat,t04r08s3,Kafi (thaat),Kafi (thaat),1
+S4,3,thaat,t04r09s3,Kafi (thaat),Kafi (thaat),1
+S4,3,thaat,t05r00s3,Kalyan (thaat),Asavari (thaat),0
+S4,3,thaat,t05r01s3,Kalyan (thaat),Bilaval (thaat),0
+S4,3,thaat,t05r02s3,Kalyan (thaat),Kalyan (thaat),1
+S4,3,thaat,t05r03s3,Kalyan (thaat),Bhairav (thaat),0
+S4,3,thaat,t05r04s3,Kalyan (thaat),Bilaval (thaat),0
+S4,3,thaat,t05r05s3,Kalyan (thaat),Poorvi (thaat),0
+S4,3,thaat,t06r00s3,Khamaj (thaat),Bhairav (thaat),0
+S4,3,thaat,t06r01s3,Khamaj (thaat),Kalyan (thaat),0
+S4,3,thaat,t06r02s3,Khamaj (thaat),Bilaval (thaat),0
+S4,3,thaat,t06r03s3,Khamaj (thaat),Marva (thaat),0
+S4,3,thaat,t06r04s3,Khamaj (thaat),Kafi (thaat),0
+S4,3,thaat,t07r00s3,Marva (thaat),Asavari (thaat),0
+S4,3,thaat,t07r01s3,Marva (thaat),Khamaj (thaat),0
+S4,3,thaat,t07r02s3,Marva (thaat),Marva (thaat),1
+S4,3,thaat,t07r03s3,Marva (thaat),Khamaj (thaat),0
+S4,3,thaat,t07r04s3,Marva (thaat),Marva (thaat),1
+S4,3,thaat,t08r00s3,Poorvi (thaat),Bhairav (thaat),0
+S4,3,thaat,t08r01s3,Poorvi (thaat),Bilaval (thaat),0
+S4,3,thaat,t08r02s3,Poorvi (thaat),Kalyan (thaat),0
+S4,3,thaat,t08r03s3,Poorvi (thaat),Marva (thaat),0
+S4,3,thaat,t08r04s3,Poorvi (thaat),Kalyan (thaat),0
+S4,3,thaat,t08r05s3,Poorvi (thaat),Kalyan (thaat),0
+S4,3,thaat,t09r00s3,Todi (thaat),Kafi (thaat),0
+S4,3,thaat,t09r01s3,Todi (thaat),Bhairav (thaat),0
+S4,3,thaat,t09r02s3,Todi (thaat),Bhairavi (thaat),0
+S4,3,thaat,t09r03s3,Todi (thaat),Bhairav (thaat),0
+S4,4,raga:Asavari (thaat),t00r00s4,Adana,Darbari,0
+S4,4,raga:Asavari (thaat),t00r01s4,Asavari,Adana,0
+S4,4,raga:Asavari (thaat),t00r02s4,Darbari,Darbari,1
+S4,4,raga:Asavari (thaat),t00r03s4,Desi,Darbari,0
+S4,4,raga:Asavari (thaat),t00r04s4,Jaunpuri,Jaunpuri,1
+S4,4,raga:Bhairav (thaat),t01r00s4,Ahir Bhairav,Ramkali,0
+S4,4,raga:Bhairav (thaat),t01r01s4,Basant Mukhari,Ahir Bhairav,0
+S4,4,raga:Bhairav (thaat),t01r02s4,Bhairav,Ahir Bhairav,0
+S4,4,raga:Bhairav (thaat),t01r03s4,Bhairav Bahar,Ahir Bhairav,0
+S4,4,raga:Bhairav (thaat),t01r04s4,Bibhas,Bibhas,1
+S4,4,raga:Bhairav (thaat),t01r05s4,Komal Bhairav,Komal Bhairav,1
+S4,4,raga:Bhairav (thaat),t01r06s4,Nat Bhairav,Bhairav Bahar,0
+S4,4,raga:Bhairav (thaat),t01r07s4,Ramkali,Bhairav Bahar,0
+S4,4,raga:Bhairavi (thaat),t02r00s4,Bhairavi,Bhairavi,1
+S4,4,raga:Bhairavi (thaat),t02r01s4,Bhupal Todi,Bilaskhani Todi,0
+S4,4,raga:Bhairavi (thaat),t02r02s4,Bilaskhani Todi,Bhairavi,0
+S4,4,raga:Bhairavi (thaat),t02r03s4,Komal Rishabh Asavari,Bhairavi,0
+S4,4,raga:Bhairavi (thaat),t02r04s4,Malkauns,Bhairavi,0
+S4,4,raga:Bilaval (thaat),t03r00s4,Alhaiya Bilaval,Bhinna Shadja,0
+S4,4,raga:Bilaval (thaat),t03r01s4,Bhinna Shadja,Bhinna Shadja,1
+S4,4,raga:Bilaval (thaat),t03r02s4,Bihag,Bihag,1
+S4,4,raga:Bilaval (thaat),t03r03s4,Bilaval,Pahadi,0
+S4,4,raga:Bilaval (thaat),t03r04s4,Durga,Bilaval,0
+S4,4,raga:Bilaval (thaat),t03r05s4,Hemant,Durga,0
+S4,4,raga:Bilaval (thaat),t03r06s4,Pahadi,Pahadi,1
+S4,4,raga:Kafi (thaat),t04r00s4,Abhogi,Barwa,0
+S4,4,raga:Kafi (thaat),t04r01s4,Bageshree,Bhimpalasi,0
+S4,4,raga:Kafi (thaat),t04r02s4,Bahar,sarang,0
+S4,4,raga:Kafi (thaat),t04r03s4,Barwa,Barwa,1
+S4,4,raga:Kafi (thaat),t04r04s4,Bhimpalasi,Barwa,0
+S4,4,raga:Kafi (thaat),t04r05s4,Kafi,Bageshree,0
+S4,4,raga:Kafi (thaat),t04r06s4,Malhar,Abhogi,0
+S4,4,raga:Kafi (thaat),t04r07s4,Megh,Kafi,0
+S4,4,raga:Kafi (thaat),t04r08s4,Megh Malhar,Malhar,0
+S4,4,raga:Kafi (thaat),t04r09s4,sarang,Abhogi,0
+S4,4,raga:Kalyan (thaat),t05r00s4,Bhoopali,Hindol,0
+S4,4,raga:Kalyan (thaat),t05r01s4,Hindol,Yaman or Kalyan,0
+S4,4,raga:Kalyan (thaat),t05r02s4,Kedar,Yaman or Kalyan,0
+S4,4,raga:Kalyan (thaat),t05r03s4,Yaman Kalyan,Hindol,0
+S4,4,raga:Kalyan (thaat),t05r04s4,Yaman or Kalyan,Yaman or Kalyan,1
+S4,4,raga:Kalyan (thaat),t05r05s4,suddha kalyan,Hindol,0
+S4,4,raga:Khamaj (thaat),t06r00s4,Desh,Sorath,0
+S4,4,raga:Khamaj (thaat),t06r01s4,Jhinjhoti,Khamaj,0
+S4,4,raga:Khamaj (thaat),t06r02s4,Khamaj,Desh,0
+S4,4,raga:Khamaj (thaat),t06r03s4,Rageshree,Desh,0
+S4,4,raga:Khamaj (thaat),t06r04s4,Sorath,Desh,0
+S4,4,raga:Marva (thaat),t07r00s4,Bhatiyar,Purba,0
+S4,4,raga:Marva (thaat),t07r01s4,Marva,Marva,1
+S4,4,raga:Marva (thaat),t07r02s4,Purba,Bhatiyar,0
+S4,4,raga:Marva (thaat),t07r03s4,Puriya,Marva,0
+S4,4,raga:Marva (thaat),t07r04s4,Sohni,Sohni,1
+S4,4,raga:Poorvi (thaat),t08r00s4,Basant,Lalit,0
+S4,4,raga:Poorvi (thaat),t08r01s4,Deepak,Shree,0
+S4,4,raga:Poorvi (thaat),t08r02s4,Gauri,Basant,0
+S4,4,raga:Poorvi (thaat),t08r03s4,Lalit,Deepak,0
+S4,4,raga:Poorvi (thaat),t08r04s4,Poorvi,Poorvi,1
+S4,4,raga:Poorvi (thaat),t08r05s4,Shree,Poorvi,0
+S4,4,raga:Todi (thaat),t09r00s4,Gujari Todi,Multani,0
+S4,4,raga:Todi (thaat),t09r01s4,Madhuvanti,Gujari Todi,0
+S4,4,raga:Todi (thaat),t09r02s4,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+S4,4,raga:Todi (thaat),t09r03s4,Multani,Gujari Todi,0
+S4,4,thaat,t00r00s4,Asavari (thaat),Kalyan (thaat),0
+S4,4,thaat,t00r01s4,Asavari (thaat),Kalyan (thaat),0
+S4,4,thaat,t00r02s4,Asavari (thaat),Asavari (thaat),1
+S4,4,thaat,t00r03s4,Asavari (thaat),Bhairavi (thaat),0
+S4,4,thaat,t00r04s4,Asavari (thaat),Bhairav (thaat),0
+S4,4,thaat,t01r00s4,Bhairav (thaat),Todi (thaat),0
+S4,4,thaat,t01r01s4,Bhairav (thaat),Kafi (thaat),0
+S4,4,thaat,t01r02s4,Bhairav (thaat),Poorvi (thaat),0
+S4,4,thaat,t01r03s4,Bhairav (thaat),Kafi (thaat),0
+S4,4,thaat,t01r04s4,Bhairav (thaat),Bhairav (thaat),1
+S4,4,thaat,t01r05s4,Bhairav (thaat),Poorvi (thaat),0
+S4,4,thaat,t01r06s4,Bhairav (thaat),Asavari (thaat),0
+S4,4,thaat,t01r07s4,Bhairav (thaat),Kafi (thaat),0
+S4,4,thaat,t02r00s4,Bhairavi (thaat),Kalyan (thaat),0
+S4,4,thaat,t02r01s4,Bhairavi (thaat),Bhairavi (thaat),1
+S4,4,thaat,t02r02s4,Bhairavi (thaat),Marva (thaat),0
+S4,4,thaat,t02r03s4,Bhairavi (thaat),Bhairav (thaat),0
+S4,4,thaat,t02r04s4,Bhairavi (thaat),Kafi (thaat),0
+S4,4,thaat,t03r00s4,Bilaval (thaat),Marva (thaat),0
+S4,4,thaat,t03r01s4,Bilaval (thaat),Bhairav (thaat),0
+S4,4,thaat,t03r02s4,Bilaval (thaat),Marva (thaat),0
+S4,4,thaat,t03r03s4,Bilaval (thaat),Asavari (thaat),0
+S4,4,thaat,t03r04s4,Bilaval (thaat),Asavari (thaat),0
+S4,4,thaat,t03r05s4,Bilaval (thaat),Bhairav (thaat),0
+S4,4,thaat,t03r06s4,Bilaval (thaat),Poorvi (thaat),0
+S4,4,thaat,t04r00s4,Kafi (thaat),Marva (thaat),0
+S4,4,thaat,t04r01s4,Kafi (thaat),Bilaval (thaat),0
+S4,4,thaat,t04r02s4,Kafi (thaat),Asavari (thaat),0
+S4,4,thaat,t04r03s4,Kafi (thaat),Bhairavi (thaat),0
+S4,4,thaat,t04r04s4,Kafi (thaat),Asavari (thaat),0
+S4,4,thaat,t04r05s4,Kafi (thaat),Kafi (thaat),1
+S4,4,thaat,t04r06s4,Kafi (thaat),Bhairav (thaat),0
+S4,4,thaat,t04r07s4,Kafi (thaat),Kafi (thaat),1
+S4,4,thaat,t04r08s4,Kafi (thaat),Khamaj (thaat),0
+S4,4,thaat,t04r09s4,Kafi (thaat),Bhairav (thaat),0
+S4,4,thaat,t05r00s4,Kalyan (thaat),Kalyan (thaat),1
+S4,4,thaat,t05r01s4,Kalyan (thaat),Bhairav (thaat),0
+S4,4,thaat,t05r02s4,Kalyan (thaat),Bilaval (thaat),0
+S4,4,thaat,t05r03s4,Kalyan (thaat),Bhairav (thaat),0
+S4,4,thaat,t05r04s4,Kalyan (thaat),Kafi (thaat),0
+S4,4,thaat,t05r05s4,Kalyan (thaat),Poorvi (thaat),0
+S4,4,thaat,t06r00s4,Khamaj (thaat),Asavari (thaat),0
+S4,4,thaat,t06r01s4,Khamaj (thaat),Poorvi (thaat),0
+S4,4,thaat,t06r02s4,Khamaj (thaat),Todi (thaat),0
+S4,4,thaat,t06r03s4,Khamaj (thaat),Poorvi (thaat),0
+S4,4,thaat,t06r04s4,Khamaj (thaat),Bhairavi (thaat),0
+S4,4,thaat,t07r00s4,Marva (thaat),Bhairav (thaat),0
+S4,4,thaat,t07r01s4,Marva (thaat),Todi (thaat),0
+S4,4,thaat,t07r02s4,Marva (thaat),Kalyan (thaat),0
+S4,4,thaat,t07r03s4,Marva (thaat),Bhairav (thaat),0
+S4,4,thaat,t07r04s4,Marva (thaat),Marva (thaat),1
+S4,4,thaat,t08r00s4,Poorvi (thaat),Bilaval (thaat),0
+S4,4,thaat,t08r01s4,Poorvi (thaat),Poorvi (thaat),1
+S4,4,thaat,t08r02s4,Poorvi (thaat),Marva (thaat),0
+S4,4,thaat,t08r03s4,Poorvi (thaat),Kafi (thaat),0
+S4,4,thaat,t08r04s4,Poorvi (thaat),Bhairav (thaat),0
+S4,4,thaat,t08r05s4,Poorvi (thaat),Bilaval (thaat),0
+S4,4,thaat,t09r00s4,Todi (thaat),Poorvi (thaat),0
+S4,4,thaat,t09r01s4,Todi (thaat),Poorvi (thaat),0
+S4,4,thaat,t09r02s4,Todi (thaat),Bhairav (thaat),0
+S4,4,thaat,t09r03s4,Todi (thaat),Bilaval (thaat),0
+S3,0,raga:Asavari (thaat),t00r00s0,Adana,Jaunpuri,0
+S3,0,raga:Asavari (thaat),t00r01s0,Asavari,Asavari,1
+S3,0,raga:Asavari (thaat),t00r03s0,Desi,Jaunpuri,0
+S3,0,raga:Asavari (thaat),t00r04s0,Jaunpuri,Jaunpuri,1
+S3,0,raga:Bhairav (thaat),t01r00s0,Ahir Bhairav,Bhairav Bahar,0
+S3,0,raga:Bhairav (thaat),t01r01s0,Basant Mukhari,Ramkali,0
+S3,0,raga:Bhairav (thaat),t01r02s0,Bhairav,Nat Bhairav,0
+S3,0,raga:Bhairav (thaat),t01r03s0,Bhairav Bahar,Ramkali,0
+S3,0,raga:Bhairav (thaat),t01r04s0,Bibhas,Bhairav,0
+S3,0,raga:Bhairav (thaat),t01r05s0,Komal Bhairav,Komal Bhairav,1
+S3,0,raga:Bhairav (thaat),t01r06s0,Nat Bhairav,Ahir Bhairav,0
+S3,0,raga:Bhairav (thaat),t01r07s0,Ramkali,Basant Mukhari,0
+S3,0,raga:Bhairavi (thaat),t02r00s0,Bhairavi,Bhupal Todi,0
+S3,0,raga:Bhairavi (thaat),t02r01s0,Bhupal Todi,Bhupal Todi,1
+S3,0,raga:Bhairavi (thaat),t02r02s0,Bilaskhani Todi,Bhupal Todi,0
+S3,0,raga:Bhairavi (thaat),t02r03s0,Komal Rishabh Asavari,Bhupal Todi,0
+S3,0,raga:Bhairavi (thaat),t02r04s0,Malkauns,Bhupal Todi,0
+S3,0,raga:Bilaval (thaat),t03r00s0,Alhaiya Bilaval,Bihag,0
+S3,0,raga:Bilaval (thaat),t03r01s0,Bhinna Shadja,Hemant,0
+S3,0,raga:Bilaval (thaat),t03r02s0,Bihag,Pahadi,0
+S3,0,raga:Bilaval (thaat),t03r03s0,Bilaval,Pahadi,0
+S3,0,raga:Bilaval (thaat),t03r04s0,Durga,Pahadi,0
+S3,0,raga:Bilaval (thaat),t03r05s0,Hemant,Hemant,1
+S3,0,raga:Bilaval (thaat),t03r06s0,Pahadi,Pahadi,1
+S3,0,raga:Kafi (thaat),t04r00s0,Abhogi,Malhar,0
+S3,0,raga:Kafi (thaat),t04r01s0,Bageshree,Megh,0
+S3,0,raga:Kafi (thaat),t04r02s0,Bahar,Megh Malhar,0
+S3,0,raga:Kafi (thaat),t04r03s0,Barwa,Malhar,0
+S3,0,raga:Kafi (thaat),t04r04s0,Bhimpalasi,Bageshree,0
+S3,0,raga:Kafi (thaat),t04r05s0,Kafi,Megh,0
+S3,0,raga:Kafi (thaat),t04r06s0,Malhar,Megh,0
+S3,0,raga:Kafi (thaat),t04r07s0,Megh,Megh Malhar,0
+S3,0,raga:Kafi (thaat),t04r08s0,Megh Malhar,Megh,0
+S3,0,raga:Kafi (thaat),t04r09s0,sarang,Malhar,0
+S3,0,raga:Kalyan (thaat),t05r00s0,Bhoopali,suddha kalyan,0
+S3,0,raga:Kalyan (thaat),t05r01s0,Hindol,Bhoopali,0
+S3,0,raga:Kalyan (thaat),t05r02s0,Kedar,suddha kalyan,0
+S3,0,raga:Kalyan (thaat),t05r03s0,Yaman Kalyan,Bhoopali,0
+S3,0,raga:Kalyan (thaat),t05r04s0,Yaman or Kalyan,Bhoopali,0
+S3,0,raga:Kalyan (thaat),t05r05s0,suddha kalyan,Bhoopali,0
+S3,0,raga:Khamaj (thaat),t06r00s0,Desh,Rageshree,0
+S3,0,raga:Khamaj (thaat),t06r01s0,Jhinjhoti,Khamaj,0
+S3,0,raga:Khamaj (thaat),t06r02s0,Khamaj,Rageshree,0
+S3,0,raga:Khamaj (thaat),t06r03s0,Rageshree,Jhinjhoti,0
+S3,0,raga:Khamaj (thaat),t06r04s0,Sorath,Desh,0
+S3,0,raga:Marva (thaat),t07r00s0,Bhatiyar,Sohni,0
+S3,0,raga:Marva (thaat),t07r01s0,Marva,Sohni,0
+S3,0,raga:Marva (thaat),t07r02s0,Purba,Sohni,0
+S3,0,raga:Marva (thaat),t07r03s0,Puriya,Sohni,0
+S3,0,raga:Marva (thaat),t07r04s0,Sohni,Sohni,1
+S3,0,raga:Poorvi (thaat),t08r00s0,Basant,Lalit,0
+S3,0,raga:Poorvi (thaat),t08r01s0,Deepak,Lalit,0
+S3,0,raga:Poorvi (thaat),t08r02s0,Gauri,Basant,0
+S3,0,raga:Poorvi (thaat),t08r03s0,Lalit,Basant,0
+S3,0,raga:Poorvi (thaat),t08r04s0,Poorvi,Basant,0
+S3,0,raga:Poorvi (thaat),t08r05s0,Shree,Lalit,0
+S3,0,raga:Todi (thaat),t09r00s0,Gujari Todi,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,0,raga:Todi (thaat),t09r01s0,Madhuvanti,Multani,0
+S3,0,raga:Todi (thaat),t09r02s0,Miyan Ki Todi orTodi or Darbari Todi,Multani,0
+S3,0,raga:Todi (thaat),t09r03s0,Multani,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,0,thaat,t00r00s0,Asavari (thaat),Marva (thaat),0
+S3,0,thaat,t00r01s0,Asavari (thaat),Bhairav (thaat),0
+S3,0,thaat,t00r03s0,Asavari (thaat),Kalyan (thaat),0
+S3,0,thaat,t00r04s0,Asavari (thaat),Kafi (thaat),0
+S3,0,thaat,t01r00s0,Bhairav (thaat),Bhairavi (thaat),0
+S3,0,thaat,t01r01s0,Bhairav (thaat),Khamaj (thaat),0
+S3,0,thaat,t01r02s0,Bhairav (thaat),Bhairav (thaat),1
+S3,0,thaat,t01r03s0,Bhairav (thaat),Kalyan (thaat),0
+S3,0,thaat,t01r04s0,Bhairav (thaat),Kafi (thaat),0
+S3,0,thaat,t01r05s0,Bhairav (thaat),Kafi (thaat),0
+S3,0,thaat,t01r06s0,Bhairav (thaat),Bhairav (thaat),1
+S3,0,thaat,t01r07s0,Bhairav (thaat),Bhairav (thaat),1
+S3,0,thaat,t02r00s0,Bhairavi (thaat),Bhairavi (thaat),1
+S3,0,thaat,t02r01s0,Bhairavi (thaat),Khamaj (thaat),0
+S3,0,thaat,t02r02s0,Bhairavi (thaat),Asavari (thaat),0
+S3,0,thaat,t02r03s0,Bhairavi (thaat),Todi (thaat),0
+S3,0,thaat,t02r04s0,Bhairavi (thaat),Kafi (thaat),0
+S3,0,thaat,t03r00s0,Bilaval (thaat),Kalyan (thaat),0
+S3,0,thaat,t03r01s0,Bilaval (thaat),Asavari (thaat),0
+S3,0,thaat,t03r02s0,Bilaval (thaat),Kafi (thaat),0
+S3,0,thaat,t03r03s0,Bilaval (thaat),Khamaj (thaat),0
+S3,0,thaat,t03r04s0,Bilaval (thaat),Bhairavi (thaat),0
+S3,0,thaat,t03r05s0,Bilaval (thaat),Bilaval (thaat),1
+S3,0,thaat,t03r06s0,Bilaval (thaat),Bhairav (thaat),0
+S3,0,thaat,t04r00s0,Kafi (thaat),Kafi (thaat),1
+S3,0,thaat,t04r01s0,Kafi (thaat),Todi (thaat),0
+S3,0,thaat,t04r02s0,Kafi (thaat),Khamaj (thaat),0
+S3,0,thaat,t04r03s0,Kafi (thaat),Bhairavi (thaat),0
+S3,0,thaat,t04r04s0,Kafi (thaat),Kafi (thaat),1
+S3,0,thaat,t04r05s0,Kafi (thaat),Marva (thaat),0
+S3,0,thaat,t04r06s0,Kafi (thaat),Kalyan (thaat),0
+S3,0,thaat,t04r07s0,Kafi (thaat),Asavari (thaat),0
+S3,0,thaat,t04r08s0,Kafi (thaat),Kafi (thaat),1
+S3,0,thaat,t04r09s0,Kafi (thaat),Khamaj (thaat),0
+S3,0,thaat,t05r00s0,Kalyan (thaat),Kafi (thaat),0
+S3,0,thaat,t05r01s0,Kalyan (thaat),Marva (thaat),0
+S3,0,thaat,t05r02s0,Kalyan (thaat),Khamaj (thaat),0
+S3,0,thaat,t05r03s0,Kalyan (thaat),Kalyan (thaat),1
+S3,0,thaat,t05r04s0,Kalyan (thaat),Bhairav (thaat),0
+S3,0,thaat,t05r05s0,Kalyan (thaat),Bhairav (thaat),0
+S3,0,thaat,t06r00s0,Khamaj (thaat),Asavari (thaat),0
+S3,0,thaat,t06r01s0,Khamaj (thaat),Khamaj (thaat),1
+S3,0,thaat,t06r02s0,Khamaj (thaat),Marva (thaat),0
+S3,0,thaat,t06r03s0,Khamaj (thaat),Bhairavi (thaat),0
+S3,0,thaat,t06r04s0,Khamaj (thaat),Bhairavi (thaat),0
+S3,0,thaat,t07r00s0,Marva (thaat),Bhairavi (thaat),0
+S3,0,thaat,t07r01s0,Marva (thaat),Poorvi (thaat),0
+S3,0,thaat,t07r02s0,Marva (thaat),Kafi (thaat),0
+S3,0,thaat,t07r03s0,Marva (thaat),Khamaj (thaat),0
+S3,0,thaat,t07r04s0,Marva (thaat),Bilaval (thaat),0
+S3,0,thaat,t08r00s0,Poorvi (thaat),Bhairavi (thaat),0
+S3,0,thaat,t08r01s0,Poorvi (thaat),Bilaval (thaat),0
+S3,0,thaat,t08r02s0,Poorvi (thaat),Bhairav (thaat),0
+S3,0,thaat,t08r03s0,Poorvi (thaat),Bilaval (thaat),0
+S3,0,thaat,t08r04s0,Poorvi (thaat),Bhairav (thaat),0
+S3,0,thaat,t08r05s0,Poorvi (thaat),Khamaj (thaat),0
+S3,0,thaat,t09r00s0,Todi (thaat),Kafi (thaat),0
+S3,0,thaat,t09r01s0,Todi (thaat),Bhairavi (thaat),0
+S3,0,thaat,t09r02s0,Todi (thaat),Bhairav (thaat),0
+S3,0,thaat,t09r03s0,Todi (thaat),Bhairavi (thaat),0
+S3,1,raga:Asavari (thaat),t00r00s1,Adana,Asavari,0
+S3,1,raga:Asavari (thaat),t00r01s1,Asavari,Asavari,1
+S3,1,raga:Asavari (thaat),t00r02s1,Darbari,Darbari,1
+S3,1,raga:Asavari (thaat),t00r03s1,Desi,Jaunpuri,0
+S3,1,raga:Asavari (thaat),t00r04s1,Jaunpuri,Adana,0
+S3,1,raga:Bhairav (thaat),t01r00s1,Ahir Bhairav,Bibhas,0
+S3,1,raga:Bhairav (thaat),t01r01s1,Basant Mukhari,Ramkali,0
+S3,1,raga:Bhairav (thaat),t01r02s1,Bhairav,Basant Mukhari,0
+S3,1,raga:Bhairav (thaat),t01r03s1,Bhairav Bahar,Bhairav Bahar,1
+S3,1,raga:Bhairav (thaat),t01r04s1,Bibhas,Bibhas,1
+S3,1,raga:Bhairav (thaat),t01r05s1,Komal Bhairav,Ramkali,0
+S3,1,raga:Bhairav (thaat),t01r06s1,Nat Bhairav,Bibhas,0
+S3,1,raga:Bhairav (thaat),t01r07s1,Ramkali,Bibhas,0
+S3,1,raga:Bhairavi (thaat),t02r00s1,Bhairavi,Malkauns,0
+S3,1,raga:Bhairavi (thaat),t02r01s1,Bhupal Todi,Bhupal Todi,1
+S3,1,raga:Bhairavi (thaat),t02r02s1,Bilaskhani Todi,Bhupal Todi,0
+S3,1,raga:Bhairavi (thaat),t02r03s1,Komal Rishabh Asavari,Bhupal Todi,0
+S3,1,raga:Bhairavi (thaat),t02r04s1,Malkauns,Bhupal Todi,0
+S3,1,raga:Bilaval (thaat),t03r00s1,Alhaiya Bilaval,Bihag,0
+S3,1,raga:Bilaval (thaat),t03r01s1,Bhinna Shadja,Bilaval,0
+S3,1,raga:Bilaval (thaat),t03r02s1,Bihag,Pahadi,0
+S3,1,raga:Bilaval (thaat),t03r03s1,Bilaval,Pahadi,0
+S3,1,raga:Bilaval (thaat),t03r04s1,Durga,Bilaval,0
+S3,1,raga:Bilaval (thaat),t03r05s1,Hemant,Bilaval,0
+S3,1,raga:Bilaval (thaat),t03r06s1,Pahadi,Bilaval,0
+S3,1,raga:Kafi (thaat),t04r00s1,Abhogi,sarang,0
+S3,1,raga:Kafi (thaat),t04r01s1,Bageshree,Bahar,0
+S3,1,raga:Kafi (thaat),t04r02s1,Bahar,Barwa,0
+S3,1,raga:Kafi (thaat),t04r03s1,Barwa,Barwa,1
+S3,1,raga:Kafi (thaat),t04r04s1,Bhimpalasi,Bageshree,0
+S3,1,raga:Kafi (thaat),t04r05s1,Kafi,Bageshree,0
+S3,1,raga:Kafi (thaat),t04r06s1,Malhar,Bageshree,0
+S3,1,raga:Kafi (thaat),t04r07s1,Megh,Bageshree,0
+S3,1,raga:Kafi (thaat),t04r08s1,Megh Malhar,Bageshree,0
+S3,1,raga:Kafi (thaat),t04r09s1,sarang,Bageshree,0
+S3,1,raga:Kalyan (thaat),t05r00s1,Bhoopali,Yaman or Kalyan,0
+S3,1,raga:Kalyan (thaat),t05r01s1,Hindol,Bhoopali,0
+S3,1,raga:Kalyan (thaat),t05r02s1,Kedar,Kedar,1
+S3,1,raga:Kalyan (thaat),t05r03s1,Yaman Kalyan,Kedar,0
+S3,1,raga:Kalyan (thaat),t05r04s1,Yaman or Kalyan,suddha kalyan,0
+S3,1,raga:Kalyan (thaat),t05r05s1,suddha kalyan,Kedar,0
+S3,1,raga:Khamaj (thaat),t06r00s1,Desh,Jhinjhoti,0
+S3,1,raga:Khamaj (thaat),t06r01s1,Jhinjhoti,Jhinjhoti,1
+S3,1,raga:Khamaj (thaat),t06r02s1,Khamaj,Jhinjhoti,0
+S3,1,raga:Khamaj (thaat),t06r03s1,Rageshree,Jhinjhoti,0
+S3,1,raga:Khamaj (thaat),t06r04s1,Sorath,Jhinjhoti,0
+S3,1,raga:Marva (thaat),t07r00s1,Bhatiyar,Puriya,0
+S3,1,raga:Marva (thaat),t07r01s1,Marva,Sohni,0
+S3,1,raga:Marva (thaat),t07r02s1,Purba,Purba,1
+S3,1,raga:Marva (thaat),t07r03s1,Puriya,Purba,0
+S3,1,raga:Marva (thaat),t07r04s1,Sohni,Puriya,0
+S3,1,raga:Poorvi (thaat),t08r00s1,Basant,Lalit,0
+S3,1,raga:Poorvi (thaat),t08r01s1,Deepak,Basant,0
+S3,1,raga:Poorvi (thaat),t08r02s1,Gauri,Lalit,0
+S3,1,raga:Poorvi (thaat),t08r03s1,Lalit,Lalit,1
+S3,1,raga:Poorvi (thaat),t08r04s1,Poorvi,Basant,0
+S3,1,raga:Poorvi (thaat),t08r05s1,Shree,Deepak,0
+S3,1,raga:Todi (thaat),t09r00s1,Gujari Todi,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,1,raga:Todi (thaat),t09r01s1,Madhuvanti,Gujari Todi,0
+S3,1,raga:Todi (thaat),t09r02s1,Miyan Ki Todi orTodi or Darbari Todi,Multani,0
+S3,1,raga:Todi (thaat),t09r03s1,Multani,Gujari Todi,0
+S3,1,thaat,t00r00s1,Asavari (thaat),Asavari (thaat),1
+S3,1,thaat,t00r01s1,Asavari (thaat),Asavari (thaat),1
+S3,1,thaat,t00r02s1,Asavari (thaat),Asavari (thaat),1
+S3,1,thaat,t00r03s1,Asavari (thaat),Asavari (thaat),1
+S3,1,thaat,t00r04s1,Asavari (thaat),Asavari (thaat),1
+S3,1,thaat,t01r00s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t01r01s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t01r02s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t01r03s1,Bhairav (thaat),Poorvi (thaat),0
+S3,1,thaat,t01r04s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t01r05s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t01r06s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t01r07s1,Bhairav (thaat),Asavari (thaat),0
+S3,1,thaat,t02r00s1,Bhairavi (thaat),Asavari (thaat),0
+S3,1,thaat,t02r01s1,Bhairavi (thaat),Todi (thaat),0
+S3,1,thaat,t02r02s1,Bhairavi (thaat),Asavari (thaat),0
+S3,1,thaat,t02r03s1,Bhairavi (thaat),Asavari (thaat),0
+S3,1,thaat,t02r04s1,Bhairavi (thaat),Poorvi (thaat),0
+S3,1,thaat,t03r00s1,Bilaval (thaat),Asavari (thaat),0
+S3,1,thaat,t03r01s1,Bilaval (thaat),Bhairavi (thaat),0
+S3,1,thaat,t03r02s1,Bilaval (thaat),Asavari (thaat),0
+S3,1,thaat,t03r03s1,Bilaval (thaat),Asavari (thaat),0
+S3,1,thaat,t03r04s1,Bilaval (thaat),Poorvi (thaat),0
+S3,1,thaat,t03r05s1,Bilaval (thaat),Poorvi (thaat),0
+S3,1,thaat,t03r06s1,Bilaval (thaat),Asavari (thaat),0
+S3,1,thaat,t04r00s1,Kafi (thaat),Poorvi (thaat),0
+S3,1,thaat,t04r01s1,Kafi (thaat),Poorvi (thaat),0
+S3,1,thaat,t04r02s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r03s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r04s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r05s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r06s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r07s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r08s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t04r09s1,Kafi (thaat),Asavari (thaat),0
+S3,1,thaat,t05r00s1,Kalyan (thaat),Asavari (thaat),0
+S3,1,thaat,t05r01s1,Kalyan (thaat),Poorvi (thaat),0
+S3,1,thaat,t05r02s1,Kalyan (thaat),Poorvi (thaat),0
+S3,1,thaat,t05r03s1,Kalyan (thaat),Asavari (thaat),0
+S3,1,thaat,t05r04s1,Kalyan (thaat),Asavari (thaat),0
+S3,1,thaat,t05r05s1,Kalyan (thaat),Asavari (thaat),0
+S3,1,thaat,t06r00s1,Khamaj (thaat),Poorvi (thaat),0
+S3,1,thaat,t06r01s1,Khamaj (thaat),Asavari (thaat),0
+S3,1,thaat,t06r02s1,Khamaj (thaat),Asavari (thaat),0
+S3,1,thaat,t06r03s1,Khamaj (thaat),Asavari (thaat),0
+S3,1,thaat,t06r04s1,Khamaj (thaat),Asavari (thaat),0
+S3,1,thaat,t07r00s1,Marva (thaat),Asavari (thaat),0
+S3,1,thaat,t07r01s1,Marva (thaat),Asavari (thaat),0
+S3,1,thaat,t07r02s1,Marva (thaat),Poorvi (thaat),0
+S3,1,thaat,t07r03s1,Marva (thaat),Asavari (thaat),0
+S3,1,thaat,t07r04s1,Marva (thaat),Asavari (thaat),0
+S3,1,thaat,t08r00s1,Poorvi (thaat),Asavari (thaat),0
+S3,1,thaat,t08r01s1,Poorvi (thaat),Asavari (thaat),0
+S3,1,thaat,t08r02s1,Poorvi (thaat),Asavari (thaat),0
+S3,1,thaat,t08r03s1,Poorvi (thaat),Poorvi (thaat),1
+S3,1,thaat,t08r04s1,Poorvi (thaat),Asavari (thaat),0
+S3,1,thaat,t08r05s1,Poorvi (thaat),Bilaval (thaat),0
+S3,1,thaat,t09r00s1,Todi (thaat),Asavari (thaat),0
+S3,1,thaat,t09r01s1,Todi (thaat),Asavari (thaat),0
+S3,1,thaat,t09r02s1,Todi (thaat),Asavari (thaat),0
+S3,1,thaat,t09r03s1,Todi (thaat),Asavari (thaat),0
+S3,2,raga:Asavari (thaat),t00r00s2,Adana,Desi,0
+S3,2,raga:Asavari (thaat),t00r01s2,Asavari,Asavari,1
+S3,2,raga:Asavari (thaat),t00r02s2,Darbari,Darbari,1
+S3,2,raga:Asavari (thaat),t00r03s2,Desi,Asavari,0
+S3,2,raga:Asavari (thaat),t00r04s2,Jaunpuri,Desi,0
+S3,2,raga:Bhairav (thaat),t01r00s2,Ahir Bhairav,Basant Mukhari,0
+S3,2,raga:Bhairav (thaat),t01r01s2,Basant Mukhari,Komal Bhairav,0
+S3,2,raga:Bhairav (thaat),t01r02s2,Bhairav,Basant Mukhari,0
+S3,2,raga:Bhairav (thaat),t01r03s2,Bhairav Bahar,Nat Bhairav,0
+S3,2,raga:Bhairav (thaat),t01r04s2,Bibhas,Ahir Bhairav,0
+S3,2,raga:Bhairav (thaat),t01r05s2,Komal Bhairav,Komal Bhairav,1
+S3,2,raga:Bhairav (thaat),t01r06s2,Nat Bhairav,Nat Bhairav,1
+S3,2,raga:Bhairav (thaat),t01r07s2,Ramkali,Basant Mukhari,0
+S3,2,raga:Bhairavi (thaat),t02r00s2,Bhairavi,Malkauns,0
+S3,2,raga:Bhairavi (thaat),t02r01s2,Bhupal Todi,Komal Rishabh Asavari,0
+S3,2,raga:Bhairavi (thaat),t02r02s2,Bilaskhani Todi,Malkauns,0
+S3,2,raga:Bhairavi (thaat),t02r03s2,Komal Rishabh Asavari,Malkauns,0
+S3,2,raga:Bhairavi (thaat),t02r04s2,Malkauns,Komal Rishabh Asavari,0
+S3,2,raga:Bilaval (thaat),t03r00s2,Alhaiya Bilaval,Durga,0
+S3,2,raga:Bilaval (thaat),t03r01s2,Bhinna Shadja,Alhaiya Bilaval,0
+S3,2,raga:Bilaval (thaat),t03r02s2,Bihag,Bihag,1
+S3,2,raga:Bilaval (thaat),t03r03s2,Bilaval,Bihag,0
+S3,2,raga:Bilaval (thaat),t03r04s2,Durga,Alhaiya Bilaval,0
+S3,2,raga:Bilaval (thaat),t03r05s2,Hemant,Bihag,0
+S3,2,raga:Bilaval (thaat),t03r06s2,Pahadi,Alhaiya Bilaval,0
+S3,2,raga:Kafi (thaat),t04r00s2,Abhogi,Barwa,0
+S3,2,raga:Kafi (thaat),t04r01s2,Bageshree,Barwa,0
+S3,2,raga:Kafi (thaat),t04r02s2,Bahar,Bahar,1
+S3,2,raga:Kafi (thaat),t04r03s2,Barwa,Megh,0
+S3,2,raga:Kafi (thaat),t04r04s2,Bhimpalasi,Bhimpalasi,1
+S3,2,raga:Kafi (thaat),t04r05s2,Kafi,Megh Malhar,0
+S3,2,raga:Kafi (thaat),t04r06s2,Malhar,Bhimpalasi,0
+S3,2,raga:Kafi (thaat),t04r07s2,Megh,Malhar,0
+S3,2,raga:Kafi (thaat),t04r08s2,Megh Malhar,Bageshree,0
+S3,2,raga:Kafi (thaat),t04r09s2,sarang,Bahar,0
+S3,2,raga:Kalyan (thaat),t05r00s2,Bhoopali,suddha kalyan,0
+S3,2,raga:Kalyan (thaat),t05r01s2,Hindol,suddha kalyan,0
+S3,2,raga:Kalyan (thaat),t05r02s2,Kedar,Yaman or Kalyan,0
+S3,2,raga:Kalyan (thaat),t05r03s2,Yaman Kalyan,Yaman or Kalyan,0
+S3,2,raga:Kalyan (thaat),t05r04s2,Yaman or Kalyan,suddha kalyan,0
+S3,2,raga:Kalyan (thaat),t05r05s2,suddha kalyan,Yaman or Kalyan,0
+S3,2,raga:Khamaj (thaat),t06r00s2,Desh,Jhinjhoti,0
+S3,2,raga:Khamaj (thaat),t06r01s2,Jhinjhoti,Sorath,0
+S3,2,raga:Khamaj (thaat),t06r02s2,Khamaj,Jhinjhoti,0
+S3,2,raga:Khamaj (thaat),t06r03s2,Rageshree,Jhinjhoti,0
+S3,2,raga:Khamaj (thaat),t06r04s2,Sorath,Rageshree,0
+S3,2,raga:Marva (thaat),t07r00s2,Bhatiyar,Bhatiyar,1
+S3,2,raga:Marva (thaat),t07r01s2,Marva,Purba,0
+S3,2,raga:Marva (thaat),t07r02s2,Purba,Marva,0
+S3,2,raga:Marva (thaat),t07r03s2,Puriya,Sohni,0
+S3,2,raga:Marva (thaat),t07r04s2,Sohni,Marva,0
+S3,2,raga:Poorvi (thaat),t08r00s2,Basant,Gauri,0
+S3,2,raga:Poorvi (thaat),t08r01s2,Deepak,Shree,0
+S3,2,raga:Poorvi (thaat),t08r02s2,Gauri,Basant,0
+S3,2,raga:Poorvi (thaat),t08r03s2,Lalit,Shree,0
+S3,2,raga:Poorvi (thaat),t08r04s2,Poorvi,Shree,0
+S3,2,raga:Poorvi (thaat),t08r05s2,Shree,Gauri,0
+S3,2,raga:Todi (thaat),t09r00s2,Gujari Todi,Multani,0
+S3,2,raga:Todi (thaat),t09r01s2,Madhuvanti,Multani,0
+S3,2,raga:Todi (thaat),t09r02s2,Miyan Ki Todi orTodi or Darbari Todi,Multani,0
+S3,2,raga:Todi (thaat),t09r03s2,Multani,Gujari Todi,0
+S3,2,thaat,t00r00s2,Asavari (thaat),Asavari (thaat),1
+S3,2,thaat,t00r01s2,Asavari (thaat),Asavari (thaat),1
+S3,2,thaat,t00r02s2,Asavari (thaat),Kafi (thaat),0
+S3,2,thaat,t00r03s2,Asavari (thaat),Kafi (thaat),0
+S3,2,thaat,t00r04s2,Asavari (thaat),Asavari (thaat),1
+S3,2,thaat,t01r00s2,Bhairav (thaat),Kafi (thaat),0
+S3,2,thaat,t01r01s2,Bhairav (thaat),Asavari (thaat),0
+S3,2,thaat,t01r02s2,Bhairav (thaat),Asavari (thaat),0
+S3,2,thaat,t01r03s2,Bhairav (thaat),Asavari (thaat),0
+S3,2,thaat,t01r04s2,Bhairav (thaat),Asavari (thaat),0
+S3,2,thaat,t01r05s2,Bhairav (thaat),Kafi (thaat),0
+S3,2,thaat,t01r06s2,Bhairav (thaat),Asavari (thaat),0
+S3,2,thaat,t01r07s2,Bhairav (thaat),Kafi (thaat),0
+S3,2,thaat,t02r00s2,Bhairavi (thaat),Kafi (thaat),0
+S3,2,thaat,t02r01s2,Bhairavi (thaat),Kafi (thaat),0
+S3,2,thaat,t02r02s2,Bhairavi (thaat),Asavari (thaat),0
+S3,2,thaat,t02r03s2,Bhairavi (thaat),Asavari (thaat),0
+S3,2,thaat,t02r04s2,Bhairavi (thaat),Asavari (thaat),0
+S3,2,thaat,t03r00s2,Bilaval (thaat),Asavari (thaat),0
+S3,2,thaat,t03r01s2,Bilaval (thaat),Asavari (thaat),0
+S3,2,thaat,t03r02s2,Bilaval (thaat),Kafi (thaat),0
+S3,2,thaat,t03r03s2,Bilaval (thaat),Asavari (thaat),0
+S3,2,thaat,t03r04s2,Bilaval (thaat),Kafi (thaat),0
+S3,2,thaat,t03r05s2,Bilaval (thaat),Asavari (thaat),0
+S3,2,thaat,t03r06s2,Bilaval (thaat),Kafi (thaat),0
+S3,2,thaat,t04r00s2,Kafi (thaat),Asavari (thaat),0
+S3,2,thaat,t04r01s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r02s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r03s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r04s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r05s2,Kafi (thaat),Asavari (thaat),0
+S3,2,thaat,t04r06s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r07s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r08s2,Kafi (thaat),Kafi (thaat),1
+S3,2,thaat,t04r09s2,Kafi (thaat),Asavari (thaat),0
+S3,2,thaat,t05r00s2,Kalyan (thaat),Asavari (thaat),0
+S3,2,thaat,t05r01s2,Kalyan (thaat),Asavari (thaat),0
+S3,2,thaat,t05r02s2,Kalyan (thaat),Kafi (thaat),0
+S3,2,thaat,t05r03s2,Kalyan (thaat),Kafi (thaat),0
+S3,2,thaat,t05r04s2,Kalyan (thaat),Asavari (thaat),0
+S3,2,thaat,t05r05s2,Kalyan (thaat),Asavari (thaat),0
+S3,2,thaat,t06r00s2,Khamaj (thaat),Kafi (thaat),0
+S3,2,thaat,t06r01s2,Khamaj (thaat),Asavari (thaat),0
+S3,2,thaat,t06r02s2,Khamaj (thaat),Kafi (thaat),0
+S3,2,thaat,t06r03s2,Khamaj (thaat),Asavari (thaat),0
+S3,2,thaat,t06r04s2,Khamaj (thaat),Kafi (thaat),0
+S3,2,thaat,t07r00s2,Marva (thaat),Asavari (thaat),0
+S3,2,thaat,t07r01s2,Marva (thaat),Asavari (thaat),0
+S3,2,thaat,t07r02s2,Marva (thaat),Asavari (thaat),0
+S3,2,thaat,t07r03s2,Marva (thaat),Kafi (thaat),0
+S3,2,thaat,t07r04s2,Marva (thaat),Kafi (thaat),0
+S3,2,thaat,t08r00s2,Poorvi (thaat),Asavari (thaat),0
+S3,2,thaat,t08r01s2,Poorvi (thaat),Asavari (thaat),0
+S3,2,thaat,t08r02s2,Poorvi (thaat),Kafi (thaat),0
+S3,2,thaat,t08r03s2,Poorvi (thaat),Kafi (thaat),0
+S3,2,thaat,t08r04s2,Poorvi (thaat),Asavari (thaat),0
+S3,2,thaat,t08r05s2,Poorvi (thaat),Asavari (thaat),0
+S3,2,thaat,t09r00s2,Todi (thaat),Kafi (thaat),0
+S3,2,thaat,t09r01s2,Todi (thaat),Asavari (thaat),0
+S3,2,thaat,t09r02s2,Todi (thaat),Asavari (thaat),0
+S3,2,thaat,t09r03s2,Todi (thaat),Asavari (thaat),0
+S3,3,raga:Asavari (thaat),t00r00s3,Adana,Desi,0
+S3,3,raga:Asavari (thaat),t00r01s3,Asavari,Jaunpuri,0
+S3,3,raga:Asavari (thaat),t00r03s3,Desi,Jaunpuri,0
+S3,3,raga:Asavari (thaat),t00r04s3,Jaunpuri,Desi,0
+S3,3,raga:Bhairav (thaat),t01r00s3,Ahir Bhairav,Bibhas,0
+S3,3,raga:Bhairav (thaat),t01r01s3,Basant Mukhari,Ramkali,0
+S3,3,raga:Bhairav (thaat),t01r02s3,Bhairav,Bhairav Bahar,0
+S3,3,raga:Bhairav (thaat),t01r03s3,Bhairav Bahar,Ramkali,0
+S3,3,raga:Bhairav (thaat),t01r04s3,Bibhas,Bibhas,1
+S3,3,raga:Bhairav (thaat),t01r05s3,Komal Bhairav,Bhairav Bahar,0
+S3,3,raga:Bhairav (thaat),t01r06s3,Nat Bhairav,Bibhas,0
+S3,3,raga:Bhairav (thaat),t01r07s3,Ramkali,Bibhas,0
+S3,3,raga:Bhairavi (thaat),t02r00s3,Bhairavi,Bhupal Todi,0
+S3,3,raga:Bhairavi (thaat),t02r01s3,Bhupal Todi,Bilaskhani Todi,0
+S3,3,raga:Bhairavi (thaat),t02r02s3,Bilaskhani Todi,Komal Rishabh Asavari,0
+S3,3,raga:Bhairavi (thaat),t02r03s3,Komal Rishabh Asavari,Bhairavi,0
+S3,3,raga:Bhairavi (thaat),t02r04s3,Malkauns,Bilaskhani Todi,0
+S3,3,raga:Bilaval (thaat),t03r00s3,Alhaiya Bilaval,Alhaiya Bilaval,1
+S3,3,raga:Bilaval (thaat),t03r01s3,Bhinna Shadja,Bhinna Shadja,1
+S3,3,raga:Bilaval (thaat),t03r02s3,Bihag,Bhinna Shadja,0
+S3,3,raga:Bilaval (thaat),t03r03s3,Bilaval,Bilaval,1
+S3,3,raga:Bilaval (thaat),t03r04s3,Durga,Alhaiya Bilaval,0
+S3,3,raga:Bilaval (thaat),t03r05s3,Hemant,Bhinna Shadja,0
+S3,3,raga:Bilaval (thaat),t03r06s3,Pahadi,Bihag,0
+S3,3,raga:Kafi (thaat),t04r00s3,Abhogi,Kafi,0
+S3,3,raga:Kafi (thaat),t04r01s3,Bageshree,Kafi,0
+S3,3,raga:Kafi (thaat),t04r02s3,Bahar,Bhimpalasi,0
+S3,3,raga:Kafi (thaat),t04r03s3,Barwa,Kafi,0
+S3,3,raga:Kafi (thaat),t04r04s3,Bhimpalasi,Barwa,0
+S3,3,raga:Kafi (thaat),t04r05s3,Kafi,Bhimpalasi,0
+S3,3,raga:Kafi (thaat),t04r06s3,Malhar,Barwa,0
+S3,3,raga:Kafi (thaat),t04r07s3,Megh,Barwa,0
+S3,3,raga:Kafi (thaat),t04r08s3,Megh Malhar,Megh,0
+S3,3,raga:Kafi (thaat),t04r09s3,sarang,sarang,1
+S3,3,raga:Kalyan (thaat),t05r00s3,Bhoopali,Yaman or Kalyan,0
+S3,3,raga:Kalyan (thaat),t05r01s3,Hindol,Kedar,0
+S3,3,raga:Kalyan (thaat),t05r02s3,Kedar,Yaman Kalyan,0
+S3,3,raga:Kalyan (thaat),t05r03s3,Yaman Kalyan,suddha kalyan,0
+S3,3,raga:Kalyan (thaat),t05r04s3,Yaman or Kalyan,Kedar,0
+S3,3,raga:Kalyan (thaat),t05r05s3,suddha kalyan,Yaman Kalyan,0
+S3,3,raga:Khamaj (thaat),t06r00s3,Desh,Sorath,0
+S3,3,raga:Khamaj (thaat),t06r01s3,Jhinjhoti,Jhinjhoti,1
+S3,3,raga:Khamaj (thaat),t06r02s3,Khamaj,Desh,0
+S3,3,raga:Khamaj (thaat),t06r03s3,Rageshree,Sorath,0
+S3,3,raga:Khamaj (thaat),t06r04s3,Sorath,Sorath,1
+S3,3,raga:Marva (thaat),t07r00s3,Bhatiyar,Marva,0
+S3,3,raga:Marva (thaat),t07r01s3,Marva,Sohni,0
+S3,3,raga:Marva (thaat),t07r02s3,Purba,Sohni,0
+S3,3,raga:Marva (thaat),t07r03s3,Puriya,Sohni,0
+S3,3,raga:Marva (thaat),t07r04s3,Sohni,Marva,0
+S3,3,raga:Poorvi (thaat),t08r00s3,Basant,Poorvi,0
+S3,3,raga:Poorvi (thaat),t08r01s3,Deepak,Shree,0
+S3,3,raga:Poorvi (thaat),t08r02s3,Gauri,Shree,0
+S3,3,raga:Poorvi (thaat),t08r03s3,Lalit,Gauri,0
+S3,3,raga:Poorvi (thaat),t08r04s3,Poorvi,Shree,0
+S3,3,raga:Poorvi (thaat),t08r05s3,Shree,Lalit,0
+S3,3,raga:Todi (thaat),t09r00s3,Gujari Todi,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,3,raga:Todi (thaat),t09r01s3,Madhuvanti,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,3,raga:Todi (thaat),t09r02s3,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+S3,3,raga:Todi (thaat),t09r03s3,Multani,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,3,thaat,t00r00s3,Asavari (thaat),Kafi (thaat),0
+S3,3,thaat,t00r01s3,Asavari (thaat),Bhairavi (thaat),0
+S3,3,thaat,t00r03s3,Asavari (thaat),Asavari (thaat),1
+S3,3,thaat,t00r04s3,Asavari (thaat),Asavari (thaat),1
+S3,3,thaat,t01r00s3,Bhairav (thaat),Poorvi (thaat),0
+S3,3,thaat,t01r01s3,Bhairav (thaat),Bhairav (thaat),1
+S3,3,thaat,t01r02s3,Bhairav (thaat),Kalyan (thaat),0
+S3,3,thaat,t01r03s3,Bhairav (thaat),Bilaval (thaat),0
+S3,3,thaat,t01r04s3,Bhairav (thaat),Kafi (thaat),0
+S3,3,thaat,t01r05s3,Bhairav (thaat),Asavari (thaat),0
+S3,3,thaat,t01r06s3,Bhairav (thaat),Asavari (thaat),0
+S3,3,thaat,t01r07s3,Bhairav (thaat),Bhairavi (thaat),0
+S3,3,thaat,t02r00s3,Bhairavi (thaat),Marva (thaat),0
+S3,3,thaat,t02r01s3,Bhairavi (thaat),Bhairav (thaat),0
+S3,3,thaat,t02r02s3,Bhairavi (thaat),Bhairavi (thaat),1
+S3,3,thaat,t02r03s3,Bhairavi (thaat),Asavari (thaat),0
+S3,3,thaat,t02r04s3,Bhairavi (thaat),Asavari (thaat),0
+S3,3,thaat,t03r00s3,Bilaval (thaat),Bhairav (thaat),0
+S3,3,thaat,t03r01s3,Bilaval (thaat),Todi (thaat),0
+S3,3,thaat,t03r02s3,Bilaval (thaat),Bhairav (thaat),0
+S3,3,thaat,t03r03s3,Bilaval (thaat),Kafi (thaat),0
+S3,3,thaat,t03r04s3,Bilaval (thaat),Asavari (thaat),0
+S3,3,thaat,t03r05s3,Bilaval (thaat),Marva (thaat),0
+S3,3,thaat,t03r06s3,Bilaval (thaat),Kafi (thaat),0
+S3,3,thaat,t04r00s3,Kafi (thaat),Todi (thaat),0
+S3,3,thaat,t04r01s3,Kafi (thaat),Asavari (thaat),0
+S3,3,thaat,t04r02s3,Kafi (thaat),Marva (thaat),0
+S3,3,thaat,t04r03s3,Kafi (thaat),Bhairav (thaat),0
+S3,3,thaat,t04r04s3,Kafi (thaat),Marva (thaat),0
+S3,3,thaat,t04r05s3,Kafi (thaat),Poorvi (thaat),0
+S3,3,thaat,t04r06s3,Kafi (thaat),Kafi (thaat),1
+S3,3,thaat,t04r07s3,Kafi (thaat),Kafi (thaat),1
+S3,3,thaat,t04r08s3,Kafi (thaat),Kafi (thaat),1
+S3,3,thaat,t04r09s3,Kafi (thaat),Kafi (thaat),1
+S3,3,thaat,t05r00s3,Kalyan (thaat),Asavari (thaat),0
+S3,3,thaat,t05r01s3,Kalyan (thaat),Bilaval (thaat),0
+S3,3,thaat,t05r02s3,Kalyan (thaat),Kalyan (thaat),1
+S3,3,thaat,t05r03s3,Kalyan (thaat),Asavari (thaat),0
+S3,3,thaat,t05r04s3,Kalyan (thaat),Bilaval (thaat),0
+S3,3,thaat,t05r05s3,Kalyan (thaat),Poorvi (thaat),0
+S3,3,thaat,t06r00s3,Khamaj (thaat),Bhairav (thaat),0
+S3,3,thaat,t06r01s3,Khamaj (thaat),Asavari (thaat),0
+S3,3,thaat,t06r02s3,Khamaj (thaat),Kafi (thaat),0
+S3,3,thaat,t06r03s3,Khamaj (thaat),Marva (thaat),0
+S3,3,thaat,t06r04s3,Khamaj (thaat),Kafi (thaat),0
+S3,3,thaat,t07r00s3,Marva (thaat),Bhairavi (thaat),0
+S3,3,thaat,t07r01s3,Marva (thaat),Poorvi (thaat),0
+S3,3,thaat,t07r02s3,Marva (thaat),Asavari (thaat),0
+S3,3,thaat,t07r03s3,Marva (thaat),Poorvi (thaat),0
+S3,3,thaat,t07r04s3,Marva (thaat),Bhairav (thaat),0
+S3,3,thaat,t08r00s3,Poorvi (thaat),Bhairav (thaat),0
+S3,3,thaat,t08r01s3,Poorvi (thaat),Khamaj (thaat),0
+S3,3,thaat,t08r02s3,Poorvi (thaat),Asavari (thaat),0
+S3,3,thaat,t08r03s3,Poorvi (thaat),Kafi (thaat),0
+S3,3,thaat,t08r04s3,Poorvi (thaat),Asavari (thaat),0
+S3,3,thaat,t08r05s3,Poorvi (thaat),Bilaval (thaat),0
+S3,3,thaat,t09r00s3,Todi (thaat),Asavari (thaat),0
+S3,3,thaat,t09r01s3,Todi (thaat),Bhairavi (thaat),0
+S3,3,thaat,t09r02s3,Todi (thaat),Bhairavi (thaat),0
+S3,3,thaat,t09r03s3,Todi (thaat),Bhairav (thaat),0
+S3,4,raga:Asavari (thaat),t00r00s4,Adana,Desi,0
+S3,4,raga:Asavari (thaat),t00r01s4,Asavari,Adana,0
+S3,4,raga:Asavari (thaat),t00r02s4,Darbari,Darbari,1
+S3,4,raga:Asavari (thaat),t00r03s4,Desi,Desi,1
+S3,4,raga:Asavari (thaat),t00r04s4,Jaunpuri,Desi,0
+S3,4,raga:Bhairav (thaat),t01r00s4,Ahir Bhairav,Ramkali,0
+S3,4,raga:Bhairav (thaat),t01r01s4,Basant Mukhari,Ramkali,0
+S3,4,raga:Bhairav (thaat),t01r02s4,Bhairav,Ahir Bhairav,0
+S3,4,raga:Bhairav (thaat),t01r03s4,Bhairav Bahar,Bhairav Bahar,1
+S3,4,raga:Bhairav (thaat),t01r04s4,Bibhas,Bibhas,1
+S3,4,raga:Bhairav (thaat),t01r05s4,Komal Bhairav,Komal Bhairav,1
+S3,4,raga:Bhairav (thaat),t01r06s4,Nat Bhairav,Bhairav Bahar,0
+S3,4,raga:Bhairav (thaat),t01r07s4,Ramkali,Bhairav,0
+S3,4,raga:Bhairavi (thaat),t02r00s4,Bhairavi,Malkauns,0
+S3,4,raga:Bhairavi (thaat),t02r01s4,Bhupal Todi,Bilaskhani Todi,0
+S3,4,raga:Bhairavi (thaat),t02r02s4,Bilaskhani Todi,Bilaskhani Todi,1
+S3,4,raga:Bhairavi (thaat),t02r03s4,Komal Rishabh Asavari,Bhupal Todi,0
+S3,4,raga:Bhairavi (thaat),t02r04s4,Malkauns,Bilaskhani Todi,0
+S3,4,raga:Bilaval (thaat),t03r00s4,Alhaiya Bilaval,Pahadi,0
+S3,4,raga:Bilaval (thaat),t03r01s4,Bhinna Shadja,Bilaval,0
+S3,4,raga:Bilaval (thaat),t03r02s4,Bihag,Bilaval,0
+S3,4,raga:Bilaval (thaat),t03r03s4,Bilaval,Pahadi,0
+S3,4,raga:Bilaval (thaat),t03r04s4,Durga,Bilaval,0
+S3,4,raga:Bilaval (thaat),t03r05s4,Hemant,Bihag,0
+S3,4,raga:Bilaval (thaat),t03r06s4,Pahadi,Pahadi,1
+S3,4,raga:Kafi (thaat),t04r00s4,Abhogi,Barwa,0
+S3,4,raga:Kafi (thaat),t04r01s4,Bageshree,Megh Malhar,0
+S3,4,raga:Kafi (thaat),t04r02s4,Bahar,Bageshree,0
+S3,4,raga:Kafi (thaat),t04r03s4,Barwa,Bageshree,0
+S3,4,raga:Kafi (thaat),t04r04s4,Bhimpalasi,Barwa,0
+S3,4,raga:Kafi (thaat),t04r05s4,Kafi,Megh Malhar,0
+S3,4,raga:Kafi (thaat),t04r06s4,Malhar,Abhogi,0
+S3,4,raga:Kafi (thaat),t04r07s4,Megh,Kafi,0
+S3,4,raga:Kafi (thaat),t04r08s4,Megh Malhar,Megh,0
+S3,4,raga:Kafi (thaat),t04r09s4,sarang,Bageshree,0
+S3,4,raga:Kalyan (thaat),t05r00s4,Bhoopali,Hindol,0
+S3,4,raga:Kalyan (thaat),t05r01s4,Hindol,Hindol,1
+S3,4,raga:Kalyan (thaat),t05r02s4,Kedar,Yaman Kalyan,0
+S3,4,raga:Kalyan (thaat),t05r03s4,Yaman Kalyan,Hindol,0
+S3,4,raga:Kalyan (thaat),t05r04s4,Yaman or Kalyan,Yaman Kalyan,0
+S3,4,raga:Kalyan (thaat),t05r05s4,suddha kalyan,Hindol,0
+S3,4,raga:Khamaj (thaat),t06r00s4,Desh,Sorath,0
+S3,4,raga:Khamaj (thaat),t06r01s4,Jhinjhoti,Sorath,0
+S3,4,raga:Khamaj (thaat),t06r02s4,Khamaj,Desh,0
+S3,4,raga:Khamaj (thaat),t06r03s4,Rageshree,Sorath,0
+S3,4,raga:Khamaj (thaat),t06r04s4,Sorath,Sorath,1
+S3,4,raga:Marva (thaat),t07r00s4,Bhatiyar,Purba,0
+S3,4,raga:Marva (thaat),t07r01s4,Marva,Puriya,0
+S3,4,raga:Marva (thaat),t07r02s4,Purba,Puriya,0
+S3,4,raga:Marva (thaat),t07r03s4,Puriya,Puriya,1
+S3,4,raga:Marva (thaat),t07r04s4,Sohni,Puriya,0
+S3,4,raga:Poorvi (thaat),t08r00s4,Basant,Shree,0
+S3,4,raga:Poorvi (thaat),t08r01s4,Deepak,Shree,0
+S3,4,raga:Poorvi (thaat),t08r02s4,Gauri,Basant,0
+S3,4,raga:Poorvi (thaat),t08r03s4,Lalit,Shree,0
+S3,4,raga:Poorvi (thaat),t08r04s4,Poorvi,Basant,0
+S3,4,raga:Poorvi (thaat),t08r05s4,Shree,Basant,0
+S3,4,raga:Todi (thaat),t09r00s4,Gujari Todi,Madhuvanti,0
+S3,4,raga:Todi (thaat),t09r01s4,Madhuvanti,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,4,raga:Todi (thaat),t09r02s4,Miyan Ki Todi orTodi or Darbari Todi,Miyan Ki Todi orTodi or Darbari Todi,1
+S3,4,raga:Todi (thaat),t09r03s4,Multani,Miyan Ki Todi orTodi or Darbari Todi,0
+S3,4,thaat,t00r00s4,Asavari (thaat),Kafi (thaat),0
+S3,4,thaat,t00r01s4,Asavari (thaat),Kafi (thaat),0
+S3,4,thaat,t00r02s4,Asavari (thaat),Asavari (thaat),1
+S3,4,thaat,t00r03s4,Asavari (thaat),Kafi (thaat),0
+S3,4,thaat,t00r04s4,Asavari (thaat),Marva (thaat),0
+S3,4,thaat,t01r00s4,Bhairav (thaat),Marva (thaat),0
+S3,4,thaat,t01r01s4,Bhairav (thaat),Bilaval (thaat),0
+S3,4,thaat,t01r02s4,Bhairav (thaat),Marva (thaat),0
+S3,4,thaat,t01r03s4,Bhairav (thaat),Kafi (thaat),0
+S3,4,thaat,t01r04s4,Bhairav (thaat),Marva (thaat),0
+S3,4,thaat,t01r05s4,Bhairav (thaat),Asavari (thaat),0
+S3,4,thaat,t01r06s4,Bhairav (thaat),Marva (thaat),0
+S3,4,thaat,t01r07s4,Bhairav (thaat),Kafi (thaat),0
+S3,4,thaat,t02r00s4,Bhairavi (thaat),Kafi (thaat),0
+S3,4,thaat,t02r01s4,Bhairavi (thaat),Bhairavi (thaat),1
+S3,4,thaat,t02r02s4,Bhairavi (thaat),Marva (thaat),0
+S3,4,thaat,t02r03s4,Bhairavi (thaat),Marva (thaat),0
+S3,4,thaat,t02r04s4,Bhairavi (thaat),Asavari (thaat),0
+S3,4,thaat,t03r00s4,Bilaval (thaat),Marva (thaat),0
+S3,4,thaat,t03r01s4,Bilaval (thaat),Marva (thaat),0
+S3,4,thaat,t03r02s4,Bilaval (thaat),Marva (thaat),0
+S3,4,thaat,t03r03s4,Bilaval (thaat),Kafi (thaat),0
+S3,4,thaat,t03r04s4,Bilaval (thaat),Asavari (thaat),0
+S3,4,thaat,t03r05s4,Bilaval (thaat),Marva (thaat),0
+S3,4,thaat,t03r06s4,Bilaval (thaat),Marva (thaat),0
+S3,4,thaat,t04r00s4,Kafi (thaat),Marva (thaat),0
+S3,4,thaat,t04r01s4,Kafi (thaat),Marva (thaat),0
+S3,4,thaat,t04r02s4,Kafi (thaat),Todi (thaat),0
+S3,4,thaat,t04r03s4,Kafi (thaat),Bhairavi (thaat),0
+S3,4,thaat,t04r04s4,Kafi (thaat),Kafi (thaat),1
+S3,4,thaat,t04r05s4,Kafi (thaat),Kafi (thaat),1
+S3,4,thaat,t04r06s4,Kafi (thaat),Kafi (thaat),1
+S3,4,thaat,t04r07s4,Kafi (thaat),Asavari (thaat),0
+S3,4,thaat,t04r08s4,Kafi (thaat),Kafi (thaat),1
+S3,4,thaat,t04r09s4,Kafi (thaat),Kafi (thaat),1
+S3,4,thaat,t05r00s4,Kalyan (thaat),Kafi (thaat),0
+S3,4,thaat,t05r01s4,Kalyan (thaat),Marva (thaat),0
+S3,4,thaat,t05r02s4,Kalyan (thaat),Marva (thaat),0
+S3,4,thaat,t05r03s4,Kalyan (thaat),Todi (thaat),0
+S3,4,thaat,t05r04s4,Kalyan (thaat),Kafi (thaat),0
+S3,4,thaat,t05r05s4,Kalyan (thaat),Marva (thaat),0
+S3,4,thaat,t06r00s4,Khamaj (thaat),Kafi (thaat),0
+S3,4,thaat,t06r01s4,Khamaj (thaat),Khamaj (thaat),1
+S3,4,thaat,t06r02s4,Khamaj (thaat),Todi (thaat),0
+S3,4,thaat,t06r03s4,Khamaj (thaat),Marva (thaat),0
+S3,4,thaat,t06r04s4,Khamaj (thaat),Todi (thaat),0
+S3,4,thaat,t07r00s4,Marva (thaat),Todi (thaat),0
+S3,4,thaat,t07r01s4,Marva (thaat),Marva (thaat),1
+S3,4,thaat,t07r02s4,Marva (thaat),Marva (thaat),1
+S3,4,thaat,t07r03s4,Marva (thaat),Asavari (thaat),0
+S3,4,thaat,t07r04s4,Marva (thaat),Marva (thaat),1
+S3,4,thaat,t08r00s4,Poorvi (thaat),Kafi (thaat),0
+S3,4,thaat,t08r01s4,Poorvi (thaat),Asavari (thaat),0
+S3,4,thaat,t08r02s4,Poorvi (thaat),Marva (thaat),0
+S3,4,thaat,t08r03s4,Poorvi (thaat),Bilaval (thaat),0
+S3,4,thaat,t08r04s4,Poorvi (thaat),Kafi (thaat),0
+S3,4,thaat,t08r05s4,Poorvi (thaat),Marva (thaat),0
+S3,4,thaat,t09r00s4,Todi (thaat),Kafi (thaat),0
+S3,4,thaat,t09r01s4,Todi (thaat),Marva (thaat),0
+S3,4,thaat,t09r02s4,Todi (thaat),Kafi (thaat),0
+S3,4,thaat,t09r03s4,Todi (thaat),Marva (thaat),0

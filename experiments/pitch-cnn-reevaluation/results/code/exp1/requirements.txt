@@ -1,0 +1,22 @@
+# Raga MIL project: exact versions the reported results were produced with.
+# Python 3.12 (tested on 3.12.8). Install with:
+#   py -3.12 -m pip install -r requirements.txt
+#
+# PyTorch with GPU support: the extra index below serves the CUDA 12.1 build
+# (torch 2.5.1+cu121). From plain PyPI, Windows gets a CPU-only build, which
+# runs training but hours slower per fold. For a CPU-only machine, delete the
+# --extra-index-url line.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+
+numpy==2.4.3
+scikit-learn==1.9.1      # StratifiedGroupKFold needs >= 1.0
+pandas==3.0.6
+matplotlib==3.10.8
+tqdm==4.67.3
+psutil==7.2.2            # physical core count for 01's worker default
+
+# audio / dataset
+librosa==1.0.0
+soundfile==0.14.0
+mirdata==1.0.0           # dataset loader + download; see 01's note on its Hindustani index

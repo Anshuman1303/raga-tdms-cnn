@@ -1,0 +1,7 @@
+python 3.12.16
+torch 2.11.0+cu128 cuda 12.8 cudnn 91900
+numpy 2.4.3 scipy 1.18.1 scikit-learn 1.9.1 pandas 3.0.6
+gpu NVIDIA GeForce RTX 5070 Laptop GPU
+os Windows-11-10.0.26300-SP0
+interpreter: the Python environment of the pitch-CNN and clip-leakage runs
+nvidia driver 577.05

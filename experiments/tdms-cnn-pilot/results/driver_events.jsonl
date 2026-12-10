@@ -1,0 +1,220 @@
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 0, "temp": 54.0, "time": "2026-12-07 16:49:04"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 0, "returncode": 0, "seconds": 31.2, "time": "2026-12-07 16:49:35"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 1, "temp": 52.0, "time": "2026-12-07 16:49:40"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 1, "returncode": 0, "seconds": 24.7, "time": "2026-12-07 16:50:05"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 2, "temp": 52.0, "time": "2026-12-07 16:50:10"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 2, "returncode": 0, "seconds": 42.5, "time": "2026-12-07 16:50:52"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 3, "temp": 53.0, "time": "2026-12-07 16:50:57"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 3, "returncode": 0, "seconds": 29.9, "time": "2026-12-07 16:51:27"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 4, "temp": 53.0, "time": "2026-12-07 16:51:32"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 4, "returncode": 0, "seconds": 41.7, "time": "2026-12-07 16:52:14"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 0, "temp": 52.0, "time": "2026-12-07 16:52:19"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 0, "returncode": 0, "seconds": 65.5, "time": "2026-12-07 16:53:25"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 1, "temp": 52.0, "time": "2026-12-07 16:53:30"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 1, "returncode": 0, "seconds": 81.9, "time": "2026-12-07 16:54:52"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 2, "temp": 52.0, "time": "2026-12-07 16:54:57"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 2, "returncode": 0, "seconds": 21.6, "time": "2026-12-07 16:55:18"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 3, "temp": 52.0, "time": "2026-12-07 16:55:23"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 3, "returncode": 0, "seconds": 33.9, "time": "2026-12-07 16:55:57"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 4, "temp": 52.0, "time": "2026-12-07 16:56:02"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 4, "returncode": 0, "seconds": 54.2, "time": "2026-12-07 16:56:56"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 0, "temp": 52.0, "time": "2026-12-07 16:57:01"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 0, "returncode": 0, "seconds": 41.5, "time": "2026-12-07 16:57:43"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 1, "temp": 52.0, "time": "2026-12-07 16:57:48"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 1, "returncode": 0, "seconds": 57.0, "time": "2026-12-07 16:58:45"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 2, "temp": 52.0, "time": "2026-12-07 16:58:50"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 2, "returncode": 0, "seconds": 35.6, "time": "2026-12-07 16:59:26"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 3, "temp": 52.0, "time": "2026-12-07 16:59:31"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 3, "returncode": 0, "seconds": 32.3, "time": "2026-12-07 17:00:03"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 4, "temp": 52.0, "time": "2026-12-07 17:00:08"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 4, "returncode": 0, "seconds": 40.9, "time": "2026-12-07 17:00:49"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "temp": 51.0, "time": "2026-12-07 17:00:54"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "returncode": 0, "seconds": 334.5, "time": "2026-12-07 17:06:28"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "temp": 61.0, "time": "2026-12-07 17:06:33"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "returncode": 0, "seconds": 151.8, "time": "2026-12-07 17:09:05"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "temp": 60.0, "time": "2026-12-07 17:09:10"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "returncode": 0, "seconds": 192.7, "time": "2026-12-07 17:12:23"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "temp": 59.0, "time": "2026-12-07 17:12:28"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "returncode": 0, "seconds": 240.7, "time": "2026-12-07 17:16:29"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "temp": 60.0, "time": "2026-12-07 17:16:34"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "returncode": 0, "seconds": 177.8, "time": "2026-12-07 17:19:31"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 0, "temp": 59.0, "time": "2026-12-07 17:19:36"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 0, "returncode": 0, "seconds": 354.2, "time": "2026-12-07 17:25:31"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 1, "temp": 60.0, "time": "2026-12-07 17:25:36"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 1, "returncode": 0, "seconds": 228.6, "time": "2026-12-07 17:29:24"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 2, "temp": 60.0, "time": "2026-12-07 17:29:29"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 2, "returncode": 0, "seconds": 344.2, "time": "2026-12-07 17:35:14"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 3, "temp": 61.0, "time": "2026-12-07 17:35:19"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 3, "returncode": 0, "seconds": 269.1, "time": "2026-12-07 17:39:48"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 4, "temp": 62.0, "time": "2026-12-07 17:39:53"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 4, "returncode": 0, "seconds": 182.3, "time": "2026-12-07 17:42:55"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 0, "temp": 60.0, "time": "2026-12-07 17:43:00"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 0, "returncode": 0, "seconds": 53.3, "time": "2026-12-07 17:43:53"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 1, "temp": 50.0, "time": "2026-12-07 17:43:58"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 1, "returncode": 0, "seconds": 24.9, "time": "2026-12-07 17:44:23"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 2, "temp": 49.0, "time": "2026-12-07 17:44:28"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 2, "returncode": 0, "seconds": 30.2, "time": "2026-12-07 17:44:59"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 3, "temp": 49.0, "time": "2026-12-07 17:45:04"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 3, "returncode": 0, "seconds": 43.7, "time": "2026-12-07 17:45:47"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 4, "temp": 47.0, "time": "2026-12-07 17:45:52"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-4", "fold": 4, "returncode": 0, "seconds": 27.0, "time": "2026-12-07 17:46:19"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 0, "temp": 47.0, "time": "2026-12-07 17:46:24"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 0, "returncode": 0, "seconds": 91.5, "time": "2026-12-07 17:47:56"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 1, "temp": 47.0, "time": "2026-12-07 17:48:01"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 1, "returncode": 0, "seconds": 22.6, "time": "2026-12-07 17:48:24"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 2, "temp": 47.0, "time": "2026-12-07 17:48:29"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 2, "returncode": 0, "seconds": 26.1, "time": "2026-12-07 17:48:55"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 3, "temp": 46.0, "time": "2026-12-07 17:49:00"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 3, "returncode": 0, "seconds": 21.7, "time": "2026-12-07 17:49:22"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 4, "temp": 46.0, "time": "2026-12-07 17:49:27"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-3", "fold": 4, "returncode": 0, "seconds": 42.3, "time": "2026-12-07 17:50:09"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 0, "temp": 46.0, "time": "2026-12-07 17:50:14"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 0, "returncode": 0, "seconds": 50.4, "time": "2026-12-07 17:51:04"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 1, "temp": 46.0, "time": "2026-12-07 17:51:09"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 1, "returncode": 0, "seconds": 54.6, "time": "2026-12-07 17:52:04"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 2, "temp": 46.0, "time": "2026-12-07 17:52:09"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 2, "returncode": 0, "seconds": 44.4, "time": "2026-12-07 17:52:53"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 3, "temp": 46.0, "time": "2026-12-07 17:52:58"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 3, "returncode": 0, "seconds": 47.0, "time": "2026-12-07 17:53:45"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 4, "temp": 46.0, "time": "2026-12-07 17:53:50"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-2", "fold": 4, "returncode": 0, "seconds": 31.4, "time": "2026-12-07 17:54:22"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "temp": 45.0, "time": "2026-12-07 17:54:27"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "returncode": 0, "seconds": 254.8, "time": "2026-12-07 17:58:42"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "temp": 57.0, "time": "2026-12-07 17:58:47"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "returncode": 0, "seconds": 350.8, "time": "2026-12-07 18:04:38"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "temp": 57.0, "time": "2026-12-07 18:04:43"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "returncode": 0, "seconds": 244.3, "time": "2026-12-07 18:08:47"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "temp": 57.0, "time": "2026-12-07 18:08:52"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "returncode": 0, "seconds": 269.4, "time": "2026-12-07 18:13:21"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "temp": 57.0, "time": "2026-12-07 18:13:26"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "returncode": 0, "seconds": 396.5, "time": "2026-12-07 18:20:03"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 0, "temp": 57.0, "time": "2026-12-07 18:20:08"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 0, "returncode": 0, "seconds": 320.6, "time": "2026-12-07 18:25:29"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 1, "temp": 57.0, "time": "2026-12-07 18:25:34"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 1, "returncode": 0, "seconds": 306.3, "time": "2026-12-07 18:30:40"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 2, "temp": 57.0, "time": "2026-12-07 18:30:45"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 2, "returncode": 0, "seconds": 316.4, "time": "2026-12-07 18:36:01"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 3, "temp": 58.0, "time": "2026-12-07 18:36:06"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 3, "returncode": 0, "seconds": 448.9, "time": "2026-12-07 18:43:35"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 4, "temp": 57.0, "time": "2026-12-07 18:43:40"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "cnn_wd1e-3_do0.5", "fold": 4, "returncode": 0, "seconds": 329.4, "time": "2026-12-07 18:49:10"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 0, "temp": 48.0, "time": "2026-12-07 18:49:47"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 0, "returncode": 0, "seconds": 65.1, "time": "2026-12-07 18:50:52"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 1, "temp": 46.0, "time": "2026-12-07 18:50:57"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 1, "returncode": 0, "seconds": 30.5, "time": "2026-12-07 18:51:28"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 2, "temp": 45.0, "time": "2026-12-07 18:51:33"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 2, "returncode": 0, "seconds": 48.7, "time": "2026-12-07 18:52:22"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 3, "temp": 45.0, "time": "2026-12-07 18:52:27"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 3, "returncode": 0, "seconds": 34.6, "time": "2026-12-07 18:53:01"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 4, "temp": 45.0, "time": "2026-12-07 18:53:06"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 4, "returncode": 0, "seconds": 54.6, "time": "2026-12-07 18:54:01"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 0, "temp": 45.0, "time": "2026-12-07 18:54:06"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 0, "returncode": 0, "seconds": 50.7, "time": "2026-12-07 18:54:57"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 1, "temp": 45.0, "time": "2026-12-07 18:55:02"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 1, "returncode": 0, "seconds": 63.3, "time": "2026-12-07 18:56:05"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 2, "temp": 45.0, "time": "2026-12-07 18:56:10"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 2, "returncode": 0, "seconds": 40.6, "time": "2026-12-07 18:56:51"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 3, "temp": 44.0, "time": "2026-12-07 18:56:56"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 3, "returncode": 0, "seconds": 62.0, "time": "2026-12-07 18:57:58"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 4, "temp": 44.0, "time": "2026-12-07 18:58:03"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e-1", "fold": 4, "returncode": 0, "seconds": 45.1, "time": "2026-12-07 18:58:48"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 0, "temp": 44.0, "time": "2026-12-07 18:58:58"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 0, "returncode": 0, "seconds": 45.6, "time": "2026-12-07 18:59:44"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 1, "temp": 45.0, "time": "2026-12-07 18:59:49"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 1, "returncode": 0, "seconds": 24.3, "time": "2026-12-07 19:00:13"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 2, "temp": 46.0, "time": "2026-12-07 19:00:18"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 2, "returncode": 0, "seconds": 30.5, "time": "2026-12-07 19:00:49"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 3, "temp": 44.0, "time": "2026-12-07 19:00:54"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 3, "returncode": 0, "seconds": 31.6, "time": "2026-12-07 19:01:25"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 4, "temp": 44.0, "time": "2026-12-07 19:01:31"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 4, "returncode": 0, "seconds": 43.4, "time": "2026-12-07 19:02:14"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "temp": 44.0, "time": "2026-12-07 19:02:19"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "returncode": 0, "seconds": 107.6, "time": "2026-12-07 19:04:07"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "temp": 56.0, "time": "2026-12-07 19:04:12"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "returncode": 0, "seconds": 239.4, "time": "2026-12-07 19:08:11"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "temp": 61.0, "time": "2026-12-07 19:08:16"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "returncode": 0, "seconds": 200.3, "time": "2026-12-07 19:11:36"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "temp": 58.0, "time": "2026-12-07 19:11:41"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "returncode": 0, "seconds": 241.0, "time": "2026-12-07 19:15:42"}
+{"msg": "start", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "temp": 58.0, "time": "2026-12-07 19:15:47"}
+{"msg": "end", "dataset": "hmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "returncode": 0, "seconds": 146.7, "time": "2026-12-07 19:18:14"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 0, "temp": 58.0, "time": "2026-12-07 19:18:19"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 0, "returncode": 0, "seconds": 60.1, "time": "2026-12-07 19:19:19"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 1, "temp": 48.0, "time": "2026-12-07 19:19:24"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 1, "returncode": 0, "seconds": 64.8, "time": "2026-12-07 19:20:29"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 2, "temp": 45.0, "time": "2026-12-07 19:20:34"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 2, "returncode": 0, "seconds": 42.2, "time": "2026-12-07 19:21:16"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 3, "temp": 45.0, "time": "2026-12-07 19:21:22"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 3, "returncode": 0, "seconds": 52.4, "time": "2026-12-07 19:22:14"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 4, "temp": 45.0, "time": "2026-12-07 19:22:19"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "lin_wd1e-1", "fold": 4, "returncode": 0, "seconds": 54.8, "time": "2026-12-07 19:23:14"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "temp": 44.0, "time": "2026-12-07 19:23:19"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "returncode": 0, "seconds": 266.2, "time": "2026-12-07 19:27:45"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "temp": 58.0, "time": "2026-12-07 19:27:50"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "returncode": 0, "seconds": 209.2, "time": "2026-12-07 19:31:19"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "temp": 58.0, "time": "2026-12-07 19:31:24"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "returncode": 0, "seconds": 308.8, "time": "2026-12-07 19:36:33"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "temp": 58.0, "time": "2026-12-07 19:36:38"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "returncode": 0, "seconds": 230.2, "time": "2026-12-07 19:40:28"}
+{"msg": "start", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "temp": 58.0, "time": "2026-12-07 19:40:33"}
+{"msg": "end", "dataset": "cmd", "protocol": "F", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "returncode": 0, "seconds": 262.1, "time": "2026-12-07 19:44:56"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 0, "temp": 58.0, "time": "2026-12-07 19:45:01"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 0, "returncode": 0, "seconds": 69.1, "time": "2026-12-07 19:46:10"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 1, "temp": 47.0, "time": "2026-12-07 19:46:15"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 1, "returncode": 0, "seconds": 38.9, "time": "2026-12-07 19:46:54"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 2, "temp": 46.0, "time": "2026-12-07 19:46:59"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 2, "returncode": 0, "seconds": 44.3, "time": "2026-12-07 19:47:43"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 3, "temp": 49.0, "time": "2026-12-07 19:47:48"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 3, "returncode": 0, "seconds": 55.2, "time": "2026-12-07 19:48:43"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 4, "temp": 44.0, "time": "2026-12-07 19:48:48"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 4, "returncode": 0, "seconds": 41.1, "time": "2026-12-07 19:49:29"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "temp": 44.0, "time": "2026-12-07 19:49:34"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "returncode": 0, "seconds": 296.9, "time": "2026-12-07 19:54:31"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "temp": 58.0, "time": "2026-12-07 19:54:36"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "returncode": 0, "seconds": 229.7, "time": "2026-12-07 19:58:26"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "temp": 58.0, "time": "2026-12-07 19:58:31"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "returncode": 0, "seconds": 185.2, "time": "2026-12-07 20:01:36"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "temp": 58.0, "time": "2026-12-07 20:01:41"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "returncode": 0, "seconds": 235.6, "time": "2026-12-07 20:05:37"}
+{"msg": "start", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "temp": 58.0, "time": "2026-12-07 20:05:42"}
+{"msg": "end", "dataset": "hmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "returncode": 0, "seconds": 215.1, "time": "2026-12-07 20:09:17"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 0, "temp": 59.0, "time": "2026-12-07 20:09:22"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 0, "returncode": 0, "seconds": 51.1, "time": "2026-12-07 20:10:13"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 1, "temp": 51.0, "time": "2026-12-07 20:10:18"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 1, "returncode": 0, "seconds": 50.2, "time": "2026-12-07 20:11:08"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 2, "temp": 51.0, "time": "2026-12-07 20:11:13"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 2, "returncode": 0, "seconds": 55.1, "time": "2026-12-07 20:12:09"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 3, "temp": 50.0, "time": "2026-12-07 20:12:14"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 3, "returncode": 0, "seconds": 47.8, "time": "2026-12-07 20:13:01"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 4, "temp": 49.0, "time": "2026-12-07 20:13:06"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "lin_wd1e-1", "fold": 4, "returncode": 0, "seconds": 58.8, "time": "2026-12-07 20:14:05"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "temp": 50.0, "time": "2026-12-07 20:14:10"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 0, "returncode": 0, "seconds": 224.3, "time": "2026-12-07 20:17:55"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "temp": 59.0, "time": "2026-12-07 20:18:00"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 1, "returncode": 0, "seconds": 217.8, "time": "2026-12-07 20:21:37"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "temp": 58.0, "time": "2026-12-07 20:21:42"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 2, "returncode": 0, "seconds": 243.3, "time": "2026-12-07 20:25:46"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "temp": 59.0, "time": "2026-12-07 20:25:51"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 3, "returncode": 0, "seconds": 180.8, "time": "2026-12-07 20:28:52"}
+{"msg": "start", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "temp": 58.0, "time": "2026-12-07 20:28:57"}
+{"msg": "end", "dataset": "cmd", "protocol": "E", "setting": "cnn_wd1e-4_do0.3", "fold": 4, "returncode": 0, "seconds": 271.0, "time": "2026-12-07 20:33:28"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 0, "temp": 48.0, "time": "2026-12-07 20:34:04"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 0, "returncode": 0, "seconds": 49.7, "time": "2026-12-07 20:34:54"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 1, "temp": 47.0, "time": "2026-12-07 20:34:59"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 1, "returncode": 0, "seconds": 67.5, "time": "2026-12-07 20:36:07"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 2, "temp": 45.0, "time": "2026-12-07 20:36:12"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 2, "returncode": 0, "seconds": 62.8, "time": "2026-12-07 20:37:15"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 3, "temp": 45.0, "time": "2026-12-07 20:37:20"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 3, "returncode": 0, "seconds": 66.8, "time": "2026-12-07 20:38:26"}
+{"msg": "start", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 4, "temp": 44.0, "time": "2026-12-07 20:38:31"}
+{"msg": "end", "dataset": "hmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 4, "returncode": 0, "seconds": 48.9, "time": "2026-12-07 20:39:20"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 0, "temp": 44.0, "time": "2026-12-07 20:39:25"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 0, "returncode": 0, "seconds": 57.1, "time": "2026-12-07 20:40:22"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 1, "temp": 44.0, "time": "2026-12-07 20:40:27"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 1, "returncode": 0, "seconds": 43.8, "time": "2026-12-07 20:41:11"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 2, "temp": 43.0, "time": "2026-12-07 20:41:16"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 2, "returncode": 0, "seconds": 55.8, "time": "2026-12-07 20:42:12"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 3, "temp": 44.0, "time": "2026-12-07 20:42:17"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 3, "returncode": 0, "seconds": 68.5, "time": "2026-12-07 20:43:26"}
+{"msg": "start", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 4, "temp": 43.0, "time": "2026-12-07 20:43:31"}
+{"msg": "end", "dataset": "cmd", "protocol": "D", "setting": "lin_wd1e0", "fold": 4, "returncode": 0, "seconds": 47.0, "time": "2026-12-07 20:44:18"}

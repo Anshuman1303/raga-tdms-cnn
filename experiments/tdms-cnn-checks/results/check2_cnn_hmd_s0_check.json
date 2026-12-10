@@ -1,0 +1,27 @@
+[
+ {
+  "fold": 0,
+  "same_argmax": true,
+  "max_abs_prob_diff": 0.0
+ },
+ {
+  "fold": 1,
+  "same_argmax": true,
+  "max_abs_prob_diff": 0.0
+ },
+ {
+  "fold": 2,
+  "same_argmax": true,
+  "max_abs_prob_diff": 0.0
+ },
+ {
+  "fold": 3,
+  "same_argmax": true,
+  "max_abs_prob_diff": 0.0
+ },
+ {
+  "fold": 4,
+  "same_argmax": true,
+  "max_abs_prob_diff": 0.0
+ }
+]

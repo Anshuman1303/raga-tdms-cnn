@@ -1,0 +1,5 @@
+cmd MB: clips 14631; same fold True; same pred True; same nn True; same correct True; clip acc 49.388285 vs published 49.388285
+cmd MKL: clips 14631; same fold True; same pred True; same nn True; same correct True; clip acc 44.781628 vs published 44.781628
+hmd MB: clips 13779; same fold True; same pred True; same nn True; same correct True; clip acc 65.244212 vs published 65.244212
+hmd MKL: clips 13779; same fold True; same pred True; same nn True; same correct True; clip acc 59.576167 vs published 59.576167
+TD REPRODUCTION PASSED

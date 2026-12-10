@@ -1,0 +1,23 @@
+# Deviations and choices not fixed in advance
+
+1. **Recipe transferred unchanged.** The settings selected on CompMusic (`experiments/tdms-cnn-pilot/results/`, Table 4) were used as they were: TDMS-CNN `cnn_wd1e-4_do0.3` (Adam lr 1e-3, weight decay 1e-4, dropout 0.3) and linear softmax `lin_wd1e-1` (Adam lr 1e-3, weight decay 1e-1). The architecture, input transform, batch size (128), learning-rate schedule, early-stopping rule (patience 10, cap 100 epochs, validation clip macro-F1, best epoch restored) and precise BatchNorm are copied from the pilot's `train_fold.py`. Nothing was tuned on TRF, and no test result was used for any choice.
+
+2. **Validation split.** The S4 folds fix only the test songs (song_index = k). Validation is one training song per rāga, drawn with `np.random.default_rng(2026 + k)` from that rāga's training songs that have at least one 30 s clip (songs ordered by rāga, then song_id). The draw is the same for every model, task and seed, so the seeds vary only the network initialisation and batch order. Training uses the remaining training songs, so the learned models train on about 3 songs per rāga, while TDMS 1-NN uses all 4 training songs as its reference set. For Darbari, whose song_index 0 and 3 have no full clip, the training part has 1 or 2 songs. Training, validation and test are song-disjoint in every fold (asserted). Per-fold counts: `inputs_info.json`.
+
+3. **Rāga within thaat.** As in the TRF pitch control (test clips compared only with reference clips of their true thaat), the true thaat is given: one model per thaat and fold over that thaat's rāgas (4 to 10 classes), trained on that thaat's clips only, with the same split restricted to those clips. Each per-thaat model has 100 to 241 clips in total, so a training epoch is a single batch of up to 128 clips for most thaats; the early-stopping rule was not changed for this.
+
+4. **Seeding.** PyTorch is seeded with seed + fold before each model (as in the pilot); for rāga within thaat the same seed is set again before each of the 10 per-thaat models of a fold.
+
+5. **Compute: CPU, no GPU lock.** Another job held the shared GPU lock in units of about 4.5 minutes with 5 s gaps, while this driver polls the lock every 20 s, so waiting for the GPU would have taken many hours. All training therefore ran on the CPU (Intel Core Ultra 9 275HX), one process at a time with 4 threads, and the GPU lock was not used. One 4-epoch GPU timing test was started and stopped while still waiting for the lock (it never trained; one "waiting for gpu.lock" line in `driver_events.jsonl`). The CPU runs are deterministic up to floating-point library behaviour; the pilot's CompMusic runs were on the GPU.
+
+6. **Input scale.** The mean network input over the clips with a TDMS is 0.60 (sd 0.80) on TRF, against 0.71 to 0.72 on CompMusic (pilot, first 2,000 clips). No rescaling was added.
+
+7. **Clips without a TDMS** (3 of 1488: t03r01s0 clip 0, t06r02s4 clip 1, t09r02s4 clip 0) get an all-zero input, are never trained on and, as test clips, get no prediction and count as incorrect, as in the TRF pitch control. Outside their test fold they belong to training or validation songs and are left out there.
+
+8. **Metrics follow the TRF pitch control.** Clip accuracy over all clips; macro-F1 over the classes in y_true and y_pred, excluding the NA placeholder (the CompMusic pilot used the classes in y_true only); song accuracy = majority vote over the song's clips with a prediction. The song-vote tie-break differs by method: TDMS uses the smallest mean nearest-neighbour distance (pitch control), the trained models use the highest mean predicted probability over the song's voting clips (as in the pilot). Rāga within thaat: per thaat and fold, then the mean over the 10 thaats per fold, then mean and sample sd over folds (Majumder Table 2 rule). The early-stopping metric is the pilot's (macro-F1 over the validation classes present).
+
+9. **Seed aggregation.** Each seed's value (pooled clip accuracy, fold mean, fold sd, macro-F1, song accuracy) is computed first; tables give the mean and sample sd over the 3 seeds. TDMS and Majumder S4 are single deterministic runs, so they have no seed sd. McNemar tests are reported per seed (no pooling over seeds).
+
+10. **Reference rows recomputed.** TDMS MKL/MB and Majumder S4 rows are recomputed with this run's metric code from their per-clip and per-song prediction files and checked against their own `summary.csv` (TDMS: 504 values, largest difference 1.4e-14; Majumder clip and song accuracy: 110 values, 8.9e-15). Majority-class and chance baselines are copied from `experiments/trf-pitch-control/results/summary.csv`.
+
+11. **No clip-random / leave-one-clip-out protocol** was run (not needed).

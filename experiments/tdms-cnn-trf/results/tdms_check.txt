@@ -1,0 +1,4 @@
+MKL: stored surfaces reproduce 3000 random matrix entries, max rel. diff 3.07e-16
+MKL: S predictions identical to predictions_clips.csv for all 2976 rows (thaat 1488, raga-within-thaat 1488); fold, pred, nn song, nn clip, correct. Thaat clip acc. 31.384409, raga pooled 34.005376
+MB: stored surfaces reproduce 3000 random matrix entries, max rel. diff 1.78e-16
+MB: S predictions identical to predictions_clips.csv for all 2976 rows (thaat 1488, raga-within-thaat 1488); fold, pred, nn song, nn clip, correct. Thaat clip acc. 37.500000, raga pooled 37.903226

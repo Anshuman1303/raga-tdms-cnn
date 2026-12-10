@@ -1,0 +1,24 @@
+{
+  "hmd": {
+    "n_clips": 13779,
+    "n_tdms_ok": 13773,
+    "n_no_tdms": 6,
+    "folded_sum_min": 0.9999999999999996,
+    "folded_sum_max": 1.0000000000000004,
+    "folded_min_value": 0.0,
+    "input_mean_first2000_ok": 0.7084362506866455,
+    "input_sd_first2000_ok": 0.7057747840881348,
+    "input_max_first2000_ok": 30.360383987426758
+  },
+  "cmd": {
+    "n_clips": 14631,
+    "n_tdms_ok": 14592,
+    "n_no_tdms": 39,
+    "folded_sum_min": 0.9999999999999997,
+    "folded_sum_max": 1.0000000000000004,
+    "folded_min_value": 0.0,
+    "input_mean_first2000_ok": 0.7183075547218323,
+    "input_sd_first2000_ok": 0.6957257390022278,
+    "input_max_first2000_ok": 26.6610107421875
+  }
+}

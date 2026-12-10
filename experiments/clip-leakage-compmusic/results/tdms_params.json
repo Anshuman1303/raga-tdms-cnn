@@ -1,0 +1,63 @@
+{
+  "hmd": {
+    "n_clips": 13779,
+    "n_tdms_ok": 13773,
+    "n_no_tdms": 6,
+    "tau_frames_values": [
+      68
+    ],
+    "tau_frames_abs_values": [
+      67,
+      68
+    ],
+    "n_clips_tau_abs_not_68": 20,
+    "hop_s_values": [
+      0.0044444,
+      0.004444444444
+    ],
+    "n_frames_min": 6750,
+    "n_frames_max": 6751,
+    "runtime_s": 35.8
+  },
+  "cmd": {
+    "n_clips": 14631,
+    "n_tdms_ok": 14592,
+    "n_no_tdms": 39,
+    "tau_frames_values": [
+      68
+    ],
+    "tau_frames_abs_values": [
+      67,
+      68
+    ],
+    "n_clips_tau_abs_not_68": 50,
+    "hop_s_values": [
+      0.0044444,
+      0.004444444444
+    ],
+    "n_frames_min": 6750,
+    "n_frames_max": 6751,
+    "runtime_s": 37.5
+  },
+  "settings": {
+    "pitch_ext": ".pitchSilIntrpPP",
+    "tonic_ext": ".tonicFine",
+    "delay_tap_s": 0.3,
+    "min_pitch_hz": 60,
+    "resolution_cents": 10,
+    "range_cents": [
+      0,
+      1200
+    ],
+    "oct_fold": 1,
+    "compression_alpha": 0.75,
+    "gaussian_sigma_bins": 2,
+    "normalize": "L1",
+    "kld_eps": 1e-15,
+    "time_column": "clip-local k*hop, hop = recording t[1]-t[0]",
+    "data_home": "<COMPMUSIC_HOME>",
+    "numpy": "2.4.3",
+    "scipy": "1.18.1",
+    "total_runtime_s": 73.5
+  }
+}

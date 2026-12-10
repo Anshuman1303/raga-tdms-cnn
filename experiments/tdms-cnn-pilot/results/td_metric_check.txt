@@ -1,0 +1,6 @@
+Protocol D (TDMS 1-NN) vs published TD rows of experiments/clip-leakage-compmusic/results/summary.csv
+clip_acc: 24 rows (2 datasets x 2 variants x pooled + 5 folds), max |difference| 7.1e-15 (limit 1e-9, floating-point summation order)
+macro_f1: 24 rows (2 datasets x 2 variants x pooled + 5 folds), max |difference| 7.1e-15 (limit 1e-9, floating-point summation order)
+vote_acc: 24 rows (2 datasets x 2 variants x pooled + 5 folds), max |difference| 1.4e-14 (limit 1e-9, floating-point summation order)
+clip_acc_with_tdms: 24 rows (2 datasets x 2 variants x pooled + 5 folds), max |difference| 7.1e-15 (limit 1e-9, floating-point summation order)
+PASSED

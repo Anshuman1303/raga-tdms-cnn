@@ -1,0 +1,139 @@
+date: 2026-12-04T13:25:30
+python 3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]
+executable <pitch-CNN venv>/python
+platform Windows-11-10.0.26300-SP0
+numpy 2.4.3 scipy 1.18.1 scikit-learn 1.9.1 pandas 3.0.6
+torch 2.11.0+cu128 cuda 12.8 cudnn 91900
+gpu NVIDIA GeForce RTX 5070 Laptop GPU
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 5070 Laptop GPU, 577.05, 8151 MiB
+--- SHA-256 of reference_code/ files used (unchanged)
+d4a7a6fa0f18f25ce7b97a4556283a386b872e48e59fdf6e0bbfb9ae337f01ce  reference_code\cnn\aggregate.py
+67e24b6448d850c942c406552527bbbd81519842272820d701af8aa3f3fdcf06  reference_code\cnn\check_data.py
+7f700889a9fc5f6c2e894961a39a8e0afd21b93ff5c6d3247609d355def9ba5b  reference_code\cnn\chunks_index.py
+7bc3a151c4fb4f6100c592a30441d7ad2cfd25b3c9ecc8fc2fcc1ac0de2a51b5  reference_code\cnn\compare_chunks.py
+f737d6a9b1f457d5305ad40ec28c32ed794726d59e2aea84fe290e3650aa06c1  reference_code\cnn\exp1\00_download.py
+f31fdc3c84c574b638be1580306c737d7c6953212cda5d3c2f589e1a91484b04  reference_code\cnn\exp1\01_extract_features.py
+8c95c5004fb5ac6f02467936daef6ba39d02cb89e21d73c8923d5b65c063224e  reference_code\cnn\exp1\02_build_bags.py
+ff24cb4e2b26a64b888f0c6651aaf796cf04d45c235cf29eb2d374e8e2457f51  reference_code\cnn\exp1\03_train.py
+1b6b4b2f320f33f29c6737bc67752964ff12440573ed9b631e26053ee74797f1  reference_code\cnn\exp1\04_analyze.py
+48c35a5463e4c84ff8e9e710cb349f4acffe12c2e7d0ffb11af1893d91535cb2  reference_code\cnn\exp1\05_predict.py
+0e6d252c6252c9015d09b6fc3f13202720afc5e2cb2aa0f0fd3f3c41c914aadc  reference_code\cnn\exp1\SHA256SUMS
+361056185794715ebf30730215aa1c12bdbf6b60a722cc7714a609f373f265d0  reference_code\cnn\exp1\requirements.txt
+23fb34bbaf113acd21d78d3aaf3d16c8e4fc0a0aa962ef3f437018096d66f24c  reference_code\cnn\exp1\run_grouped.sh
+e84d1742e30496ed7e86624e6e7d956b35c8c3ed674b18149d961ae9c47cfc32  reference_code\cnn\make_report.py
+5833bc542295b4076341cbdde77e8e98a0018adc70f1c8da3af62f95915bdd43  reference_code\cnn\run_all.py
+1bf54e093ff2777ed35bed46bee62c61daa80b749aa02c9954a17f478758ad13  reference_code\cnn\run_armA.py
+b45b9bd5d93892d1fb64d498ca87cdd991122f4ca8073730acf8f06d229b002d  reference_code\tdms_cmd\01_build_folds.py
+3958ed3b23e6b4157c49dcefb1d6067c1b5a9dd0f751b0459835a0865fadb8fb  reference_code\tdms_cmd\02_compute_tdms.py
+a072083025bf0751da51e9987770fb6e70a6e849ac21a3b1f2de4aaccbcfa3c2  reference_code\tdms_cmd\03_evaluate.py
+9e736597f6bebca20aa1e35c1efb11560e3c617536a04ca3d3866ada9f6c1666  reference_code\tdms_cmd\04_sanity_checks.py
+6f83e94eb48d4b011be01f2cd5faf2fcc2980fb7e74f1c63d5f9092d9f2b0129  reference_code\tdms_cmd\05_make_report.py
+05dd050a8adfa091dbaecff5a303c89af6383333e60865669c6f65d34d951aa4  reference_code\tdms_cmd\run_all.py
+50ca4ec27f9bac04e378a348ea815eba5ac106ac30e2fd7ab8a90cb1001636d7  reference_code\tdms_cmd\tdms_common.py
+de990f3d9e095d8bb15e40d473421d66573e263d15243d074cb57faa91425592  reference_code\tdms_hmd\01_build_folds.py
+b86357cfd761d4c501f139c938aad3ccbffc087c934ea19c3ebd68d113861159  reference_code\tdms_hmd\02_compute_tdms.py
+52e76410860c79801e07c390c9b9b28205ee84a8b179e3b7bd68ae9aa08488d3  reference_code\tdms_hmd\03_evaluate.py
+730ff8d4bb69de81c9653b12998f06464c68aa9c24ab2ce9adb59cb28f308baa  reference_code\tdms_hmd\04_sanity_checks.py
+752aa880a9d248e080ebe1933706ca96cc57b04da6523eceb6745248766c0b30  reference_code\tdms_hmd\05_make_report.py
+0123f4435f821c0d2aefa6c9a9df1b21a98d9ee5311bb48e4a914411459b6d55  reference_code\tdms_hmd\run_all.py
+7986a418bb5d3faf17759e0b003e7bf1daa06307e53aeb1b74f03882eb24c7e3  reference_code\tdms_hmd\tdms_common.py
+--- exp1 SHA256SUMS check
+00_download.py: OK
+01_extract_features.py: OK
+02_build_bags.py: OK
+03_train.py: OK
+04_analyze.py: OK
+05_predict.py: OK
+requirements.txt: OK
+run_grouped.sh: OK
+03_train.py identical to the original in <Experiment 1 code>\03_train.py: True
+--- pip freeze
+azure-common==1.1.28
+azure-core==1.41.0
+azure-storage-blob==12.31.1
+backports-zstd==1.8.1
+bcrypt==5.1.0
+boto3==1.44.18
+botocore==1.44.18
+certifi==2026.11.20
+cffi==2.1.1
+chardet==7.7.0
+charset-normalizer==3.5.3
+cloudpickle==3.1.3
+colorama==0.4.6
+contourpy==1.4.0
+cryptography==51.0.0
+cycler==0.12.1
+decorator==5.3.2
+deprecated==3.0.1
+et-xmlfile==2.0.0
+filelock==4.2.4
+fonttools==4.69.1
+fsspec==2026.9.0
+google-api-core==2.45.0
+google-auth==2.63.2
+google-cloud-core==2.8.0
+google-cloud-storage==3.17.2
+google-crc32c==1.9.0
+google-resumable-media==2.11.0
+googleapis-common-protos==1.76.0
+h5py==3.16.0
+idna==3.20
+importlib-resources==7.1.0
+invoke==3.0.3
+isodate==0.7.2
+jinja2==3.1.6
+jmespath==1.1.0
+joblib==1.6.0
+kiwisolver==1.5.1
+lazy-loader==0.6
+librosa==1.0.0
+llvmlite==0.50.0
+lz4==4.4.5
+markupsafe==3.0.3
+matplotlib==3.10.8
+mido==1.3.3
+mirdata==1.0.0
+mpmath==1.3.0
+msgpack==1.2.4
+narwhals==2.30.0
+networkx==3.7
+numba==0.68.1
+numpy==2.4.3
+openpyxl==3.1.5
+opentelemetry-api==1.45.3
+packaging==26.4
+pandas==3.0.6
+paramiko==5.1.0
+pillow==13.0.0
+platformdirs==4.14.9
+pooch==1.9.0
+pretty-midi==0.2.11.post0
+proto-plus==1.29.0
+protobuf==7.36.2
+psutil==7.2.2
+pyasn1==0.6.5
+pyasn1-modules==0.4.2
+pycparser==3.12
+pynacl==1.6.2
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+pyyaml==6.0.4
+requests==2.34.2
+s3transfer==0.19.3
+scikit-learn==1.9.1
+scipy==1.18.1
+setuptools==78.1.0
+six==1.17.0
+smart-open==10.0.1
+soundfile==0.14.0
+soxr==1.2.0
+sympy==1.14.0
+threadpoolctl==3.8.0
+torch==2.11.0+cu128
+tqdm==4.67.3
+typing-extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+wrapt==2.5.2

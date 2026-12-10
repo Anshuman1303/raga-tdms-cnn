@@ -1,0 +1,9 @@
+python 3.12.16
+torch 2.11.0+cu128 cuda 12.8 cudnn 91900
+numpy 2.4.3 scipy 1.18.1 scikit-learn 1.9.1 pandas 3.0.6 matplotlib 3.10.8
+gpu NVIDIA GeForce RTX 5070 Laptop GPU
+os Windows-11-10.0.26300-SP0
+blas [('openmp', None), ('openmp', None), ('openblas', '0.3.31.dev'), ('openmp', None), ('openblas', '0.3.31.dev')]
+cpu Intel(R) Core(TM) Ultra 9 275HX, 24 cores; RAM 23.4 GB
+interpreter: the Python environment of the pitch-CNN, clip-leakage, pilot and robustness runs
+nvidia driver 577.05

@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "n_recordings": 300,
+    "n_ragas": 30,
+    "recordings_per_raga": [
+      10
+    ],
+    "n_albums": 158,
+    "n_artists": 56,
+    "n_album_folder_names_alone": 146
+  },
+  "checks": {
+    "every_recording_once": true,
+    "all_folds_assigned": true,
+    "album_in_one_fold_album": true,
+    "artist_in_one_fold_artist": true
+  },
+  "sklearn_version": "1.9.1",
+  "data_root": "<COMPMUSIC_HOME>\\RagaDataset\\Hindustani"
+}
