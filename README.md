@@ -1,4 +1,4 @@
-# Position Matters: A Position-Aware Convolutional Network on Time-Delayed Melody Surfaces for Rāga Recognition
+# A Position-Aware Convolutional Network on Time-Delayed Melody Surfaces for Rāga Recognition
 
 Code, fold definitions, per-clip predictions and result tables for the paper of the same title.
 
