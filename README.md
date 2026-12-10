@@ -52,6 +52,7 @@ TDMS-CNN experiments:
 | `tdms-cnn-bootstrap` | Recording-clustered bootstrap (10,000 draws; songs on TRF) for every comparison, from the stored predictions; no training | 95% intervals of the differences (clips, ablations, one-dimensional input, tonic shift, recording level, TRF) |
 | `tdms-cnn-nn-baselines` | TDMS nearest-neighbour baselines on the same clips and folds: clip and whole-recording 1-NN and k-NN, MKL and MB, k and the surface settings chosen on the validation folds | Strongest nearest-neighbour rule (clip k-NN, MB) and the TDMS-CNN's gain over it |
 | `tdms-cnn-composition` | Shared compositions between test and reference recordings (MusicBrainz work links and normalised titles), and accuracy on test recordings with seen and unseen compositions | Shared compositions (Discussion) |
+| `tdms-cnn-bootstrap-extra` | Bootstrap intervals for the step-by-step gains (1-NN, k-NN, linear model, TDMS-CNN) and artist-clustered intervals for the unseen-album and unseen-artist comparisons | Results (clips), Discussion (unseen artists) |
 
 The bootstrap reads two inputs stored next to the experiments that produced them:
 `tdms-cnn-checks/results/nn1d_predictions.csv.gz` (per-clip predictions of the 1-NN on the one-dimensional
@@ -150,6 +151,8 @@ python tools/setup_reference_dirs.py      # once: copies TDMS code, folds and re
    stored MusicBrainz extract; without it, it queries the MusicBrainz web service again (one request per
    second, about 45 minutes), and the answers may have changed since the run. Outputs go to
    `experiments/tdms-cnn-composition/work/out/`.
+8. **Extra intervals** (`tdms-cnn-bootstrap-extra`), after step 5 (CPU, under a minute):
+   `python experiments/tdms-cnn-bootstrap-extra/results/code/run_extra.py`, then `make_report.py` in the same folder.
 
 The GPU drivers take a lock file, `experiments/gpu.lock`, so that only one training process uses the GPU at a
 time; they also read the GPU temperature with `nvidia-smi`.

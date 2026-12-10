@@ -30,6 +30,7 @@ Clip-level differences are judged only by recording-clustered bootstrap interval
 | `\tdmsBins` | 120 | `experiments/tdms-cnn-robustness/results/code/train_fold.py (N_BINS)` | folded torus size |
 | `\tdmsCells` | 14{,}400 | `derived` | 120 x 120 |
 | `\semitoneBins` | 10 | `derived: 100 cents / 10 cents per bin` |  |
+| `\semitoneBinsTwo` | 20 | `derived: 200 cents / 10 cents per bin (shifts +-20 in experiments/tdms-cnn-checks/results/check2_shift_curves.csv)` |  |
 | `\nTrfThaat` | 10 | `experiments/trf-pitch-control/results/label_inventory.csv` | unique thaat |
 | `\nTrfRaga` | 61 | `experiments/trf-pitch-control/results/label_inventory.csv` | unique raga |
 | `\nTrfSongs` | 305 | `experiments/trf-pitch-control/results/label_inventory.csv` | sum n_sampled |
@@ -582,6 +583,57 @@ Clip-level differences are judged only by recording-clustered bootstrap interval
 | `\compCmdRevMax` | 38.1 | `experiments/tdms-cnn-composition/results/overlap_by_protocol.csv` | cmd mb_title_reviewed max pct_seen over D, E, F |
 | `\compCmdLowMin` | 2.0 | `experiments/tdms-cnn-composition/results/accuracy_seen_unseen.csv` | cmd TDMS-CNN clip: seen minus not seen, smallest magnitude (all negative) |
 | `\compCmdLowMax` | 5.7 | `experiments/tdms-cnn-composition/results/accuracy_seen_unseen.csv` | cmd TDMS-CNN clip: seen minus not seen, largest magnitude |
+| `\litGanguliAcc` | 77.2 | `Ganguli, Senturk & Guedes 2022, abstract` | reported by the authors (accuracy, %) |
+| `\litGanguliRec` | 1{,}000 | `Ganguli, Senturk & Guedes 2022, abstract` | reported by the authors (recordings) |
+| `\litGanguliMakam` | 50 | `Ganguli, Senturk & Guedes 2022, abstract` | reported by the authors (makams) |
+| `\nHmdClipRecMed` | 42.5 | `experiments/clip-leakage-compmusic/results/clip_folds_hmd.csv` | median clips per recording (rows grouped by mbid) |
+| `\nCmdClipRecMed` | 18 | `experiments/clip-leakage-compmusic/results/clip_folds_cmd.csv` | median clips per recording (rows grouped by mbid) |
+| `\knnOverNnHmdCi` | [4.8, 6.8] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | hmd D clip k-NN MB - clip 1-NN MB: 95% interval (recording-clustered, seed mean), rounded outward |
+| `\linOverKnnHmdCi` | [3.8, 6.6] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | hmd D Linear softmax - clip k-NN MB: 95% interval (recording-clustered, seed mean), rounded outward |
+| `\cnnOverLinHmdCi` | [4.5, 6.3] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | hmd D TDMS-CNN - Linear softmax: 95% interval (recording-clustered, seed mean), rounded outward |
+| `\knnOverNnCmdCi` | [5.0, 6.6] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | cmd D clip k-NN MB - clip 1-NN MB: 95% interval (recording-clustered, seed mean), rounded outward |
+| `\linOverKnnCmdCi` | [2.7, 5.2] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | cmd D Linear softmax - clip k-NN MB: 95% interval (recording-clustered, seed mean), rounded outward |
+| `\cnnOverLinCmdCi` | [6.8, 8.5] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | cmd D TDMS-CNN - Linear softmax: 95% interval (recording-clustered, seed mean), rounded outward |
+| `\linTwoOverOneHmd` | 3.3 | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | hmd D linear softmax 2-D minus linear softmax on the 1-D marginal |
+| `\linTwoOverOneHmdCi` | [2.1, 4.6] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | hmd D same comparison: 95% interval, rounded outward |
+| `\linTwoOverOneCmd` | 8.1 | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | cmd D linear softmax 2-D minus linear softmax on the 1-D marginal |
+| `\linTwoOverOneCmdCi` | [7.0, 9.2] | `experiments/tdms-cnn-bootstrap-extra/results/recording_clustered.csv` | cmd D same comparison: 95% interval, rounded outward |
+| `\oneCnnOverLinHmd` | 0.8 | `experiments/tdms-cnn-bootstrap/results/onedim.csv` | hmd D 1-D CNN on marginal minus 2-D linear softmax (seed mean) |
+| `\oneCnnOverLinHmdCi` | [\ensuremath{-}0.5, 2.1] | `experiments/tdms-cnn-bootstrap/results/onedim.csv` | same: 95% interval (includes zero), rounded outward |
+| `\artKnnLoMin` | 8.3 | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | smallest lower end, artist-clustered TDMS-CNN - clip k-NN MB, E and F, both ds (rounded down) |
+| `\artNnLoMin` | 14.6 | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | smallest lower end, artist-clustered TDMS-CNN - clip 1-NN MB, E and F, both ds (rounded down) |
+| `\dropHmdFCnnArtCi` | [1.2, 3.9] | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | hmd TDMS-CNN: drop D - F: 95% interval, artist-clustered, rounded outward |
+| `\dropHmdFMbArtCi` | [2.1, 6.0] | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | hmd TDMS 1-NN MB: drop D - F: 95% interval, artist-clustered, rounded outward |
+| `\dropDiffHmd` | \ensuremath{-}1.5 | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | hmd (D - F drop of TDMS-CNN) minus (D - F drop of TDMS 1-NN MB) |
+| `\dropDiffHmdCi` | [\ensuremath{-}3.1, 0.2] | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | hmd same: 95% interval, artist-clustered (includes zero), rounded outward |
+| `\dropCmdFCnnArtCi` | [\ensuremath{-}0.5, 1.6] | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | cmd TDMS-CNN: drop D - F: 95% interval, artist-clustered, rounded outward |
+| `\dropCmdFMbArtCi` | [\ensuremath{-}0.3, 1.3] | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | cmd TDMS 1-NN MB: drop D - F: 95% interval, artist-clustered, rounded outward |
+| `\dropDiffCmd` | 0.1 | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | cmd (D - F drop of TDMS-CNN) minus (D - F drop of TDMS 1-NN MB) |
+| `\dropDiffCmdCi` | [\ensuremath{-}0.9, 1.1] | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | cmd same: 95% interval, artist-clustered (includes zero), rounded outward |
+| `\nHmdArtGroups` | 56 | `experiments/tdms-cnn-bootstrap-extra/results/artist_clustered.csv` | hmd artists resampled |
+| `\recCmdDVoteMb` | 5.5 | `experiments/tdms-cnn-bootstrap/results/recording_level.csv` | cmd D TDMS-CNN vote - whole-recording TDMS MB (seed mean) |
+| `\recCmdDVoteMbCi` | [2.8, 8.2] | `experiments/tdms-cnn-bootstrap/results/recording_level.csv` | cmd D same: 95% interval, rounded outward |
+| `\recCmdEVoteMb` | 6.6 | `experiments/tdms-cnn-bootstrap/results/recording_level.csv` | cmd E TDMS-CNN vote - whole-recording TDMS MB (seed mean) |
+| `\recCmdEVoteMbCi` | [3.8, 9.4] | `experiments/tdms-cnn-bootstrap/results/recording_level.csv` | cmd E same: 95% interval, rounded outward |
+| `\recCmdFVoteMb` | 5.8 | `experiments/tdms-cnn-bootstrap/results/recording_level.csv` | cmd F TDMS-CNN vote - whole-recording TDMS MB (seed mean) |
+| `\recCmdFVoteMbCi` | [2.9, 8.8] | `experiments/tdms-cnn-bootstrap/results/recording_level.csv` | cmd F same: 95% interval, rounded outward |
+| `\majClipHmd` | 5.3 | `experiments/clip-leakage-compmusic/results/clip_folds_hmd.csv` | largest rāga's share of all clips (%), i.e. accuracy of always predicting the most frequent rāga |
+| `\majClipCmd` | 5.9 | `experiments/clip-leakage-compmusic/results/clip_folds_cmd.csv` | largest rāga's share of all clips (%), i.e. accuracy of always predicting the most frequent rāga |
+| `\rAvgHmdD` | 81.9 | `experiments/tdms-cnn-bootstrap/results/extra_metrics.csv` | hmd D TDMS-CNN recording-averaged clip accuracy (seed mean) |
+| `\rAvgCmdD` | 67.5 | `experiments/tdms-cnn-bootstrap/results/extra_metrics.csv` | cmd D TDMS-CNN recording-averaged clip accuracy (seed mean) |
+| `\nParHeadDiff` | 90{,}208 | `experiments/tdms-cnn-robustness/results/run_info.csv` | full n_params - gap n_params (same for HMD and CMD) |
+| `\shThirtyMin` | 12.6 | `experiments/tdms-cnn-checks/results/check2_shift_curves.csv` | smallest loss at shift +-3 bins (30 cents), TDMS-CNN and TDMS MB, both ds (rounded down) |
+| `\shSmallCents` | 30 | `derived: shift of 3 bins x 10 cents per bin (check2_shift_curves.csv, shift +-3)` | cents |
+| `\shThirtyMax` | 16.6 | `experiments/tdms-cnn-checks/results/check2_shift_curves.csv` | largest loss at shift +-3 bins, same (rounded up) |
+| `\cnnSdMin` | 0.1 | `experiments/tdms-cnn-robustness/results/seeds_mean_sd.csv` | smallest clip_acc_sd, TDMS-CNN, all ds/protocols (as printed in the table) |
+| `\cnnSdMax` | 0.6 | `experiments/tdms-cnn-robustness/results/seeds_mean_sd.csv` | largest clip_acc_sd, TDMS-CNN, all ds/protocols (as printed in the table) |
+| `\abHmdFullSeedA` | 81.7 | `experiments/tdms-cnn-robustness/results/ablation_mean_sd.csv` | hmd nosqrt row full_acc_mean_same_seeds (seed 42 full model) |
+| `\abCmdFullSeedA` | 66.7 | `experiments/tdms-cnn-robustness/results/ablation_mean_sd.csv` | cmd nosqrt row full_acc_mean_same_seeds (seed 42 full model) |
+| `\periMarginMin` | 1.0 | `experiments/tdms-cnn-robustness/results/recording_cnn_mean_sd.csv; litPeriCmd` | min over D, E, F of TDMS-CNN vote accuracy (CMD) minus litPeriCmd |
+| `\periMarginMax` | 2.3 | `experiments/tdms-cnn-robustness/results/recording_cnn_mean_sd.csv; litPeriCmd` | max of the same |
+| `\compHmdIdMin` | 2.5 | `experiments/tdms-cnn-composition/results/accuracy_seen_unseen.csv` | hmd TDMS-CNN clip: seen minus identified unseen, min over D, E, F |
+| `\compHmdIdMax` | 5.1 | `experiments/tdms-cnn-composition/results/accuracy_seen_unseen.csv` | hmd same, max |
+| `\litChordiaUnseenBoth` | 73.7 | `Chordia & Rae 2007, ISMIR, Table 2 (SVM, 60 s segments, PCD + PCDD, unseen)` | reported by the authors |
 | `\abHmdZeroLoss` | 0.5 | `experiments/tdms-cnn-robustness/results/ablation_mean_sd.csv` | hmd zeropad diff_mean vs full (same seeds) (magnitude) |
 | `\abHmdNocoordLoss` | 0.9 | `experiments/tdms-cnn-robustness/results/ablation_mean_sd.csv` | hmd nocoord diff_mean vs full (same seeds) (magnitude) |
 | `\abHmdGapLoss` | 2.1 | `experiments/tdms-cnn-robustness/results/ablation_mean_sd.csv` | hmd gap diff_mean vs full (same seeds) (magnitude) |

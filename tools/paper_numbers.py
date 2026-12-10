@@ -94,6 +94,7 @@ N("tdmsBinsRaw", "121", "experiments/tdms-cnn-trf/results/RESULTS.md (121 x 121 
 N("tdmsBins", "120", "experiments/tdms-cnn-robustness/results/code/train_fold.py (N_BINS)", "folded torus size")
 N("tdmsCells", ifmt(120 * 120), "derived", "120 x 120")
 N("semitoneBins", "10", "derived: 100 cents / 10 cents per bin", "")
+N("semitoneBinsTwo", "20", "derived: 200 cents / 10 cents per bin (shifts +-20 in experiments/tdms-cnn-checks/results/check2_shift_curves.csv)", "")
 
 lab = csv("trf-pitch-control", "label_inventory.csv")
 ti = json.load(open(P("tdms-cnn-trf", "inputs_info.json")))
@@ -556,6 +557,118 @@ for ds, tag in DS.items():
         for p in PR:
             cc_, mm_ = c_[c_.protocol == p].iloc[0], m_[m_.protocol == p].iloc[0]
             assert cc_.acc_seen_removed - mm_.acc_seen_removed > cc_.acc_all - mm_.acc_all
+
+# ------------------------------------------------------------------ CCIS version (added 10 Dec 2026)
+# Ganguli, Senturk & Guedes, ISMIR 2022: TDMS adapted to makam, SVM. Values from the abstract, as reported.
+NC = "Ganguli, Senturk & Guedes 2022, abstract"
+N("litGanguliAcc", "77.2", NC, "reported by the authors (accuracy, %)")
+N("litGanguliRec", ifmt(1000), NC, "reported by the authors (recordings)")
+N("litGanguliMakam", "50", NC, "reported by the authors (makams)")
+
+# median clips per recording (the IEEE version gives only the range)
+for ds, tag in DS.items():
+    cf = csv("clip-leakage-compmusic", f"clip_folds_{ds}.csv")
+    N(f"n{tag}ClipRecMed", nfmt(cf.groupby("mbid").size().median()), rel(P("clip-leakage-compmusic", f"clip_folds_{ds}.csv")),
+      "median clips per recording (rows grouped by mbid)")
+
+# ------------------------------------------------------------------ review fixes (10 Dec 2026, third round)
+BX = "tdms-cnn-bootstrap-extra"
+bxr = csv(BX, "recording_clustered.csv")
+bxa = csv(BX, "artist_clustered.csv")
+S_BXR, S_BXA = rel(P(BX, "recording_clustered.csv")), rel(P(BX, "artist_clustered.csv"))
+one_ = lambda df, **kw: df.loc[pd.concat([df[k] == v for k, v in kw.items()], axis=1).all(axis=1)].iloc[0]
+# gain breakdown, protocol D: k-NN over 1-NN, linear over k-NN, CNN over linear (recording-clustered, stratified)
+for ds, tag in DS.items():
+    for name, cmp_, old in [("knnOverNn", "clip k-NN MB - clip 1-NN MB", f"knnOverNn{tag}"),
+                            ("linOverKnn", "Linear softmax - clip k-NN MB", f"linOverKnn{tag}"),
+                            ("cnnOverLin", "TDMS-CNN - Linear softmax", f"cnnOverLin{tag}")]:
+        r = one_(bxr, dataset=ds, protocol="D", comparison=cmp_)
+        assert fmt(r.estimate) == dict((l[0], l[1]) for l in LEDGER)[old], (old, r.estimate)
+        assert r.ci_lo > 0
+        N(f"{name}{tag}Ci", ci(r.ci_lo, r.ci_hi), S_BXR, f"{ds} D {cmp_}: 95% interval (recording-clustered, seed mean), rounded outward")
+for cmp_ in ["clip k-NN MB - clip 1-NN MB", "Linear softmax - clip k-NN MB", "TDMS-CNN - Linear softmax"]:
+    assert (bxr[bxr.comparison == cmp_].ci_lo > 0).all()  # claim: every step excludes zero in every ds/protocol
+# same model, 2-D surface vs 1-D marginal (linear softmax), protocol D
+for ds, tag in DS.items():
+    r = one_(bxr, dataset=ds, protocol="D", comparison="Linear softmax (2-D surface) - linear softmax (1-D TDMS marginal)")
+    assert r.ci_lo > 0
+    N(f"linTwoOverOne{tag}", fmt(r.estimate), S_BXR, f"{ds} D linear softmax 2-D minus linear softmax on the 1-D marginal")
+    N(f"linTwoOverOne{tag}Ci", ci(r.ci_lo, r.ci_hi), S_BXR, f"{ds} D same comparison: 95% interval, rounded outward")
+r = bod[(bod.dataset == "hmd") & (bod.protocol == "D") & (bod.comparison == "TDMS marginal, h3 1-D CNN - 2-D linear softmax")].iloc[0]
+assert not excl(r)
+N("oneCnnOverLinHmd", fmt(r.estimate), rel(P(BT, "onedim.csv")), "hmd D 1-D CNN on marginal minus 2-D linear softmax (seed mean)")
+N("oneCnnOverLinHmdCi", ci(r.ci_lo, r.ci_hi), rel(P(BT, "onedim.csv")), "same: 95% interval (includes zero), rounded outward")
+# artist-clustered (unstratified) intervals
+x = bxa[bxa.protocol.isin(["E", "F"]) & (bxa.comparison == "TDMS-CNN - clip k-NN MB")]
+assert (x.ci_lo > 0).all()
+N("artKnnLoMin", fmt(x.ci_lo.min(), how="down"), S_BXA, "smallest lower end, artist-clustered TDMS-CNN - clip k-NN MB, E and F, both ds (rounded down)")
+x = bxa[bxa.protocol.isin(["E", "F"]) & (bxa.comparison == "TDMS-CNN - clip 1-NN MB")]
+assert (x.ci_lo > 0).all()
+N("artNnLoMin", fmt(x.ci_lo.min(), how="down"), S_BXA, "smallest lower end, artist-clustered TDMS-CNN - clip 1-NN MB, E and F, both ds (rounded down)")
+for ds, tag in DS.items():
+    for m, mt in [("TDMS-CNN: drop D - F", "Cnn"), ("TDMS 1-NN MB: drop D - F", "Mb")]:
+        r = one_(bxa, dataset=ds, comparison=m)
+        N(f"drop{tag}F{mt}ArtCi", ci(r.ci_lo, r.ci_hi), S_BXA, f"{ds} {m}: 95% interval, artist-clustered, rounded outward")
+    r = one_(bxa, dataset=ds, comparison="drop D - F: TDMS-CNN - TDMS 1-NN MB")
+    assert not excl(r)
+    N(f"dropDiff{tag}", fmt(r.estimate), S_BXA, f"{ds} (D - F drop of TDMS-CNN) minus (D - F drop of TDMS 1-NN MB)")
+    N(f"dropDiff{tag}Ci", ci(r.ci_lo, r.ci_hi), S_BXA, f"{ds} same: 95% interval, artist-clustered (includes zero), rounded outward")
+N("nHmdArtGroups", ifmt(one_(bxa, dataset="hmd", comparison="TDMS-CNN: drop D - F").n_units), S_BXA, "hmd artists resampled")
+# whole CMD recordings: TDMS-CNN clip vote minus whole-recording TDMS 1-NN MB, per protocol (seed mean)
+brl_all = csv(BT, "recording_level.csv")
+for p in PR:
+    r = one_(brl_all, dataset="cmd", protocol=p, comparison="TDMS-CNN, clip majority vote - TDMS 1-NN whole recording, MB")
+    assert excl(r)
+    N(f"recCmd{p}VoteMb", fmt(r.estimate), rel(P(BT, "recording_level.csv")), f"cmd {p} TDMS-CNN vote - whole-recording TDMS MB (seed mean)")
+    N(f"recCmd{p}VoteMbCi", ci(r.ci_lo, r.ci_hi), rel(P(BT, "recording_level.csv")), f"cmd {p} same: 95% interval, rounded outward")
+# clip-level majority-class rate (classes are balanced by recording, not by clip)
+for ds, tag in DS.items():
+    cf = csv("clip-leakage-compmusic", f"clip_folds_{ds}.csv")
+    assert len(cf) == int(tp[ds]["n_clips"])
+    N(f"majClip{tag}", fmt(100 * cf.groupby("raga_id").size().max() / len(cf)), rel(P("clip-leakage-compmusic", f"clip_folds_{ds}.csv")),
+      "largest rāga's share of all clips (%), i.e. accuracy of always predicting the most frequent rāga")
+# recording-averaged clip accuracy of the TDMS-CNN, protocol D
+bem = csv(BT, "extra_metrics.csv")
+for ds, tag in DS.items():
+    r = one_(bem, dataset=ds, protocol="D", comparison="TDMS-CNN: recording-averaged clip accuracy")
+    N(f"rAvg{tag}D", fmt(r.estimate), rel(P(BT, "extra_metrics.csv")), f"{ds} D TDMS-CNN recording-averaged clip accuracy (seed mean)")
+# ablations: (f) excludes zero on both; (a) on HMD: seed mean excludes zero, no single seed does
+for ds in DS:
+    assert excl(bab[(bab.dataset == ds) & bab.comparison.str.startswith("(f) ")].iloc[0])
+bap = csv(BT, "ablations_per_seed.csv")
+assert not bap[(bap.dataset == "hmd") & bap.comparison.str.startswith("(a) ")].apply(excl, axis=1).any()
+# flattened head vs (c) coordinates + average pooling: parameter difference
+_ri = ri[ri.model == "cnn"]
+_pd = {ds: int(_ri[(_ri.dataset == ds) & (_ri.variant == "full")].n_params.iloc[0]) - int(_ri[(_ri.dataset == ds) & (_ri.variant == "gap")].n_params.iloc[0]) for ds in DS}
+assert _pd["hmd"] == _pd["cmd"]
+N("nParHeadDiff", ifmt(_pd["hmd"]), rel(P("tdms-cnn-robustness", "run_info.csv")), "full n_params - gap n_params (same for HMD and CMD)")
+# tonic error of 30 cents (shift +-3 bins): loss of the TDMS-CNN and TDMS 1-NN MB, both datasets
+x = sh[sh["shift"].astype(str).isin(["3", "-3"]) & sh.method.isin(["TDMS-CNN", "TDMS 1-NN MB"])]
+N("shThirtyMin", fmt(-x.clip_acc_minus_s0.max(), how="down"), S_SH, "smallest loss at shift +-3 bins (30 cents), TDMS-CNN and TDMS MB, both ds (rounded down)")
+N("shSmallCents", ifmt(3 * 10), "derived: shift of 3 bins x 10 cents per bin (check2_shift_curves.csv, shift +-3)", "cents")
+N("shThirtyMax", fmt(-x.clip_acc_minus_s0.min(), how="up"), S_SH, "largest loss at shift +-3 bins, same (rounded up)")
+# seed s.d. of the TDMS-CNN clip accuracy as printed in Table 2 (nearest rounding, same as the table)
+_sdc = sd[sd.method == "TDMS-CNN"].clip_acc_sd
+N("cnnSdMin", fmt(_sdc.min()), S_SD, "smallest clip_acc_sd, TDMS-CNN, all ds/protocols (as printed in the table)")
+N("cnnSdMax", fmt(_sdc.max()), S_SD, "largest clip_acc_sd, TDMS-CNN, all ds/protocols (as printed in the table)")
+# full model, seed 42, protocol D: the reference for ablation (e)
+for ds, tag in DS.items():
+    r = ab[(ab.dataset == ds) & (ab.variant == "nosqrt")].iloc[0]
+    assert str(r.seeds) == "42"
+    N(f"ab{tag}FullSeedA", fmt(r.full_acc_mean_same_seeds), S_AB, f"{ds} nosqrt row full_acc_mean_same_seeds (seed 42 full model)")
+    # claim: the plain CNN (d) falls below TDMS k-NN (MB)
+    assert ab[(ab.dataset == ds) & (ab.variant == "plain")].acc_mean.iloc[0] < bv[(bv.dataset == ds) & (bv.protocol == "D")].clip_acc.iloc[0]
+# whole CMD recordings against the thesis value (Peri 2020, 90.3): margins over D, E, F
+_pm = [float(rc[(rc.dataset == "cmd") & (rc.protocol == p) & (rc.method == "TDMS-CNN, clip majority vote")].accuracy_mean.iloc[0]) - float(dict((l[0], l[1]) for l in LEDGER)["litPeriCmd"]) for p in PR]
+N("periMarginMin", fmt(min(_pm)), f"{S_RC}; litPeriCmd", "min over D, E, F of TDMS-CNN vote accuracy (CMD) minus litPeriCmd")
+N("periMarginMax", fmt(max(_pm)), f"{S_RC}; litPeriCmd", "max of the same")
+# HMD shared compositions: seen minus identified unseen (unidentified recordings left out), TDMS-CNN clip, primary definition
+x = asu[(asu.dataset == "hmd") & (asu.definition == "mb_title_strict") & (asu.comparison == "identified_unseen") & (asu.metric == "TDMS-CNN clip (seed mean)")]
+assert len(x) == 3
+N("compHmdIdMin", fmt(x.diff_seen_minus_unseen.min()), S_ASU, "hmd TDMS-CNN clip: seen minus identified unseen, min over D, E, F")
+N("compHmdIdMax", fmt(x.diff_seen_minus_unseen.max()), S_ASU, "hmd same, max")
+# Chordia & Rae 2007, Table 2 (SVM, 60 s segments): both features, unseen performances
+N("litChordiaUnseenBoth", "73.7", "Chordia & Rae 2007, ISMIR, Table 2 (SVM, 60 s segments, PCD + PCDD, unseen)", "reported by the authors")
 
 # ------------------------------------------------------------------ magnitudes of negative differences ("costs X points")
 for name, text, src, how in list(LEDGER):
