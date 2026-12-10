@@ -44,4 +44,4 @@
 
 18. **p-values below double precision.** The exact McNemar p-values for some comparisons underflow to 0 in `scipy.stats.binomtest`. The CSVs store 0.0, and RESULTS.md prints "< 1e-300".
 
-19. **Per-clip predictions** are stored gzip-compressed (`check1_predictions_clips.csv.gz`, `check2_predictions_clips.csv.gz`). The 1-NN 1-D predictions are in the experiment folder (`work/nn1d_predictions.csv.gz`); their summaries are in `check1_summary_per_seed.csv`.
+19. **Per-clip predictions** are stored gzip-compressed (`check1_predictions_clips.csv.gz`, `check2_predictions_clips.csv.gz`). The 1-NN 1-D predictions are written to `work/nn1d_predictions.csv.gz`; a copy is stored as `nn1d_predictions.csv.gz` in this folder (it is read by the bootstrap analysis, `experiments/tdms-cnn-bootstrap/`). Their summaries are in `check1_summary_per_seed.csv`.

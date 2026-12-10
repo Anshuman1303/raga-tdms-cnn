@@ -1,0 +1,13 @@
+hmd D MKL: 13779 clips; identical pred/nn/correct/fold True; clip acc 59.576167 vs existing 59.576167; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 1.4e-14
+hmd D MB: 13779 clips; identical pred/nn/correct/fold True; clip acc 65.244212 vs existing 65.244212; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 1.4e-14
+hmd E MKL: 13779 clips; identical pred/nn/correct/fold True; clip acc 58.698019 vs existing 58.698019; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 1.4e-14
+hmd E MB: 13779 clips; identical pred/nn/correct/fold True; clip acc 64.112055 vs existing 64.112055; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 1.4e-14
+hmd F MKL: 13779 clips; identical pred/nn/correct/fold True; clip acc 55.352348 vs existing 55.352348; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+hmd F MB: 13779 clips; identical pred/nn/correct/fold True; clip acc 61.172799 vs existing 61.172799; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 1.4e-14
+cmd D MKL: 14631 clips; identical pred/nn/correct/fold True; clip acc 44.781628 vs existing 44.781628; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+cmd D MB: 14631 clips; identical pred/nn/correct/fold True; clip acc 49.388285 vs existing 49.388285; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+cmd E MKL: 14631 clips; identical pred/nn/correct/fold True; clip acc 44.583419 vs existing 44.583419; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+cmd E MB: 14631 clips; identical pred/nn/correct/fold True; clip acc 49.381450 vs existing 49.381450; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+cmd F MKL: 14631 clips; identical pred/nn/correct/fold True; clip acc 44.173331 vs existing 44.173331; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+cmd F MB: 14631 clips; identical pred/nn/correct/fold True; clip acc 48.889345 vs existing 48.889345; max |metric diff| (clip acc, macro-F1, vote acc; pooled and 5 folds) 7.1e-15
+REPRODUCTION PASSED

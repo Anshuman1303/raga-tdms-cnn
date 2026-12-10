@@ -31,6 +31,19 @@
 \newcommand{\nTrfPerRaga}{5}
 \newcommand{\nTrfClips}{1{,}488}
 \newcommand{\nTrfNoTdms}{3}
+\newcommand{\nHmdClipRagaMin}{257}
+\newcommand{\nHmdClipRagaMed}{432.5}
+\newcommand{\nHmdClipRagaMax}{728}
+\newcommand{\nHmdClipRecMin}{3}
+\newcommand{\nHmdClipRecMax}{142}
+\newcommand{\nCmdClipRagaMin}{101}
+\newcommand{\nCmdClipRagaMed}{339.5}
+\newcommand{\nCmdClipRagaMax}{867}
+\newcommand{\nCmdClipRecMin}{2}
+\newcommand{\nCmdClipRecMax}{134}
+\newcommand{\nTrfClipThaatMin}{100}
+\newcommand{\nTrfClipThaatMed}{134}
+\newcommand{\nTrfClipThaatMax}{241}
 \newcommand{\setLr}{10^{-3}}
 \newcommand{\setWd}{10^{-4}}
 \newcommand{\setWdLin}{10^{-1}}
@@ -53,11 +66,9 @@
 \newcommand{\setKernel}{3}
 \newcommand{\setFolds}{5}
 \newcommand{\setGridSmall}{48}
-\newcommand{\setBoot}{10{,}000}
 \newcommand{\seedA}{42}
 \newcommand{\seedB}{142}
 \newcommand{\seedC}{242}
-\newcommand{\sigLevel}{0.05}
 \newcommand{\foldSeed}{42}
 \newcommand{\nParHmd}{352{,}702}
 \newcommand{\nParPlainHmd}{261{,}342}
@@ -131,7 +142,7 @@
 \newcommand{\voteCmdFLin}{89.0}
 \newcommand{\voteCmdFLinSd}{0.6}
 \newcommand{\fCmdFCnn}{65.7}
-\newcommand{\cnnMaxSd}{0.6}
+\newcommand{\cnnMaxSd}{0.7}
 \newcommand{\gainHmdD}{16.4}
 \newcommand{\gainHmdE}{16.4}
 \newcommand{\gainHmdF}{17.9}
@@ -140,7 +151,6 @@
 \newcommand{\gainCmdF}{17.2}
 \newcommand{\gainMin}{16.4}
 \newcommand{\gainMax}{17.9}
-\newcommand{\gainMaxP}{\ensuremath{10^{-300}}}
 \newcommand{\clipHmdDPitch}{51.5}
 \newcommand{\recHmdDPitch}{83.0}
 \newcommand{\clipHmdEPitch}{48.4}
@@ -211,66 +221,38 @@
 \newcommand{\recCmdFProbSd}{1.0}
 \newcommand{\recCmdDiffMin}{4.0}
 \newcommand{\recCmdDiffMax}{7.5}
-\newcommand{\recCmdMaxP}{0.016}
+\newcommand{\recCmdMaxP}{0.017}
 \newcommand{\recHmdMinP}{0.180}
 \newcommand{\nRecTests}{36}
 \newcommand{\abHmdZero}{81.1}
 \newcommand{\abHmdZeroDiff}{\ensuremath{-}0.5}
-\newcommand{\abHmdZeroPmax}{0.106}
-\newcommand{\abHmdZeroPmin}{0.029}
 \newcommand{\abHmdNocoord}{80.8}
 \newcommand{\abHmdNocoordDiff}{\ensuremath{-}0.9}
-\newcommand{\abHmdNocoordPmax}{0.074}
-\newcommand{\abHmdNocoordPmin}{\ensuremath{1.2\times10^{-5}}}
 \newcommand{\abHmdGap}{79.6}
 \newcommand{\abHmdGapDiff}{\ensuremath{-}2.1}
-\newcommand{\abHmdGapPmax}{\ensuremath{1.4\times10^{-9}}}
-\newcommand{\abHmdGapPmin}{\ensuremath{9.6\times10^{-16}}}
 \newcommand{\abHmdPlain}{67.3}
 \newcommand{\abHmdPlainDiff}{\ensuremath{-}14.4}
-\newcommand{\abHmdPlainPmax}{\ensuremath{8.4\times10^{-272}}}
-\newcommand{\abHmdPlainPmin}{\ensuremath{10^{-300}}}
 \newcommand{\abHmdNosqrt}{81.3}
 \newcommand{\abHmdNosqrtDiff}{\ensuremath{-}0.4}
-\newcommand{\abHmdNosqrtPmax}{0.113}
-\newcommand{\abHmdNosqrtPmin}{0.113}
 \newcommand{\abHmdZpnc}{80.6}
 \newcommand{\abHmdZpncDiff}{\ensuremath{-}1.0}
-\newcommand{\abHmdZpncPmax}{0.004}
-\newcommand{\abHmdZpncPmin}{\ensuremath{4.1\times10^{-5}}}
 \newcommand{\abHmdSmall}{79.1}
 \newcommand{\abHmdSmallDiff}{\ensuremath{-}2.5}
-\newcommand{\abHmdSmallPmax}{\ensuremath{8.8\times10^{-16}}}
-\newcommand{\abHmdSmallPmin}{\ensuremath{3.2\times10^{-19}}}
 \newcommand{\abHmdFull}{81.6}
 \newcommand{\abCmdZero}{66.5}
 \newcommand{\abCmdZeroDiff}{\ensuremath{-}0.2}
-\newcommand{\abCmdZeroPmax}{0.982}
-\newcommand{\abCmdZeroPmin}{0.099}
 \newcommand{\abCmdNocoord}{66.4}
 \newcommand{\abCmdNocoordDiff}{\ensuremath{-}0.4}
-\newcommand{\abCmdNocoordPmax}{0.593}
-\newcommand{\abCmdNocoordPmin}{0.058}
 \newcommand{\abCmdGap}{62.0}
 \newcommand{\abCmdGapDiff}{\ensuremath{-}4.7}
-\newcommand{\abCmdGapPmax}{\ensuremath{1.6\times10^{-43}}}
-\newcommand{\abCmdGapPmin}{\ensuremath{1.7\times10^{-45}}}
 \newcommand{\abCmdPlain}{50.4}
 \newcommand{\abCmdPlainDiff}{\ensuremath{-}16.3}
-\newcommand{\abCmdPlainPmax}{\ensuremath{10^{-300}}}
-\newcommand{\abCmdPlainPmin}{\ensuremath{10^{-300}}}
 \newcommand{\abCmdNosqrt}{66.8}
 \newcommand{\abCmdNosqrtDiff}{0.1}
-\newcommand{\abCmdNosqrtPmax}{0.693}
-\newcommand{\abCmdNosqrtPmin}{0.693}
 \newcommand{\abCmdZpnc}{66.0}
 \newcommand{\abCmdZpncDiff}{\ensuremath{-}0.7}
-\newcommand{\abCmdZpncPmax}{0.282}
-\newcommand{\abCmdZpncPmin}{0.002}
 \newcommand{\abCmdSmall}{63.4}
 \newcommand{\abCmdSmallDiff}{\ensuremath{-}3.3}
-\newcommand{\abCmdSmallPmax}{\ensuremath{1.6\times10^{-17}}}
-\newcommand{\abCmdSmallPmin}{\ensuremath{1.4\times10^{-29}}}
 \newcommand{\abCmdFull}{66.7}
 \newcommand{\abHmdCoordRecover}{12.3}
 \newcommand{\abCmdCoordRecover}{11.6}
@@ -358,7 +340,6 @@
 \newcommand{\oneCmdHistNnD}{40.5}
 \newcommand{\oneCmdHistNnE}{41.1}
 \newcommand{\oneCmdHistNnF}{40.5}
-\newcommand{\oneMaxP}{\ensuremath{2.0\times10^{-24}}}
 \newcommand{\oneGapHmdD}{\ensuremath{-}4.5}
 \newcommand{\oneGapHmdE}{\ensuremath{-}4.6}
 \newcommand{\oneGapHmdF}{\ensuremath{-}3.7}
@@ -369,10 +350,8 @@
 \newcommand{\oneGainCmd}{6.3}
 \newcommand{\retrainHmd}{81.5}
 \newcommand{\retrainHmdDiff}{\ensuremath{-}0.14}
-\newcommand{\retrainHmdP}{0.581}
 \newcommand{\retrainCmd}{66.9}
 \newcommand{\retrainCmdDiff}{0.18}
-\newcommand{\retrainCmdP}{0.533}
 \newcommand{\shHmdCnnP}{\ensuremath{-}1.1}
 \newcommand{\shHmdCnnM}{\ensuremath{-}1.1}
 \newcommand{\shHmdCnnPIII}{\ensuremath{-}14.0}
@@ -421,8 +400,8 @@
 \newcommand{\shCmdMklMV}{\ensuremath{-}23.2}
 \newcommand{\shCmdMklAccV}{18.4}
 \newcommand{\shCmdMklRelV}{41.0}
-\newcommand{\shBigMax}{7.9}
-\newcommand{\shBigVoteMax}{6.3}
+\newcommand{\shBigMax}{8.0}
+\newcommand{\shBigVoteMax}{6.4}
 \newcommand{\trfThaatCnn}{43.6}
 \newcommand{\trfSongCnn}{53.7}
 \newcommand{\trfThaatCnnSd}{1.4}
@@ -447,9 +426,6 @@
 \newcommand{\trfChance}{10.0}
 \newcommand{\trfMajority}{16.2}
 \newcommand{\trfRagaChance}{17.5}
-\newcommand{\trfThaatMbMaxP}{0.002}
-\newcommand{\trfThaatMajMaxP}{\ensuremath{7.2\times10^{-66}}}
-\newcommand{\trfRagaMbMaxP}{\ensuremath{3.4\times10^{-7}}}
 \newcommand{\trfRagaMbDiff}{\ensuremath{-}7.2}
 \newcommand{\trfTrainSongs}{3}
 \newcommand{\trfRefSongs}{4}
@@ -482,9 +458,19 @@
 \newcommand{\litKapoorPapers}{294}
 \newcommand{\litKapoorFields}{17}
 \newcommand{\litChordiaRagas}{31}
+\newcommand{\litChordiaPerformers}{19}
 \newcommand{\litClaytonSingers}{3}
 \newcommand{\litRoySingers}{11}
 \newcommand{\litNatesanRagas}{172}
+\newcommand{\yrEvsm}{2016}
+\newcommand{\yrEpcd}{2013}
+\newcommand{\yrRaj}{2021}
+\newcommand{\yrTdms}{2016}
+\newcommand{\yrSrgm}{2019}
+\newcommand{\yrPeri}{2020}
+\newcommand{\yrSpd}{2023}
+\newcommand{\yrShah}{2021}
+\newcommand{\yrMaj}{2025}
 \newcommand{\repMaj}{98.1}
 \newcommand{\clipSec}{30}
 \newcommand{\pyVer}{3.12.16}
@@ -498,6 +484,9 @@
 \newcommand{\cpuNum}{9}
 \newcommand{\cpuModel}{275}
 \newcommand{\gpuModel}{5070}
+\newcommand{\cpuCores}{24}
+\newcommand{\trfThreads}{4}
+\newcommand{\centsSemitone}{100}
 \newcommand{\shiftA}{1}
 \newcommand{\shiftB}{3}
 \newcommand{\shiftC}{5}
@@ -505,6 +494,89 @@
 \newcommand{\litHigh}{95}
 \newcommand{\abHmdGridGain}{1.5}
 \newcommand{\abCmdGridGain}{2.7}
+\newcommand{\chanceHmd}{3.3}
+\newcommand{\chanceCmd}{2.5}
+\newcommand{\linGainHmd}{11.0}
+\newcommand{\cnnOverLinHmd}{5.4}
+\newcommand{\linGainCmd}{9.7}
+\newcommand{\cnnOverLinCmd}{7.7}
+\newcommand{\nParGapHmd}{262{,}494}
+\newcommand{\nParCoordDiffHmd}{1{,}152}
+\newcommand{\nParGapCmd}{263{,}784}
+\newcommand{\nParCoordDiffCmd}{1{,}152}
+\newcommand{\nTrfSongsClip}{303}
+\newcommand{\trfRagaMeanGap}{7.8}
+\newcommand{\pitchH}{120}
+\newcommand{\pitchW}{256}
+\newcommand{\nParPitchHmd}{261{,}342}
+\newcommand{\pitchEpochs}{150}
+\newcommand{\setGridCents}{25}
+\newcommand{\setBoot}{10{,}000}
+\newcommand{\ciLevel}{95}
+\newcommand{\gainLoMin}{15.1}
+\newcommand{\abHmdZeroCi}{[\ensuremath{-}0.96, \ensuremath{-}0.08]}
+\newcommand{\abHmdNocoordCi}{[\ensuremath{-}1.41, \ensuremath{-}0.36]}
+\newcommand{\abHmdGapCi}{[\ensuremath{-}2.72, \ensuremath{-}1.42]}
+\newcommand{\abHmdPlainCi}{[\ensuremath{-}15.61, \ensuremath{-}13.16]}
+\newcommand{\abHmdNosqrtCi}{[\ensuremath{-}1.11, 0.23]}
+\newcommand{\abHmdZpncCi}{[\ensuremath{-}1.48, \ensuremath{-}0.53]}
+\newcommand{\abHmdSmallCi}{[\ensuremath{-}3.09, \ensuremath{-}1.93]}
+\newcommand{\abCmdZeroCi}{[\ensuremath{-}0.64, 0.24]}
+\newcommand{\abCmdNocoordCi}{[\ensuremath{-}0.88, 0.16]}
+\newcommand{\abCmdGapCi}{[\ensuremath{-}5.49, \ensuremath{-}3.98]}
+\newcommand{\abCmdPlainCi}{[\ensuremath{-}17.54, \ensuremath{-}15.19]}
+\newcommand{\abCmdNosqrtCi}{[\ensuremath{-}0.59, 0.85]}
+\newcommand{\abCmdZpncCi}{[\ensuremath{-}1.20, \ensuremath{-}0.15]}
+\newcommand{\abCmdSmallCi}{[\ensuremath{-}3.90, \ensuremath{-}2.76]}
+\newcommand{\oneHiMin}{2.9}
+\newcommand{\trfThaatGain}{6.1}
+\newcommand{\trfThaatGainCi}{[3.2, 9.1]}
+\newcommand{\trfSongGain}{4.2}
+\newcommand{\trfSongGainCi}{[\ensuremath{-}1.2, 9.7]}
+\newcommand{\trfRagaPooled}{\ensuremath{-}7.2}
+\newcommand{\trfRagaPooledCi}{[\ensuremath{-}10.0, \ensuremath{-}4.3]}
+\newcommand{\trfSongMcMin}{0.184}
+\newcommand{\knnKHmd}{25}
+\newcommand{\knnHmdD}{71.1}
+\newcommand{\knnVoteHmdD}{96.7}
+\newcommand{\knnGainHmdD}{10.6}
+\newcommand{\knnHmdE}{70.2}
+\newcommand{\knnVoteHmdE}{95.7}
+\newcommand{\knnGainHmdE}{10.2}
+\newcommand{\knnHmdF}{67.2}
+\newcommand{\knnVoteHmdF}{90.3}
+\newcommand{\knnGainHmdF}{11.8}
+\newcommand{\knnKCmd}{15}
+\newcommand{\knnCmdD}{55.2}
+\newcommand{\knnVoteCmdD}{80.0}
+\newcommand{\knnGainCmdD}{11.6}
+\newcommand{\knnCmdE}{55.3}
+\newcommand{\knnVoteCmdE}{81.7}
+\newcommand{\knnGainCmdE}{11.6}
+\newcommand{\knnCmdF}{54.2}
+\newcommand{\knnVoteCmdF}{77.1}
+\newcommand{\knnGainCmdF}{11.9}
+\newcommand{\knnGainMin}{10.2}
+\newcommand{\knnGainMax}{11.9}
+\newcommand{\knnGainLoMin}{9.0}
+\newcommand{\knnOverNnHmd}{5.8}
+\newcommand{\linOverKnnHmd}{5.2}
+\newcommand{\knnOverNnCmd}{5.8}
+\newcommand{\linOverKnnCmd}{3.9}
+\newcommand{\compHmdMin}{11.7}
+\newcommand{\compHmdMax}{16.0}
+\newcommand{\compHmdRevMax}{22.0}
+\newcommand{\compHmdDiffMin}{4.4}
+\newcommand{\compHmdDiffMax}{6.7}
+\newcommand{\compHmdCnnMin}{0.9}
+\newcommand{\compHmdCnnMax}{1.4}
+\newcommand{\compHmdMbMin}{1.3}
+\newcommand{\compHmdMbMax}{2.6}
+\newcommand{\compCmdMin}{28.8}
+\newcommand{\compCmdMax}{30.0}
+\newcommand{\compCmdRevMax}{38.1}
+\newcommand{\compCmdLowMin}{2.0}
+\newcommand{\compCmdLowMax}{5.7}
 \newcommand{\abHmdZeroLoss}{0.5}
 \newcommand{\abHmdNocoordLoss}{0.9}
 \newcommand{\abHmdGapLoss}{2.1}

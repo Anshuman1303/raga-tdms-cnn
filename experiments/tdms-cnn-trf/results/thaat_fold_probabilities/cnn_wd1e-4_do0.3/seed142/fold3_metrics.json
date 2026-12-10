@@ -1,0 +1,45 @@
+{
+ "task": "thaat",
+ "setting": "cnn_wd1e-4_do0.3",
+ "model": "cnn",
+ "lr": 0.001,
+ "weight_decay": 0.0001,
+ "dropout": 0.3,
+ "seed": 142,
+ "torch_seed": 145,
+ "fold": 3,
+ "device": "cpu",
+ "threads": 4,
+ "torch": "2.11.0+cu128",
+ "device_name": "cpu",
+ "train_seconds": 550.8050811290741,
+ "models": [
+  {
+   "model": "thaat",
+   "n_classes": 10,
+   "n_train": 905,
+   "n_val": 289,
+   "n_test_with_tdms": 291,
+   "n_params": 350122,
+   "best_epoch": 36,
+   "epochs_run": 46,
+   "best_val_f1_during_training": 47.72783699734461,
+   "val_f1_restored": 47.28325139772508,
+   "train_seconds": 550.8050811290741,
+   "paused_seconds": 0.0,
+   "labels": [
+    "Asavari (thaat)",
+    "Bhairav (thaat)",
+    "Bhairavi (thaat)",
+    "Bilaval (thaat)",
+    "Kafi (thaat)",
+    "Kalyan (thaat)",
+    "Khamaj (thaat)",
+    "Marva (thaat)",
+    "Poorvi (thaat)",
+    "Todi (thaat)"
+   ],
+   "test_acc_with_tdms": 52.92096219931272
+  }
+ ]
+}

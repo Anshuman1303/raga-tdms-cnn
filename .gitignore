@@ -13,3 +13,6 @@ __pycache__/
 *.npz
 *.pt
 .venv/
+
+# small probability files read by the bootstrap analysis (song-vote tie-break)
+!experiments/tdms-cnn-trf/results/thaat_fold_probabilities/**/*.npz

@@ -1,0 +1,9 @@
+dataset,definition,n_keys,n_keys_in_2plus_recordings,n_work_ids_in_2plus_recordings,n_title_keys_in_2plus_recordings,n_recordings_sharing_a_key,n_recordings
+hmd,mb_only,270,27,27,0,50,300
+hmd,mb_title_strict,564,54,27,27,50,300
+hmd,mb_title_phon,560,54,27,27,50,300
+hmd,mb_title_reviewed,545,61,27,34,68,300
+cmd,mb_only,316,58,58,0,138,480
+cmd,mb_title_strict,810,136,58,78,160,480
+cmd,mb_title_phon,785,136,58,78,170,480
+cmd,mb_title_reviewed,739,149,58,91,201,480

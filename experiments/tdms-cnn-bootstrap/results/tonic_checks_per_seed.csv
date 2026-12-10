@@ -1,0 +1,1 @@
+section,dataset,protocol,comparison,method_a,method_b,seeds,level,estimate,ci_lo,ci_hi,p_boot,n_recordings,n_clips,acc_a,acc_b,reported,reported_source,abs_diff_vs_reported,mcnemar_b,mcnemar_c,p_mcnemar

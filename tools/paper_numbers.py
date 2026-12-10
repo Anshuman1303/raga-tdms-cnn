@@ -10,7 +10,7 @@ Run from the repository root:
   python tools/paper_numbers.py                      # write tools/numbers.tex and tools/numbers.md
   python tools/paper_numbers.py --compare FILE.tex   # also compare the macros with another numbers.tex
 """
-import json, math, os
+import json, math, os, re
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,25 +21,37 @@ rel = lambda p: os.path.relpath(p, os.path.join(HERE, "..")).replace(os.sep, "/"
 LEDGER = []  # (macro, text, source, how)
 
 
-def fmt(x, nd=1):
-    t = f"{x:.{nd}f}"
-    if t.startswith("-"):
-        t = t[1:] if float(t) == 0 else r"\ensuremath{-}" + t[1:]
-    return t
-
 
 def ifmt(n):
     return f"{int(n):,}".replace(",", "{,}")
 
 
-def pfmt(p):
-    if p < 1e-300:
-        # reported only as a bound: main.tex writes p < (macro), never p <= or p =
-        return r"\ensuremath{10^{-300}}"
+def _rnd(x, nd, how):
+    """Round x to nd decimals: 'near' (nearest), 'up' (ceiling) or 'down' (floor).
+    Values printed as an upper bound (p <=, 'at most', 'at or below') use 'up'; lower bounds use 'down'."""
+    k = 10 ** nd
+    if how == "up":
+        return math.ceil(x * k - 1e-9) / k
+    if how == "down":
+        return math.floor(x * k + 1e-9) / k
+    return round(x, nd)
+
+
+def fmt(x, nd=1, how="near"):
+    t = f"{(x if how == 'near' else _rnd(x, nd, how)):.{nd}f}"
+    if t.startswith("-"):
+        t = t[1:] if float(t) == 0 else r"\ensuremath{-}" + t[1:]
+    return t
+
+
+def pfmt(p, how="near"):
+    if p < 1e-10:
+        # such p-values come only from clip-level tests that treat clips of one recording as independent
+        raise ValueError(f"p = {p}: clip-level p-values are not used; give a recording-clustered bootstrap interval")
     if p >= 0.001:
-        return f"{p:.3f}"
+        return f"{_rnd(p, 3, how):.3f}"
     e = math.floor(math.log10(p))
-    m = round(p / 10 ** e, 1)
+    m = _rnd(p / 10 ** e, 1, how)
     if m >= 10:
         m, e = 1.0, e + 1
     return rf"\ensuremath{{{m:.1f}\times10^{{{e}}}}}"
@@ -93,6 +105,24 @@ N("nTrfPerRaga", ifmt(lab.n_sampled.iloc[0]), s, "n_sampled per raga")
 N("nTrfClips", ifmt(ti["n_clips"]), rel(P("tdms-cnn-trf", "inputs_info.json")), "n_clips")
 N("nTrfNoTdms", ifmt(ti["n_no_tdms"]), rel(P("tdms-cnn-trf", "inputs_info.json")), "n_no_tdms")
 
+# ------------------------------------------------------------------ data distribution (clips per class, clips per recording)
+nfmt = lambda x: ifmt(x) if float(x) == int(x) else fmt(x)
+for ds, tag in DS.items():
+    cf = csv("clip-leakage-compmusic", f"clip_folds_{ds}.csv")
+    s = rel(P("clip-leakage-compmusic", f"clip_folds_{ds}.csv"))
+    pr, rc = cf.groupby("raga_id").size(), cf.groupby("mbid").size()
+    N(f"n{tag}ClipRagaMin", nfmt(pr.min()), s, "min clips per raga (rows grouped by raga_id)")
+    N(f"n{tag}ClipRagaMed", nfmt(pr.median()), s, "median clips per raga")
+    N(f"n{tag}ClipRagaMax", nfmt(pr.max()), s, "max clips per raga")
+    N(f"n{tag}ClipRecMin", nfmt(rc.min()), s, "min clips per recording (rows grouped by mbid)")
+    N(f"n{tag}ClipRecMax", nfmt(rc.max()), s, "max clips per recording")
+ci = csv("trf-pitch-control", "clips_index.csv")
+s = rel(P("trf-pitch-control", "clips_index.csv"))
+pt = ci.groupby("thaat").size()
+N("nTrfClipThaatMin", nfmt(pt.min()), s, "min clips per thaat")
+N("nTrfClipThaatMed", nfmt(pt.median()), s, "median clips per thaat")
+N("nTrfClipThaatMax", nfmt(pt.max()), s, "max clips per thaat")
+
 # ------------------------------------------------------------------ model / training settings
 CODE = "experiments/tdms-cnn-robustness/results/code/train_fold.py"
 for k, v, how in [("setLr", r"10^{-3}", "Adam lr 1e-3"), ("setWd", r"10^{-4}", "CNN weight decay 1e-4"),
@@ -105,13 +135,10 @@ for k, v, how in [("setLr", r"10^{-3}", "Adam lr 1e-3"), ("setWd", r"10^{-4}", "
                   ("setFlat", "800", "flatten 32 x 5 x 5"), ("setHidden", "128", "hidden units"),
                   ("setPoolLast", "3", "last pool size"), ("setPool", "2", "first three pool sizes"),
                   ("setMap", "5", "last feature map size"), ("setKernel", "3", "conv kernel size"),
-                  ("setFolds", "5", "folds per protocol"), ("setGridSmall", "48", "zpnc48 grid size"),
-                  ("setBoot", "10{,}000", "bootstrap resamples (s03_recording_level.py)")]:
+                  ("setFolds", "5", "folds per protocol"), ("setGridSmall", "48", "zpnc48 grid size")]:
     N(k, v, CODE, how)
 for k, v in [("seedA", "42"), ("seedB", "142"), ("seedC", "242")]:
     N(k, v, CODE, "seed")
-N("sigLevel", "0.05", "make_figures.py (SIG); per-seed p in ../results/tdms-cnn-robustness/ablation_per_seed.csv",
-  "two-sided significance level for filled markers in the ablation figure (convention)")
 N("foldSeed", "42", "experiments/tdms2016-reevaluation/results/code/tdms_common.py (SEED), used by 01_build_folds.py",
   "random_state of StratifiedKFold / StratifiedGroupKFold (shuffle=True) that built folds_hmd.csv and folds_cmd.csv")
 ri = csv("tdms-cnn-robustness", "run_info.csv")
@@ -146,7 +173,7 @@ for ds, tag in DS.items():
         r = sd[(sd.dataset == ds) & (sd.method == "TDMS-CNN") & (sd.protocol == p)].iloc[0]
         N(f"f{tag}{p}Cnn", fmt(r.macro_f1_mean), S_SD, f"{ds} TDMS-CNN {p} macro_f1_mean")
 # largest seed-to-seed sd of the full model
-N("cnnMaxSd", fmt(sd[sd.method == "TDMS-CNN"].clip_acc_sd.max()), S_SD, "max clip_acc_sd, TDMS-CNN, all ds/protocols")
+N("cnnMaxSd", fmt(sd[sd.method == "TDMS-CNN"].clip_acc_sd.max(), how="up"), S_SD, "max clip_acc_sd, TDMS-CNN, all ds/protocols (upper bound, rounded up)")
 
 gain = csv("tdms-cnn-robustness", "gain_vs_tdms_mean_sd.csv")
 S_G = rel(P("tdms-cnn-robustness", "gain_vs_tdms_mean_sd.csv"))
@@ -157,7 +184,6 @@ for ds, tag in DS.items():
 g = gain[(gain.method == "TDMS-CNN") & (gain.vs == "TDMS MB")]
 N("gainMin", fmt(g.gain_mean.min()), S_G, "min gain_mean TDMS-CNN vs MB")
 N("gainMax", fmt(g.gain_mean.max()), S_G, "max gain_mean TDMS-CNN vs MB")
-N("gainMaxP", pfmt(g.max_p.max()), S_G, "largest per-seed p, TDMS-CNN vs MB, all")
 g = gain[(gain.method == "TDMS-CNN") & (gain.vs == "Linear softmax")] if "Linear softmax" in set(gain.vs) else None
 
 # pitch CNN (arm A), seed 42
@@ -204,7 +230,7 @@ S_RM = rel(P("tdms-cnn-robustness", "recording_mcnemar.csv"))
 c = rm[rm.dataset == "cmd"]
 N("recCmdDiffMin", fmt(c.diff_points.min()), S_RM, "cmd min diff_points vs whole-recording TDMS (all)")
 N("recCmdDiffMax", fmt(c.diff_points.max()), S_RM, "cmd max diff_points")
-N("recCmdMaxP", pfmt(c.p.max()), S_RM, "cmd largest p")
+N("recCmdMaxP", pfmt(c.p.max(), "up"), S_RM, "cmd largest p (upper bound, rounded up)")
 h = rm[rm.dataset == "hmd"]
 N("recHmdMinP", pfmt(h.p.min()), S_RM, "hmd smallest p")
 N("nRecTests", ifmt(len(c)), S_RM, "cmd comparisons (3 protocols x 3 seeds x 2 aggregations x 2 TDMS variants)")
@@ -218,9 +244,6 @@ for ds, tag in DS.items():
         r = ab[(ab.dataset == ds) & (ab.variant == v)].iloc[0]
         N(f"ab{tag}{vt}", fmt(r.acc_mean), S_AB, f"{ds} {v} acc_mean")
         N(f"ab{tag}{vt}Diff", fmt(r.diff_mean), S_AB, f"{ds} {v} diff_mean vs full (same seeds)")
-        ps = [float(x) for x in str(r.p_values).split()]
-        N(f"ab{tag}{vt}Pmax", pfmt(max(ps)), S_AB, f"{ds} {v} largest per-seed McNemar p")
-        N(f"ab{tag}{vt}Pmin", pfmt(min(ps)), S_AB, f"{ds} {v} smallest per-seed McNemar p")
     N(f"ab{tag}Full", fmt(ab[ab.dataset == ds].full_acc_mean_same_seeds.iloc[0]), S_AB, f"{ds} full_acc_mean_same_seeds")
 # plain vs gap (how much the coordinate channels recover under a GAP head)
 for ds, tag in DS.items():
@@ -242,7 +265,6 @@ for ds, tag in DS.items():
                     N(f"one{tag}{it}{mt}{p}Sd", fmt(r.clip_acc_sd), S_C1, f"{ds} {inp} {meth} {p} clip_acc_sd")
 d1 = csv("tdms-cnn-checks", "check1_diff_vs_full_cnn.csv")
 S_D1 = rel(P("tdms-cnn-checks", "check1_diff_vs_full_cnn.csv"))
-N("oneMaxP", pfmt(d1.max_p.max()), S_D1, "largest p over all 1-D models, protocols, seeds")
 for ds, tag in DS.items():
     for p in PR:
         r = d1[(d1.dataset == ds) & (d1.input == "TDMS marginal") & (d1.method == "h3 1-D CNN") & (d1.protocol == p)].iloc[0]
@@ -259,7 +281,6 @@ for ds, tag in DS.items():
     r = rt[(rt.dataset == ds) & (rt.fold.astype(str) == "pooled")].iloc[0]
     N(f"retrain{tag}", fmt(r.retrained_clip_acc), S_RT, f"{ds} pooled retrained_clip_acc")
     N(f"retrain{tag}Diff", fmt(r.diff_points, 2), S_RT, f"{ds} pooled diff_points")
-    N(f"retrain{tag}P", pfmt(r.mcnemar_p), S_RT, f"{ds} pooled mcnemar_p")
 sh = csv("tdms-cnn-checks", "check2_shift_curves.csv")
 S_SH = rel(P("tdms-cnn-checks", "check2_shift_curves.csv"))
 MT = {"TDMS-CNN": "Cnn", "TDMS 1-NN MB": "Mb", "TDMS 1-NN MKL": "Mkl"}
@@ -273,8 +294,8 @@ for ds, tag in DS.items():
         r = sh[(sh.dataset == ds) & (sh.method == meth) & (sh["shift"].astype(str) == "5")].iloc[0]
         N(f"sh{tag}{mt}RelV", fmt(r.clip_acc_rel_s0_pct), S_SH, f"{ds} {meth} shift +5 clip_acc_rel_s0_pct")
 big = sh[sh["shift"].astype(str).isin(["10", "-10", "20", "-20", "50", "70"])]
-N("shBigMax", fmt(big.clip_acc.max()), S_SH, "max clip_acc for |s| >= 10 and s = 50, 70 (all methods, datasets)")
-N("shBigVoteMax", fmt(big.vote_acc.max()), S_SH, "max vote_acc, same shifts")
+N("shBigMax", fmt(big.clip_acc.max(), how="up"), S_SH, "max clip_acc for |s| >= 10 and s = 50, 70 (all methods, datasets)")
+N("shBigVoteMax", fmt(big.vote_acc.max(), how="up"), S_SH, "max vote_acc, same shifts")
 
 # ------------------------------------------------------------------ TRF
 ts = csv("tdms-cnn-trf", "summary_seeds.csv")
@@ -298,9 +319,6 @@ N("trfRagaChance", fmt(bl[bl.task == "raga:mean_over_thaats"].chance.iloc[0]), S
 tm = csv("tdms-cnn-trf", "mcnemar.csv")
 S_TM = rel(P("tdms-cnn-trf", "mcnemar.csv"))
 c = tm[(tm.method == "cnn")]
-N("trfThaatMbMaxP", pfmt(c[(c.vs == "tdms_mb") & (c.task == "thaat")].p_value.max()), S_TM, "cnn vs tdms_mb thaat largest p")
-N("trfThaatMajMaxP", pfmt(c[(c.vs == "majumder") & (c.task == "thaat")].p_value.max()), S_TM, "cnn vs majumder thaat largest p")
-N("trfRagaMbMaxP", pfmt(c[(c.vs == "tdms_mb") & (c.task != "thaat")].p_value.max()), S_TM, "cnn vs tdms_mb raga largest p")
 N("trfRagaMbDiff", fmt(c[(c.vs == "tdms_mb") & (c.task != "thaat")]["diff"].mean()), S_TM, "cnn vs tdms_mb raga mean diff over seeds")
 N("trfTrainSongs", "3", "experiments/tdms-cnn-trf/results/DEVIATIONS.md", "about 3 training songs per raga (one of 4 held out for validation)")
 N("trfRefSongs", "4", "experiments/tdms-cnn-trf/results/DEVIATIONS.md", "TDMS reference uses all 4 training songs per raga")
@@ -327,11 +345,20 @@ for k, v, src in [
     ("litKapoorPapers", "294", "Kapoor & Narayanan 2023"),
     ("litKapoorFields", "17", "Kapoor & Narayanan 2023"),
     ("litChordiaRagas", "31", "Chordia & Rae 2007 (31 rags)"),
+    ("litChordiaPerformers", "19", "Chordia & Rae 2007, abstract ('31 different raags by 19 different performers'), ISMIR 2007 proceedings PDF"),
     ("litClaytonSingers", "3", "Clayton et al. 2022 (3 singers)"),
     ("litRoySingers", "11", "Roychowdhury & Rao 2025 (11 singers)"),
     ("litNatesanRagas", "172", "Natesan 2024 ragas"),
 ]:
     N(k, v, src, "reported by the authors")
+# publication years for the comparison table, read from references.bib
+_bib = open(os.path.join(HERE, "references.bib"), encoding="utf-8").read()
+for tag, key in [("Evsm", "gulati2016vsm"), ("Epcd", "chordia2013joint"), ("Raj", "rajadnya2021cooccurrence"),
+                 ("Tdms", "gulati2016tdms"), ("Srgm", "madhusudhan2019deepsrgm"), ("Peri", "peri2020raga"),
+                 ("Spd", "narasinh2023spd"), ("Shah", "shah2021raga"), ("Maj", "majumder2025thaat")]:
+    _m = re.search(r"@\w+\{" + key + r",.*?year\s*=\s*\{(\d{4})\}", _bib, flags=re.S)
+    assert _m, key
+    N(f"yr{tag}", _m.group(1), f"references.bib ({key})", "year field")
 maj = csv("majumder2025-reevaluation", "summary.csv")
 o = maj[(maj.protocol == "O") & (maj.model == "thaat")].iloc[0]
 N("repMaj", fmt(100 * o.test_clip_acc), rel(P("majumder2025-reevaluation", "summary.csv")), "O thaat test_clip_acc (re-run, original split)")
@@ -353,6 +380,11 @@ N("osVer", _re.search(r"Windows-(\d+)", env).group(1), S_ENV, "os")
 N("cpuNum", _re.search(r"Ultra (\d+)", env).group(1), S_ENV, "cpu")
 N("cpuModel", _re.search(r"Ultra \d+ (\d+)HX", env).group(1), S_ENV, "cpu")
 N("gpuModel", _re.search(r"RTX (\d+)", env).group(1), S_ENV, "gpu")
+N("cpuCores", _re.search(r"(\d+) cores", env).group(1), S_ENV, "cpu cores")
+_envt = open(P("tdms-cnn-trf", "environment.txt"), encoding="utf-8").read()
+N("trfThreads", _re.search(r"per training process: (\d+)", _envt).group(1), rel(P("tdms-cnn-trf", "environment.txt")),
+  "torch threads per TRF training process (device: cpu)")
+N("centsSemitone", "100", "Koduri et al. 2011, sec. 6 ('100 cents = 1 semitone'); DeepSRGM 2019, sec. 3.1.3", "cents per semitone (definition)")
 for k, v in [("shiftA", "1"), ("shiftB", "3"), ("shiftC", "5")]:
     N(k, v, rel(P("tdms-cnn-checks", "check2_shift_curves.csv")), "shift value (bins) shown in Table VII")
 N("ramGb", "24", "installed memory (24 GB; experiments/tdms-cnn-checks/results/environment.txt shows 23.4 GB usable)", "RAM")
@@ -360,6 +392,170 @@ N("litHigh", "95", "reported accuracies of Shah et al. 2021 (99.51), Natesan 202
 for ds, tag in DS.items():
     a = ab[ab.dataset == ds].set_index("variant")
     N(f"ab{tag}GridGain", fmt(a.loc["zpnc", "acc_mean"] - a.loc["zpnc48", "acc_mean"]), S_AB, f"{ds} zpnc acc_mean - zpnc48 acc_mean")
+
+
+# ------------------------------------------------------------------ added in the revision of 10 Dec 2026
+# chance level (balanced classes)
+for ds, tag in DS.items():
+    j = json.load(open(P("tdms2016-reevaluation" if ds == "hmd" else "tdms2016-carnatic-reevaluation", "dataset_check.json")))["counts"]
+    N(f"chance{tag}", fmt(100 / j["n_ragas"]), "derived: 100 / n_ragas (dataset_check.json; balanced classes)", "chance level (%)")
+# learned linear classifier vs 1-NN, and TDMS-CNN vs linear (protocol D, clip accuracy, means over seeds)
+for ds, tag in DS.items():
+    r = gain[(gain.dataset == ds) & (gain.protocol == "D") & (gain.method == "Linear softmax") & (gain.vs == "TDMS MB")].iloc[0]
+    N(f"linGain{tag}", fmt(r.gain_mean), S_G, f"{ds} D Linear softmax vs TDMS MB gain_mean")
+    a = sd[(sd.dataset == ds) & (sd.protocol == "D")].set_index("method")
+    N(f"cnnOverLin{tag}", fmt(a.loc["TDMS-CNN", "clip_acc_mean"] - a.loc["Linear softmax", "clip_acc_mean"]), S_SD,
+      f"{ds} D TDMS-CNN clip_acc_mean - Linear softmax clip_acc_mean (difference before rounding)")
+# parameter counts of the GAP variants: (c) and (d) differ only by the coordinate-channel weights
+for ds, tag in DS.items():
+    g_ = ri[(ri.dataset == ds) & (ri.model == "cnn")]
+    npg, npp = int(g_[g_.variant == "gap"].n_params.iloc[0]), int(g_[g_.variant == "plain"].n_params.iloc[0])
+    N(f"nParGap{tag}", ifmt(npg), s, f"{ds} gap cnn n_params")
+    N(f"nParCoordDiff{tag}", ifmt(npg - npp), s, f"{ds} gap n_params - plain n_params")
+# TRF: songs with at least one full 30 s clip (song accuracy is over these)
+N("nTrfSongsClip", ifmt(ci.song_id.nunique()), rel(P("trf-pitch-control", "clips_index.csv")),
+  "unique song_id with at least one clip (trf-pitch-control DEVIATIONS.md item 14)")
+# TRF raga within thaat: the same aggregation as Table V (mean over thaats)
+_rc = ts[(ts.method == "cnn") & (ts.task == "raga:mean_over_thaats")].clip_acc_foldmean_mean.iloc[0]
+_rb = ts[(ts.method == "tdms_mb") & (ts.task == "raga:mean_over_thaats")].clip_acc_foldmean_mean.iloc[0]
+N("trfRagaMeanGap", fmt(_rb - _rc), S_TS, "tdms_mb minus cnn, raga mean over thaats (clip_acc_foldmean_mean)")
+# pitch CNN baseline (arm A) architecture and recipe, from its RESULTS.md
+_pr = open(P("pitch-cnn-reevaluation", "RESULTS.md"), encoding="utf-8").read()
+S_PR = rel(P("pitch-cnn-reevaluation", "RESULTS.md"))
+_m = re.search(r"chunks of (\d+) × (\d+)", _pr)
+N("pitchH", _m.group(1), S_PR, "chunk height (pitch bins)")
+N("pitchW", _m.group(2), S_PR, "chunk width (time steps)")
+N("nParPitchHmd", ifmt(int(re.search(r"Parameters: ([\d,]+) \(HMD", _pr).group(1).replace(",", ""))), S_PR, "arm A parameters, HMD")
+N("pitchEpochs", re.search(r"epochs cap (\d+)", _pr).group(1), S_PR, "epoch cap")
+# 48 x 48 grid: bin width
+N("setGridCents", ifmt(1200 / 48), "derived: 1200 cents / 48 bins (train_fold.py zpnc48)", "bin width of the 48 x 48 grid")
+
+
+# ------------------------------------------------------------------ revision of 10 Dec 2026 (second round)
+def ci(lo, hi, nd=1):
+    """95% interval as printed: '[lo, hi]', rounded outward (lower end down, upper end up)."""
+    return f"[{fmt(lo, nd, 'down')}, {fmt(hi, nd, 'up')}]"
+
+
+def excl(r):
+    return r.ci_lo > 0 or r.ci_hi < 0
+
+
+# recording-clustered bootstrap (experiments/tdms-cnn-bootstrap/results/)
+BT = "tdms-cnn-bootstrap"
+N("setBoot", "10{,}000", rel(P(BT, "RESULTS.md")), "bootstrap draws (Method section)")
+N("ciLevel", "95", rel(P(BT, "RESULTS.md")), "percentile interval level (Method section)")
+bcc = csv(BT, "clip_comparisons.csv")
+S_BCC = rel(P(BT, "clip_comparisons.csv"))
+for cmp_ in ["TDMS-CNN - TDMS 1-NN MB", "Linear softmax - TDMS 1-NN MB", "TDMS-CNN - Linear softmax"]:
+    assert (bcc[bcc.comparison == cmp_].ci_lo > 0).all(), cmp_  # claim: every interval excludes zero
+x = bcc[bcc.comparison == "TDMS-CNN - TDMS 1-NN MB"]
+N("gainLoMin", fmt(x.ci_lo.min(), how="down"), S_BCC, "smallest lower end of the 95% interval, TDMS-CNN - TDMS 1-NN MB, all ds/protocols (rounded down)")
+bab = csv(BT, "ablations.csv")
+S_BAB = rel(P(BT, "ablations.csv"))
+AB_B = {"Zero": "(a) zero padding", "Nocoord": "(b) no coordinate channels", "Gap": "(c) global-average-pooling head",
+        "Plain": "(d) plain CNN", "Nosqrt": "(e) no square-root input", "Zpnc": "(f) zero padding", "Small": "(f48)"}
+for ds, tag in DS.items():
+    for vt, pre in AB_B.items():
+        r = bab[(bab.dataset == ds) & bab.comparison.str.startswith(pre)].iloc[0]
+        N(f"ab{tag}{vt}Ci", ci(r.ci_lo, r.ci_hi, 2), S_BAB, f"{ds} {r.comparison}: 95% interval (seeds {r.seeds}), rounded outward")
+# claims checked: (c), (d), (g) exclude zero on both; (a), (b) exclude on HMD, include on CMD; (e) includes on both
+for ds in DS:
+    for pre in ["(c) ", "(d) ", "(f48)"]:
+        assert excl(bab[(bab.dataset == ds) & bab.comparison.str.startswith(pre)].iloc[0])
+    for pre in ["(a) ", "(b) "]:
+        assert excl(bab[(bab.dataset == ds) & bab.comparison.str.startswith(pre)].iloc[0]) == (ds == "hmd")
+    assert not excl(bab[(bab.dataset == ds) & bab.comparison.str.startswith("(e) ")].iloc[0])
+bod = csv(BT, "onedim.csv")
+x = bod[bod.comparison.str.endswith("- full TDMS-CNN")]
+assert (x.ci_hi < 0).all()
+N("oneHiMin", fmt(-x.ci_hi.max(), how="down"), rel(P(BT, "onedim.csv")),
+  "every 1-D model minus full TDMS-CNN (all ds, protocols): interval ends at least this many points below zero (magnitude of the largest upper end, rounded down)")
+btc = csv(BT, "tonic_checks.csv")
+assert not btc[btc.comparison.str.startswith("retrained")].apply(excl, axis=1).any()  # claim: retrained matches original
+brl = csv(BT, "recording_level.csv")
+brl = brl[brl.comparison.str.contains("whole recording")]
+assert not brl[brl.dataset == "hmd"].apply(excl, axis=1).any() and brl[brl.dataset == "cmd"].apply(excl, axis=1).all()
+btr = csv(BT, "trf.csv")
+S_BTR = rel(P(BT, "trf.csv"))
+for key, cmp_ in [("trfThaatGain", "TDMS-CNN - TDMS 1-NN MB: thaat, clip accuracy"), ("trfSongGain", "TDMS-CNN - TDMS 1-NN MB: thaat, song accuracy"),
+                  ("trfRagaPooled", "TDMS-CNN - TDMS 1-NN MB: raga within thaat, clips pooled over thaats")]:
+    r = btr[btr.comparison == cmp_].iloc[0]
+    N(key, fmt(r.estimate), S_BTR, f"{cmp_}: seed-mean difference")
+    N(key + "Ci", ci(r.ci_lo, r.ci_hi), S_BTR, f"{cmp_}: 95% interval, rounded outward")
+assert not excl(btr[btr.comparison == "TDMS-CNN - TDMS 1-NN MB: thaat, song accuracy"].iloc[0])
+btp = csv(BT, "trf_per_seed.csv")
+x = btp[btp.comparison == "TDMS-CNN - TDMS 1-NN MB: thaat, song accuracy"]
+assert len(x) == 3
+N("trfSongMcMin", pfmt(x.p_mcnemar.min(), "down"), rel(P(BT, "trf_per_seed.csv")), "smallest per-seed exact McNemar p, song level (one song = one item), TDMS-CNN vs TDMS MB, thaat (rounded down)")
+
+# nearest-neighbour baselines (experiments/tdms-cnn-nn-baselines/results/)
+NB = "tdms-cnn-nn-baselines"
+bv = csv(NB, "best_variants.csv")
+bv = bv[bv.selection == "best (validation)"]
+S_BV = rel(P(NB, "best_variants.csv"))
+assert (bv.variant == "clip k-NN").all() and (bv.distance == "MB").all()
+bb = csv(NB, "bootstrap_cnn_minus_baseline.csv")
+S_BB = rel(P(NB, "bootstrap_cnn_minus_baseline.csv"))
+sv = csv(NB, "summary_variants.csv")
+S_SV = rel(P(NB, "summary_variants.csv"))
+kg = []
+for ds, tag in DS.items():
+    ks = set(bv[bv.dataset == ds].k)
+    assert len(ks) == 1
+    N(f"knnK{tag}", ifmt(ks.pop()), S_BV, f"{ds} k of the validation-selected clip k-NN (MB)")
+    for p in PR:
+        r = bv[(bv.dataset == ds) & (bv.protocol == p)].iloc[0]
+        N(f"knn{tag}{p}", fmt(r.clip_acc), S_BV, f"{ds} {p} best (validation) clip k-NN MB clip_acc")
+        N(f"knnVote{tag}{p}", fmt(r.vote_acc), S_BV, f"{ds} {p} best (validation) clip k-NN MB vote_acc")
+        b = bb[(bb.dataset == ds) & (bb.protocol == p) & (bb.variant == "clip k-NN") & (bb.distance == "MB")].iloc[0]
+        assert b.k == r.k and abs(b.baseline_clip_acc - r.clip_acc) < 1e-9
+        N(f"knnGain{tag}{p}", fmt(b["diff"]), S_BB, f"{ds} {p} TDMS-CNN (seed mean) - clip k-NN MB, diff")
+        kg.append(b)
+kg = pd.DataFrame(kg)
+assert (kg.ci95_lo > 0).all()
+N("knnGainMin", fmt(kg["diff"].min()), S_BB, "min diff TDMS-CNN - clip k-NN MB over ds/protocols")
+N("knnGainMax", fmt(kg["diff"].max()), S_BB, "max diff")
+N("knnGainLoMin", fmt(kg.ci95_lo.min(), how="down"), S_BB, "smallest lower end of the 95% interval (rounded down)")
+# decomposition of the protocol-D gain over 1-NN (MB): neighbours, learned linear classifier, CNN
+for ds, tag in DS.items():
+    nn1 = sv[(sv.dataset == ds) & (sv.protocol == "D") & (sv.variant == "clip 1-NN (existing)") & (sv.distance == "MB")].clip_acc.iloc[0]
+    knn = bv[(bv.dataset == ds) & (bv.protocol == "D")].clip_acc.iloc[0]
+    lin = sd[(sd.dataset == ds) & (sd.protocol == "D") & (sd.method == "Linear softmax")].clip_acc_mean.iloc[0]
+    N(f"knnOverNn{tag}", fmt(knn - nn1), f"{S_BV}; {S_SV}", f"{ds} D clip k-NN MB - clip 1-NN MB (clip_acc)")
+    N(f"linOverKnn{tag}", fmt(lin - knn), f"{S_SD}; {S_BV}", f"{ds} D Linear softmax clip_acc_mean - clip k-NN MB clip_acc")
+
+# composition overlap (experiments/tdms-cnn-composition/results/), primary definition mb_title_strict; reviewed for the upper end
+CP = "tdms-cnn-composition"
+ov = csv(CP, "overlap_by_protocol.csv")
+S_OV = rel(P(CP, "overlap_by_protocol.csv"))
+asu = csv(CP, "accuracy_seen_unseen.csv")
+S_ASU = rel(P(CP, "accuracy_seen_unseen.csv"))
+for ds, tag in DS.items():
+    o = ov[(ov.dataset == ds) & (ov.definition == "mb_title_strict")]
+    N(f"comp{tag}Min", fmt(o.pct_seen.min()), S_OV, f"{ds} mb_title_strict min pct_seen over D, E, F")
+    N(f"comp{tag}Max", fmt(o.pct_seen.max()), S_OV, f"{ds} mb_title_strict max pct_seen over D, E, F")
+    o = ov[(ov.dataset == ds) & (ov.definition == "mb_title_reviewed")]
+    N(f"comp{tag}RevMax", fmt(o.pct_seen.max()), S_OV, f"{ds} mb_title_reviewed max pct_seen over D, E, F")
+    a = asu[(asu.dataset == ds) & (asu.definition == "mb_title_strict") & (asu.comparison == "not_seen")]
+    c_ = a[a.metric == "TDMS-CNN clip (seed mean)"]
+    m_ = a[a.metric == "TDMS 1-NN MB clip"]
+    if ds == "cmd":
+        assert (c_.diff_seen_minus_unseen < 0).all()
+        N("compCmdLowMin", fmt(-c_.diff_seen_minus_unseen.max()), S_ASU, "cmd TDMS-CNN clip: seen minus not seen, smallest magnitude (all negative)")
+        N("compCmdLowMax", fmt(-c_.diff_seen_minus_unseen.min()), S_ASU, "cmd TDMS-CNN clip: seen minus not seen, largest magnitude")
+    else:
+        assert (c_.diff_seen_minus_unseen > 0).all() and (c_.change_when_seen_removed < 0).all() and (m_.change_when_seen_removed < 0).all()
+        N("compHmdDiffMin", fmt(c_.diff_seen_minus_unseen.min()), S_ASU, "hmd TDMS-CNN clip: seen minus not seen, min over D, E, F")
+        N("compHmdDiffMax", fmt(c_.diff_seen_minus_unseen.max()), S_ASU, "hmd TDMS-CNN clip: seen minus not seen, max")
+        N("compHmdCnnMin", fmt(-c_.change_when_seen_removed.max()), S_ASU, "hmd TDMS-CNN clip: drop when seen recordings are removed, min over D, E, F")
+        N("compHmdCnnMax", fmt(-c_.change_when_seen_removed.min()), S_ASU, "hmd TDMS-CNN clip: drop when removed, max")
+        N("compHmdMbMin", fmt(-m_.change_when_seen_removed.max()), S_ASU, "hmd TDMS 1-NN MB clip: drop when removed, min")
+        N("compHmdMbMax", fmt(-m_.change_when_seen_removed.min()), S_ASU, "hmd TDMS 1-NN MB clip: drop when removed, max")
+        # the gain over 1-NN does not shrink when seen recordings are removed (protocol-wise)
+        for p in PR:
+            cc_, mm_ = c_[c_.protocol == p].iloc[0], m_[m_.protocol == p].iloc[0]
+            assert cc_.acc_seen_removed - mm_.acc_seen_removed > cc_.acc_all - mm_.acc_all
 
 # ------------------------------------------------------------------ magnitudes of negative differences ("costs X points")
 for name, text, src, how in list(LEDGER):
@@ -374,7 +570,8 @@ with open(os.path.join(HERE, "numbers.tex"), "w", encoding="utf-8") as fh:
         fh.write(f"\\newcommand{{\\{name}}}{{{text}}}\n")
 with open(os.path.join(HERE, "numbers.md"), "w", encoding="utf-8") as fh:
     fh.write("# Number ledger (generated by tools/paper_numbers.py; do not edit)\n\n"
-             "p-values below 1e-300 are written as the bound 10^{-300} and used in main.tex only after '<'.\n\n"
+             "Clip-level differences are judged only by recording-clustered bootstrap intervals (experiments/tdms-cnn-bootstrap/results/); "
+             "exact McNemar p-values are used only where one item is one recording or one song.\n\n"
              "| Macro | Value | Source | How |\n|---|---|---|---|\n")
     for name, text, src, how in LEDGER:
         fh.write(f"| `\\{name}` | {text} | `{src}` | {how} |\n")

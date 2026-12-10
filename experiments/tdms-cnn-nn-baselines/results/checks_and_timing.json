@@ -1,0 +1,55 @@
+{
+  "surface_checks": {
+    "hmd": {
+      "dataset": "hmd",
+      "n_clips": 13779,
+      "n_clips_with_pairs": 13773,
+      "n_recordings": 300,
+      "clip_surfaces_equal_stored": true,
+      "n_clip_surfaces_compared": 13773,
+      "recording_surfaces_equal_stored": true,
+      "n_recording_surfaces_compared": 300,
+      "recording_tau_frames": [
+        68
+      ],
+      "runtime_s": 20.1
+    },
+    "cmd": {
+      "dataset": "cmd",
+      "n_clips": 14631,
+      "n_clips_with_pairs": 14592,
+      "n_recordings": 480,
+      "clip_surfaces_equal_stored": true,
+      "n_clip_surfaces_compared": 14592,
+      "recording_surfaces_equal_stored": true,
+      "n_recording_surfaces_compared": 480,
+      "recording_tau_frames": [
+        68
+      ],
+      "runtime_s": 22.7
+    }
+  },
+  "timing": {
+    "s03": {
+      "s03_runtime_s": 128.8,
+      "settings_evaluated": [
+        "a0.5_s1",
+        "a0.5_s2",
+        "a0.5_s3",
+        "a0.75_s1",
+        "a0.75_s2",
+        "a0.75_s3",
+        "a1_s1",
+        "a1_s2",
+        "a1_s3"
+      ]
+    },
+    "s04": {
+      "s04_runtime_s": 5.4
+    }
+  },
+  "default_setting": [
+    0.75,
+    2
+  ]
+}

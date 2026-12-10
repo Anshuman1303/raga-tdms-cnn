@@ -105,4 +105,5 @@ Training time is the sum of the per-model `train_seconds` (`run_info.csv`). Wall
 - `mcnemar.csv`: every paired test, per seed. `baselines.csv`: majority-class and chance baselines (copied).
 - `run_info.csv`: per model: device, sizes, parameters, best epoch, epochs run, validation macro-F1, test accuracy on clips with a TDMS, training time.
 - `confusion_thaat_cnn_seed42.csv`: pooled thaat confusion matrix of the TDMS-CNN, seed 42.
+- `thaat_fold_probabilities/<setting>/seed<s>/fold<k>.npz` and `fold<k>_metrics.json`: test and validation probabilities of the thaat models (TDMS-CNN `cnn_wd1e-4_do0.3` and linear softmax `lin_wd1e-1`, seeds 42, 142, 242, folds 0–4), copied from `work/runs/thaat/`. The bootstrap analysis (`experiments/tdms-cnn-bootstrap/`) recomputes the song votes, with the probability tie-break, from them.
 - `tdms_check.txt`, `inputs_info.json`, `splits.csv` (role of every clip in every fold), `driver_events.jsonl`, `environment.txt`, `code/` (`common.py`, `s00_tdms_check.py`, `s01_prepare_inputs.py`, `train_unit.py`, `run_all.py`, `s02_stats.py`, `s03_tables.py`).

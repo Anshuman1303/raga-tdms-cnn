@@ -47,6 +47,7 @@ Follow-up to `experiments/tdms-cnn-pilot/results/` and `experiments/tdms-cnn-rob
 | `check1_diff_vs_full_cnn.csv` | Difference to the full TDMS-CNN, per seed and mean ± sd, with per-seed p-values |
 | `check1_selection.csv` | Setting grids and validation scores (protocol D, seed 42) |
 | `check1_predictions_clips.csv.gz` | Per-clip predictions of the 1-D learned models (selected settings) |
+| `nn1d_predictions.csv.gz` | Per-clip predictions of the 1-NN on the 1-D distributions (copy of `work/nn1d_predictions.csv.gz`; read by the bootstrap analysis) |
 | `check2_retrain_vs_original.csv` | Retrained seed-42 TDMS-CNN against the original seed-42 run, pooled and per fold |
 | `check2_shift_curves.csv`, `check2_shift_curves.png` | Clip and vote accuracy against shift, absolute, minus s = 0 and relative to s = 0 |
 | `check2_predictions_clips.csv.gz` | Per-clip predictions under every shift (TDMS-CNN, TDMS 1-NN MKL and MB) |
