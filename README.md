@@ -2,6 +2,12 @@
 
 Code, fold definitions, per-clip predictions and result tables for the paper of the same title.
 
+## Authors
+ 
+- [Anshuman Garg](https://github.com/Anshuman1303)
+- [Kushagra Kiyawat](https://github.com/kushagrakiyawat)
+- [Aryya Lohiya](https://github.com/aryyalohiya)
+
 ## The method
 
 A time-delayed melody surface (TDMS; Gulati et al., ISMIR 2016) is a two-dimensional histogram of a pitch
